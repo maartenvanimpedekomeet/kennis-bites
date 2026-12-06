@@ -1,0 +1,36 @@
+{
+  "categorieen": {
+    "gezondheid-en-gedrag": "Gezondheid en gedrag",
+    "communicatie": "Communicatie",
+    "gewoontes": "Gewoontes"
+  },
+  "boeken": [
+    {
+      "id": "comfort-crisis",
+      "titel": "The Comfort Crisis",
+      "auteur": "Michael Easter",
+      "categorie": "gezondheid-en-gedrag",
+      "kleur": "#2f6f5e",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "youre-not-listening",
+      "titel": "You're Not Listening",
+      "auteur": "Kate Murphy",
+      "categorie": "communicatie",
+      "kleur": "#7a4a8c",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "power-of-habit",
+      "titel": "The Power of Habit",
+      "auteur": "Charles Duhigg",
+      "categorie": "gewoontes",
+      "kleur": "#b25b2a",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    }
+  ]
+}

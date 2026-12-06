@@ -1,0 +1,200 @@
+{
+  "id": "youre-not-listening",
+  "titel": "You're Not Listening",
+  "auteur": "Kate Murphy",
+  "uitgave": {
+    "uitgever": "Vintage",
+    "jaar": 2021
+  },
+  "categorie": "communicatie",
+  "kleur": "#7a4a8c",
+  "inleiding": "Murphy onderzoekt waarom we zo slecht luisteren en wat dat kost. Ze toont hoe goed luisteren relaties, werk en creativiteit verbetert. De uitgave is de Britse paperback.",
+  "bronnen": [
+    "https://sive.rs/book/NotListening",
+    "https://nextbigideaclub.com/magazine/conversational-narcissist-heres-find/23701/",
+    "https://www.penguin.co.uk/articles/2019/12/kate-murphy-on-the-habits-of-good-listeners"
+  ],
+  "ideeen": [
+    {
+      "id": "youre-not-listening-01",
+      "kop": "Luisteren verbindt mensen",
+      "kernzin": "Goed luisteren geeft iemand het gevoel gekend te worden en beschermt tegen eenzaamheid.",
+      "uitleg": "Volgens Murphy begint de behoefte aan verbinding bij de geboorte. Wie iemand heeft die echt luistert, voelt zich veiliger in de wereld. Zonder zo iemand wordt het snel eenzaam.",
+      "voorbeeld": "Je collega vraagt na je zware week echt hoe het ging en luistert tot je klaar bent.",
+      "onthoud": "Luisteren geeft houvast.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet echt luisteren volgens Murphy met de spreker?",
+          "opties": [
+            "Het maakt dat hij zich veiliger en minder eenzaam voelt.",
+            "Het maakt hem afhankelijk van jou.",
+            "Het zorgt dat hij minder vrienden nodig heeft."
+          ],
+          "juist": 1,
+          "feedback": "Wie weet dat er iemand luistert, durft meer en voelt zich minder alleen."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-02",
+      "kop": "Luisteren is meer dan horen",
+      "kernzin": "Luisteren gaat over wat iemand zegt, hoe die het zegt en wat iemand erbij doet.",
+      "uitleg": "Ook jouw reactie telt: lokt ze een duidelijke uitleg uit? We leren spreken voor een groep, maar bijna niemand leert luisteren.",
+      "voorbeeld": "Een leerling zegt 'het gaat wel', maar zucht en kijkt weg. Dat zegt meer dan de woorden.",
+      "onthoud": "Hoor ook de toon en zie ook het gedrag.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een collega zegt 'het is goed' met een vlakke stem en vermijdt je blik. Wat doet een goede luisteraar?",
+          "opties": [
+            "Over iets anders beginnen.",
+            "Let ook op toon en gedrag en vraagt rustig door.",
+            "De woorden letterlijk nemen."
+          ],
+          "juist": 2,
+          "feedback": "Luisteren omvat ook hoe iets gezegd wordt. Een rustige vraag nodigt uit om meer te vertellen."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-03",
+      "kop": "Shift-reacties en support-reacties",
+      "kernzin": "Een shift-reactie leidt de aandacht naar jou. Een support-reactie nodigt de ander uit om verder te vertellen.",
+      "uitleg": "Socioloog Charles Derber analyseerde meer dan honderd dinergesprekken. Shift-reacties kwamen het vaakst voor. Support-reacties zijn open vragen zoals 'Vertel eens meer'. Over jezelf vertellen is niet fout, het gaat om de balans.",
+      "voorbeeld": "Iemand zegt dat zijn hond wegliep. 'Mijn hond is bang van zijn schaduw' is shift. 'Waar vond je hem terug?' is support.",
+      "onthoud": "Stel eerst een open vraag, dan pas jouw verhaal.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een leerling zegt: 'Ik ben gisteren mijn fiets kwijtgeraakt.' Welke reactie is een support-reactie?",
+          "opties": [
+            "Dat overkomt mij altijd.",
+            "Oei, wat is er gebeurd?",
+            "Ik ben ooit mijn gsm kwijtgeraakt, dat was erg."
+          ],
+          "juist": 2,
+          "feedback": "Een open vraag richt de aandacht op de spreker. De andere reacties gaan over jezelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Is over jezelf vertellen altijd fout volgens Murphy?",
+          "opties": [
+            "Nee, het gaat om de balans tussen shift en support.",
+            "Ja, dan ben je een gesprekspartner zonder interesse.",
+            "Ja, tenzij de ander erom vraagt."
+          ],
+          "juist": 1,
+          "feedback": "Een gesprek is geven en nemen. Let op dat support en shift in evenwicht blijven."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-04",
+      "kop": "Ondervragen werkt niet",
+      "kernzin": "Wie vragen afvuurt, krijgt een verdedigende ander. Zoek liever wat jullie gemeen hebben.",
+      "uitleg": "Vragen zoals 'Wat doe je?' en 'Waar woon je?' na elkaar voelen als een ondervraging. Mensen sluiten zich dan af. Bouw vertrouwen op door te luisteren naar gemeenschappelijke punten.",
+      "voorbeeld": "Op een feestje stel je vijf vragen na elkaar aan een nieuwe buur. Hij kijkt steeds naar de deur.",
+      "onthoud": "Bouw eerst vertrouwen op, vraag later meer.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een betere aanpak bij iemand die je net leert kennen?",
+          "opties": [
+            "Vooral over jezelf praten.",
+            "Luisteren naar wat jullie gemeen hebben en daar op verder gaan.",
+            "Zo snel mogelijk veel persoonlijke vragen stellen."
+          ],
+          "juist": 2,
+          "feedback": "Gemeenschappelijke punten bouwen vertrouwen op. Een rij vragen geeft juist een gevoel van ondervraging."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-05",
+      "kop": "Aannames zijn oordoppen",
+      "kernzin": "Wie denkt al te weten wat de ander zal zeggen, stopt met luisteren.",
+      "uitleg": "Vrienden en koppels in lange relaties denken elkaar beter te kennen dan ze doen. Meningen en wensen veranderen. Wie op oude kennis blijft vertrouwen, verliest het contact met de persoon van nu.",
+      "voorbeeld": "Je bestelt voor je partner weer de pasta, want 'die eet dat altijd'. Maar hij wil nu iets anders.",
+      "onthoud": "Blijf nieuwsgierig, ook naar mensen die je goed kent.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je beste vriendin vertelt iets onverwachts over haar plannen. Wat past bij Murphy?",
+          "opties": [
+            "Nieuwsgierig blijven en vragen stellen.",
+            "Zeggen dat je dat al wist.",
+            "Er niet op ingaan, want je kent haar toch."
+          ],
+          "juist": 1,
+          "feedback": "Wat je van iemand weet, is nooit alles. Mensen veranderen, dus blijf luisteren."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-06",
+      "kop": "Waarom vertelt hij dit?",
+      "kernzin": "Mensen willen dat je begrijpt waarom ze iets vertellen, niet alleen de details.",
+      "uitleg": "Murphy vergelijkt een goede luisteraar met een detective. Mensen vertellen zelden iets zonder reden. Soms kennen ze die reden zelf niet. Met vragen help je hen die te ontdekken.",
+      "voorbeeld": "Een leerling vertelt uitgebreid over een ruzie op de speelplaats. Eigenlijk wil hij weten of jij hem begrijpt.",
+      "onthoud": "Vraag jezelf: waarom vertelt deze persoon mij dit?",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een collega vertelt voor de derde keer over een lastige ouder. Wat doet een goede luisteraar?",
+          "opties": [
+            "Meteen een oplossing geven.",
+            "Vragen wat dit voor haar betekent.",
+            "Zeggen dat ze dit al verteld heeft."
+          ],
+          "juist": 2,
+          "feedback": "Je zoekt naar de reden achter het verhaal. Haastig advies of afkappen lost dat niet op."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-07",
+      "kop": "Je gedachten dwalen af",
+      "kernzin": "Ook slimme mensen luisteren niet vanzelf goed, want hun gedachten dwalen gemakkelijker af.",
+      "uitleg": "We denken sneller dan iemand praat. Die vrije ruimte vullen we met eigen gedachten en we komen achter in het gesprek terug. Een goede luisteraar gebruikt ze om de ander beter te begrijpen.",
+      "voorbeeld": "Terwijl een ouder praat, denk je al aan je antwoord of aan je boodschappenlijst.",
+      "onthoud": "Gebruik je vrije denkruimte om de ander te volgen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je het best met de vrije denkruimte tijdens een gesprek?",
+          "opties": [
+            "Nadenken over het volgende onderwerp.",
+            "Je afvragen waarom de ander dit vertelt.",
+            "Je antwoord alvast voorbereiden."
+          ],
+          "juist": 2,
+          "feedback": "Zo blijft je aandacht bij de spreker. Je antwoord voorbereiden haalt je er net uit."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-08",
+      "kop": "Vraag door bij onduidelijkheid",
+      "kernzin": "Als je iets niet begrijpt, vraag het dan. Een misverstand is een kans om dichter te komen.",
+      "uitleg": "Meestal laten we onduidelijke zinnen voorbijgaan en gokken we wat de ander bedoelt. Zo missen we leugens en waarheden. Neem aan dat alles relevant is. Wat niet klopt, verdient aandacht.",
+      "voorbeeld": "Iemand zegt 'ik ben niet boos' met een scherpe stem. Je vraagt zacht: 'Ik begrijp het niet helemaal, wat bedoel je?'",
+      "onthoud": "Vraag door als iets niet klopt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Iemand zegt iets dat niet klopt met wat hij eerder zei. Wat is volgens Murphy het slimst?",
+          "opties": [
+            "Het later zelf opzoeken.",
+            "Vragen: 'Wacht, ik begrijp het niet, kan je dat uitleggen?'",
+            "Doen alsof je het begrijpt."
+          ],
+          "juist": 2,
+          "feedback": "Een misverstand rechtzetten kan het gesprek verdiepen. Gokken laat het probleem bestaan."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-06",
+  "gecontroleerd": true
+}

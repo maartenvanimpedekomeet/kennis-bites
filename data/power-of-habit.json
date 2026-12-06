@@ -1,0 +1,200 @@
+{
+  "id": "power-of-habit",
+  "titel": "The Power of Habit",
+  "auteur": "Charles Duhigg",
+  "uitgave": {
+    "uitgever": "Random House",
+    "jaar": 2012
+  },
+  "categorie": "gewoontes",
+  "kleur": "#b25b2a",
+  "inleiding": "Duhigg legt uit hoe gewoontes in het brein ontstaan en hoe je ze kan veranderen. Hij gebruikt verhalen over mensen, bedrijven en onderzoek. Het boek is een populair wetenschappelijk boek, geen academische studie.",
+  "bronnen": [
+    "https://en.wikipedia.org/wiki/The_Power_of_Habit",
+    "https://www.scienceofpeople.com/power-of-habit-summary/",
+    "https://commoncog.com/the-power-of-habit/"
+  ],
+  "ideeen": [
+    {
+      "id": "power-of-habit-01",
+      "kop": "De gewoontelus",
+      "kernzin": "Elke gewoonte volgt dezelfde lus: een signaal, een handeling en een beloning.",
+      "uitleg": "Het signaal (cue) zet je brein op automatisch. De handeling (routine) is wat je doet. De beloning vertelt je brein of de lus de moeite waard is om te onthouden.",
+      "voorbeeld": "Je gsm trilt (signaal), je kijkt meteen (handeling) en je voelt even voldoening (beloning).",
+      "onthoud": "Signaal, handeling, beloning: zo werkt elke gewoonte.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke drie delen heeft de gewoontelus?",
+          "opties": [
+            "Signaal, handeling en beloning.",
+            "Wil, gedrag en resultaat.",
+            "Plan, actie en controle."
+          ],
+          "juist": 1,
+          "feedback": "Duhigg noemt ze cue, routine en reward."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Na het eten loop je naar de koelkast voor chocolade en voel je je even beter. Wat is de beloning?",
+          "opties": [
+            "Het einde van het eten.",
+            "Het gevoel van even beter voelen.",
+            "Het naar de koelkast lopen."
+          ],
+          "juist": 2,
+          "feedback": "De beloning is wat je brein als winst ervaart. Het lopen is de handeling."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-02",
+      "kop": "Het brein spaart energie",
+      "kernzin": "Je brein maakt van bijna elke routine een gewoonte om energie te sparen.",
+      "uitleg": "Een oud deel van je brein, de basale ganglia, bewaart gewoontes als vaste blokken. Daardoor kan je tanden poetsen zonder na te denken. Volgens het boek is tot ongeveer 40% van wat we dagelijks doen gewoonte.",
+      "voorbeeld": "Ratten in een doolhof gebruikten hun brein steeds minder naarmate de weg gekend was.",
+      "onthoud": "Automatiseren maakt ruimte vrij in je hoofd.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom maakt je brein gewoontes?",
+          "opties": [
+            "Om energie te besparen.",
+            "Om je creatiever te maken.",
+            "Om je geheugen te trainen."
+          ],
+          "juist": 0,
+          "feedback": "Een gewoonte vraagt weinig denkwerk. Zo houd je energie over voor nieuwe dingen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-03",
+      "kop": "Gewoontes zonder geheugen",
+      "kernzin": "Een man zonder kortetermijngeheugen kon toch zijn huis gebruiken, dankzij gewoontes.",
+      "uitleg": "Eugene Pauly verloor in 1993 door een hersenontsteking zijn kortetermijngeheugen. Hij kon geen plattegrond van zijn huis tekenen, maar liep wel zonder aarzelen naar de badkamer. Gewoontes en geheugen zijn dus aparte systemen.",
+      "voorbeeld": "Je weet niet meer hoe je je veters knoopt, maar je doet het gewoon.",
+      "onthoud": "Gewoontes werken zonder dat je nadenkt of onthoudt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat toont het verhaal van Eugene Pauly?",
+          "opties": [
+            "Dat gewoontes los kunnen staan van het bewuste geheugen.",
+            "Dat gewoontes enkel bij gezonde hersenen werken.",
+            "Dat mensen zonder geheugen niets kunnen leren."
+          ],
+          "juist": 0,
+          "feedback": "Zijn gewoontes bleven werken, ook al kon hij niets onthouden. Dat toont aan dat het aparte systemen zijn."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-04",
+      "kop": "Verlangen drijft de gewoonte",
+      "kernzin": "Een gewoonte wordt sterk als je het verlangen naar de beloning al voelt vóór de handeling.",
+      "uitleg": "Het brein maakt dopamine aan bij het vooruitzicht van een beloning. Dat verlangen jaagt je aan. Duhigg geeft Pepsodent als voorbeeld: de tandpasta werd een succes toen mensen verlangden naar het frisse, tintelende gevoel.",
+      "voorbeeld": "Je loopt naar de bakkerij en je maag rommelt al.",
+      "onthoud": "Verlangen is de motor van een gewoonte.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat maakt een nieuwe gewoonte sterker volgens Duhigg?",
+          "opties": [
+            "Een beloning waar je al van tevoren naar verlangt.",
+            "Een zware straf bij falen.",
+            "Een lange lijst met regels."
+          ],
+          "juist": 1,
+          "feedback": "Het voorgevoel van de beloning drijft je aan, niet de dwang."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-05",
+      "kop": "De gouden regel van verandering",
+      "kernzin": "Je kan een slechte gewoonte niet wissen. Je kan ze wel vervangen door een andere handeling.",
+      "uitleg": "Houd het signaal en de beloning gelijk en kies een nieuwe handeling. Wie bij stress rookt voor rust, kan bijvoorbeeld wandelen voor rust.",
+      "voorbeeld": "Je pakt bij verveling je gsm voor afleiding. Pak nu een boek voor dezelfde afleiding.",
+      "onthoud": "Behoud signaal en beloning, vervang de routine.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je snackt elke avond voor de tv uit verveling. Wat past bij de gouden regel?",
+          "opties": [
+            "De snack vervangen door iets dat dezelfde afleiding geeft.",
+            "Gewoon meer wilskracht gebruiken.",
+            "Het signaal en de beloning allebei schrappen."
+          ],
+          "juist": 0,
+          "feedback": "Het verlangen blijft bestaan. Je geeft het een andere uitweg."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-06",
+      "kop": "Geloof en groep helpen veranderen",
+      "kernzin": "Blijvend veranderen lukt beter als je gelooft dat het kan, en groepen helpen daarbij.",
+      "uitleg": "Duhigg toont aan de hand van Alcoholics Anonymous hoe verhalen en steun van anderen het geloof in verandering versterken. Wie in een groep werkt, houdt vaak beter vol dan wie alleen werkt.",
+      "voorbeeld": "Drie collega's stoppen samen met suiker in hun koffie en moedigen elkaar aan.",
+      "onthoud": "Zoek steun, want geloof groeit in een groep.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil een nieuwe gewoonte volhouden. Wat past het best bij Duhigg?",
+          "opties": [
+            "Een groep of maatje zoeken die je steunt.",
+            "Het geheim houden voor anderen.",
+            "Enkel op wilskracht vertrouwen."
+          ],
+          "juist": 1,
+          "feedback": "Groepen versterken het geloof dat verandering kan. Dat helpt om vol te houden."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-07",
+      "kop": "Sleutelgewoontes",
+      "kernzin": "Eén sleutelgewoonte kan een kettingreactie van andere veranderingen op gang brengen.",
+      "uitleg": "Bij het bedrijf Alcoa koos topman Paul O'Neill voor één doel: veiligheid op het werk. Dat veranderde ook andere gewoontes in het bedrijf. Volgens het boek steeg de beurswaarde met 27 miljard dollar.",
+      "voorbeeld": "Je begint met wandelen na het werk. Daarna eet je misschien gezonder en ga je vroeger slapen.",
+      "onthoud": "Begin met één gewoonte die andere meeneemt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een sleutelgewoonte?",
+          "opties": [
+            "Een gewoonte die andere gewoontes mee verandert.",
+            "Een gewoonte die je maar één keer per week doet.",
+            "Een gewoonte die je nooit kan veranderen."
+          ],
+          "juist": 0,
+          "feedback": "Zo'n gewoonte werkt als een domino-steen: verandert ze, dan volgen andere veranderingen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-08",
+      "kop": "Een goed verhaal, geen harde wetenschap",
+      "kernzin": "Het gewoontemodel is nuttig voor jezelf, maar minder bewezen voor bedrijven en samenlevingen.",
+      "uitleg": "Duhigg is journalist, geen wetenschapper. Recensenten vinden de eerste helft van het boek het sterkst. Psycholoog Timothy Wilson vond het boeiend, maar zag niet altijd hoe je de voorbeelden in raad omzet. Zie het model als hulpmiddel, niet als wet.",
+      "voorbeeld": "Je test drie weken een nieuwe routine en kijkt of ze voor jou werkt.",
+      "onthoud": "Gebruik het model, maar toets het aan je eigen ervaring.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gezonde houding tegenover het gewoontemodel?",
+          "opties": [
+            "Het afwijzen als onzin.",
+            "Het gebruiken als hulpmiddel dat je zelf test.",
+            "Het als wet zien die altijd geldt."
+          ],
+          "juist": 2,
+          "feedback": "Het model is handig, maar niet in elk domein even sterk bewezen."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-06",
+  "gecontroleerd": true
+}

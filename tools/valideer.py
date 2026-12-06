@@ -1,0 +1,54 @@
+"""Controleert de boekbestanden in data/ tegen de regels uit het plan.
+
+Gebruik: python3 tools/valideer.py
+Stopt met een foutmelding (exitcode 1) als iets niet klopt.
+"""
+import json, sys, glob, os
+
+MAP = os.path.join(os.path.dirname(__file__), "..", "data")
+fouten = []
+alle_ids = set()
+
+
+def fout(boek, tekst):
+    fouten.append(f"{boek}: {tekst}")
+
+
+for pad in sorted(glob.glob(os.path.join(MAP, "*.json"))):
+    naam = os.path.basename(pad)
+    if naam == "boeken.json":
+        continue
+    b = json.load(open(pad, encoding="utf-8"))
+    for veld in ("id", "titel", "auteur", "uitgave", "categorie", "kleur", "inleiding", "ideeen", "gemaakt", "gecontroleerd"):
+        if veld not in b:
+            fout(naam, f"veld '{veld}' ontbreekt")
+    if not 8 <= len(b.get("ideeen", [])) <= 15:
+        fout(naam, "een boek heeft 8 tot 15 ideeën")
+    for i in b.get("ideeen", []):
+        wie = f"{naam} {i.get('id')}"
+        if i["id"] in alle_ids:
+            fout(wie, "id is niet uniek")
+        alle_ids.add(i["id"])
+        if len(i["kop"].split()) > 8:
+            fout(wie, "kop is langer dan 8 woorden")
+        if len(i["kernzin"]) > 140:
+            fout(wie, f"kernzin is {len(i['kernzin'])} tekens (max 140)")
+        if len(i["uitleg"]) > 280:
+            fout(wie, f"uitleg is {len(i['uitleg'])} tekens (max 280)")
+        for veld in ("voorbeeld", "onthoud"):
+            if not i.get(veld):
+                fout(wie, f"'{veld}' ontbreekt")
+        if not 1 <= len(i["quiz"]) <= 3:
+            fout(wie, "een idee heeft 1 tot 3 quizvragen")
+        for v in i["quiz"]:
+            if len(v["opties"]) != 3:
+                fout(wie, "meerkeuze heeft precies 3 opties")
+            if not 0 <= v["juist"] < len(v["opties"]):
+                fout(wie, "juiste optie bestaat niet")
+            if not v.get("feedback"):
+                fout(wie, "feedback ontbreekt")
+
+if fouten:
+    print("\n".join(fouten))
+    sys.exit(1)
+print(f"Alles in orde: {len(alle_ids)} ideeën gecontroleerd.")

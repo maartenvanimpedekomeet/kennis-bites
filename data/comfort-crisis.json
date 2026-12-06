@@ -1,0 +1,222 @@
+{
+  "id": "comfort-crisis",
+  "titel": "The Comfort Crisis",
+  "auteur": "Michael Easter",
+  "uitgave": {
+    "uitgever": "Rodale Books",
+    "jaar": 2021
+  },
+  "categorie": "gezondheid-en-gedrag",
+  "kleur": "#2f6f5e",
+  "inleiding": "Easter betoogt dat het moderne leven ons te veel comfort geeft. Dat maakt ons fysiek en mentaal zwakker. Hij toont hoe je met kleine, bewuste stukjes ongemak sterker en tevredener wordt.",
+  "bronnen": [
+    "https://www.shortform.com/blog/michael-easters-the-comfort-crisis/",
+    "https://fourminutebooks.com/the-comfort-crisis-summary/",
+    "https://penguinrandomhouse.com/books/634446/the-comfort-crisis-by-michael-easter"
+  ],
+  "ideeen": [
+    {
+      "id": "comfort-crisis-01",
+      "kop": "Te veel comfort maakt ons ziek",
+      "kernzin": "Gemak lost veel problemen op, maar het neemt ook de uitdagingen weg die ons gezond hielden.",
+      "uitleg": "Onze voorouders moesten bewegen, honger verdragen en veel buiten zijn. Dat is bijna verdwenen. Easter ziet daar een verband met de stijging van ziektes zoals diabetes, obesitas, angst en depressie.",
+      "voorbeeld": "Je zit de hele dag, eet altijd binnen handbereik en scrolt als je je verveelt. Niets daarvan voelt moeilijk.",
+      "onthoud": "Een beetje ongemak hoort bij een gezond leven.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Jan neemt altijd de lift, laat elke dag eten leveren en voelt zich futloos. Welke uitleg past bij Easter?",
+          "opties": [
+            "Hij heeft vooral nog meer comfort nodig.",
+            "Hij mist de lichamelijke uitdaging waarvoor ons lichaam gebouwd is.",
+            "Het ligt enkel aan zijn leeftijd."
+          ],
+          "juist": 1,
+          "feedback": "Easter zegt dat het gebrek aan beweging en uitdaging onze gezondheid kost. Meer comfort maakt het erger."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-02",
+      "kop": "Ons lichaam past niet bij nu",
+      "kernzin": "Ons lichaam is gebouwd voor een leven van duizenden jaren geleden, niet voor het moderne leven.",
+      "uitleg": "Wetenschappers noemen dit een evolutionaire mismatch: een eigenschap die vroeger hielp, maar nu niet meer past. Onze stressreactie hielp om te vechten of te vluchten. Bij een toets helpt ze niet. Als ze lang aanhoudt, maakt ze ziek.",
+      "voorbeeld": "Je hart bonkt voor een spreekbeurt, alsof er een leeuw voor je staat.",
+      "onthoud": "Wat vroeger hielp, kan nu schaden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk voorbeeld is een evolutionaire mismatch?",
+          "opties": [
+            "Een razende hartslag voor een presentatie, alsof je moet vluchten.",
+            "Zweten als je hard loopt.",
+            "Honger krijgen na een dag zonder eten."
+          ],
+          "juist": 0,
+          "feedback": "Vluchten of vechten was vroeger nuttig. Bij een presentatie helpt het niet. Dat is net de mismatch."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-03",
+      "kop": "De stad kost ons rust",
+      "kernzin": "Drukte en lawaai in de stad stressen ons, omdat ons brein ze als dreiging leest.",
+      "uitleg": "Mensen leefden lang in groepen van ongeveer 150, het getal van Dunbar. In een stad zien we veel onbekenden. Harde geluiden in de natuur wijzen meestal op gevaar. Daarom spant ons lichaam zich aan, ook als er niets aan de hand is.",
+      "voorbeeld": "Na een dag in een drukke winkelstraat ben je moe, ook al deed je weinig.",
+      "onthoud": "Drukte en lawaai belasten je, ook als je het niet merkt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom stresst stadslawaai ons volgens Easter?",
+          "opties": [
+            "Omdat we in steden minder slapen.",
+            "Omdat ons brein harde geluiden met gevaar associeert.",
+            "Omdat steden zo vuil zijn."
+          ],
+          "juist": 2,
+          "feedback": "In de natuur betekent lawaai vaak gevaar. Ons lichaam reageert nog altijd zo, ook in de stad."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-04",
+      "kop": "Natuur werkt tegen stress",
+      "kernzin": "Al vijftien minuten in de natuur verlaagt gevoelens van angst, somberheid en boosheid.",
+      "uitleg": "Easter geeft een ritme. Elke week minstens drie pauzes van twintig minuten, zelfs in een stadspark. Elke maand vijf uur op het platteland. Elk jaar drie dagen in wilde natuur, zonder gsm-bereik.",
+      "voorbeeld": "Je eet je boterham op een bank in het park, niet aan je bureau.",
+      "onthoud": "Plan natuur in, in kleine en grote stukken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je hebt maar twintig minuten tijd op een drukke werkdag. Wat past bij Easter?",
+          "opties": [
+            "Een wandeling in het park.",
+            "Een korte pauze met je gsm.",
+            "Nog snel enkele mails beantwoorden."
+          ],
+          "juist": 0,
+          "feedback": "Easter raadt wekelijks korte natuurpauzes aan, ook in een stadspark."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vaak raadt Easter een trip van drie dagen in wilde natuur aan?",
+          "opties": [
+            "Eén keer per jaar.",
+            "Elke maand.",
+            "Elke week."
+          ],
+          "juist": 1,
+          "feedback": "Easter stelt één trip per jaar voor. Na enkele dagen kan je brein ontspannen."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-05",
+      "kop": "Kies een uitdaging die echt moeilijk is",
+      "kernzin": "Een uitdaging met ongeveer 50% kans op slagen maakt je sterker en zelfzekerder.",
+      "uitleg": "Falen is vandaag zelden gevaarlijk, maar ons brein is nog altijd bang ervoor. Kies iets moeilijks, maar niet levensgevaarlijk, op jouw niveau. Deel het niet op sociale media, want dan gaat het over aandacht.",
+      "voorbeeld": "Je schrijft je in voor een tocht van 30 km, terwijl je nu hooguit 15 km stapt.",
+      "onthoud": "Zoek een uitdaging waarbij slagen niet zeker is.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke uitdaging past het best bij Easters advies?",
+          "opties": [
+            "Een tocht waarvan je denkt dat je maar half kans hebt om hem af te maken, zonder levensgevaar.",
+            "Iets doen wat je zeker lukt.",
+            "Een uitdaging kiezen omdat een vriend die ook deed."
+          ],
+          "juist": 0,
+          "feedback": "Easter wil een uitdaging op jouw niveau, moeilijk maar niet levensgevaarlijk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom raadt Easter af om je uitdaging op sociale media te delen?",
+          "opties": [
+            "Omdat het dan om aandacht gaat in plaats van om jezelf uitdagen.",
+            "Omdat je dan te veel tips krijgt.",
+            "Omdat je het plan dan niet meer mag veranderen."
+          ],
+          "juist": 1,
+          "feedback": "Delen verschuift de aandacht naar likes. De uitdaging zelf telt."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-06",
+      "kop": "Beweeg zoals je voorouders",
+      "kernzin": "Mensen zijn gebouwd om ver te stappen, te lopen en zware spullen te dragen.",
+      "uitleg": "De Hadza in Tanzania leven zoals vroege jagers-verzamelaars en bewegen veel meer dan de meeste Amerikanen. Easter raadt rucken aan: met een zware rugzak ver stappen. Zo train je kracht en uithouding tegelijk.",
+      "voorbeeld": "Je vult een rugzak met flessen water en stapt een uur door het bos.",
+      "onthoud": "Stappen en dragen is natuurlijke training.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is rucken?",
+          "opties": [
+            "Gewichten heffen in een fitnesszaal.",
+            "Met een zware rugzak ver stappen.",
+            "Heel snel sprinten."
+          ],
+          "juist": 2,
+          "feedback": "Rucken is stappen met een belaste rugzak. Dat past bij wat ons lichaam van nature doet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat toont het voorbeeld van de Hadza volgens Easter?",
+          "opties": [
+            "Dat ons lichaam gemaakt is om veel te bewegen.",
+            "Dat sporten overbodig is.",
+            "Dat je beter alleen in de natuur woont."
+          ],
+          "juist": 0,
+          "feedback": "De Hadza bewegen veel en zijn fit. Ons lichaam is hetzelfde, maar onze omgeving is anders."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-07",
+      "kop": "Leer honger verdragen",
+      "kernzin": "Niet elk hongergevoel hoeft meteen gestild te worden. Eet pas bij echte honger.",
+      "uitleg": "Vroeger aten mensen één of twee keer per dag en verdroegen ze honger. Nu zijn we omringd door eten dat sterk prikkelt. Easter raadt aan om echte honger van trek te onderscheiden en af en toe te vasten.",
+      "voorbeeld": "Je pakt een koekje omdat het er ligt, niet omdat je honger hebt.",
+      "onthoud": "Vraag je af: heb ik honger of heb ik trek?",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je grijpt tijdens een saaie vergadering naar een zak chips. Wat past bij Easters advies?",
+          "opties": [
+            "Eerst een glas water drinken en nagaan of het echte honger is.",
+            "Meteen de hele zak opeten.",
+            "Nog extra snacks klaarleggen."
+          ],
+          "juist": 1,
+          "feedback": "Water drinken en even wachten helpt om echte honger van trek te onderscheiden. Heb je een medische reden, praat dan eerst met je arts voor je gaat vasten."
+        }
+      ]
+    },
+    {
+      "id": "comfort-crisis-08",
+      "kop": "Durf je te vervelen",
+      "kernzin": "Wie zich laat vervelen en alleen is met zijn gedachten, komt dichter bij zichzelf.",
+      "uitleg": "Onze gsm vult elke lege minuut. Easter zegt dat het goed is om je gedachten ook naar lastige plekken te laten gaan. Dat helpt voor creativiteit en geluk. Een goed begin is naar bomen kijken in plaats van naar een scherm.",
+      "voorbeeld": "Je wacht op de bus en laat je gsm in je zak.",
+      "onthoud": "Een lege minuut hoeft niet gevuld te worden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Easter aan bij een lege minuut, zoals wachten op de bus?",
+          "opties": [
+            "Je gedachten laten gaan en rondkijken.",
+            "Je gsm tevoorschijn halen.",
+            "Muziek opzetten om niets te hoeven denken."
+          ],
+          "juist": 1,
+          "feedback": "Verveling geeft je brein ruimte. Dat is goed voor creativiteit en rust."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-06",
+  "gecontroleerd": true
+}
