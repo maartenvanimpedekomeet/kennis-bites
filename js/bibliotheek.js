@@ -88,11 +88,13 @@ export async function toonBoek(app, id) {
       <p class="klein">${veilig(boek.uitgave.uitgever)}, ${boek.uitgave.jaar}</p>
     </section>
     <p class="inleiding">${veilig(boek.inleiding)}</p>
+    <a class="knop knop-groot" href="#/lees/${boek.id}/1">Start met lezen</a>
     <h2>Ideeën (${boek.ideeen.length})</h2>
     <ol class="ideeenlijst">
       ${boek.ideeen.map((i) => `
-        <li><span class="idee-kop">${veilig(i.kop)}</span>
-            <span class="idee-kern">${veilig(i.kernzin)}</span></li>`).join("")}
+        <li><a class="idee-link" href="#/lees/${boek.id}/${boek.ideeen.indexOf(i) + 1}">
+            <span class="idee-kop">${veilig(i.kop)}</span>
+            <span class="idee-kern">${veilig(i.kernzin)}</span></a></li>`).join("")}
     </ol>
     <details class="bronnen">
       <summary>Bronnen</summary>

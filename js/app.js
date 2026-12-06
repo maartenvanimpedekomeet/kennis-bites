@@ -2,13 +2,17 @@
 // De app is één pagina. Het stuk na # in de URL (bv. #/boek/comfort-crisis)
 // bepaalt welk scherm getoond wordt. Dat heet "hash-routing".
 import { toonBibliotheek, toonBoek } from "./bibliotheek.js";
+import { toonIdee, stopLezer } from "./lezer.js";
 
 const app = document.getElementById("app");
 
 async function toonScherm() {
   const delen = location.hash.replace(/^#\/?/, "").split("/");
   try {
-    if (delen[0] === "boek" && delen[1]) {
+    if (delen[0] !== "lees") stopLezer();
+    if (delen[0] === "lees" && delen[1]) {
+      await toonIdee(app, delen[1], delen[2]);
+    } else if (delen[0] === "boek" && delen[1]) {
       await toonBoek(app, delen[1]);
     } else {
       await toonBibliotheek(app);
