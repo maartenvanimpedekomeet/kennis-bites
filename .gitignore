@@ -1,0 +1,5 @@
+# Geheimen: nooit committen (zie fase 6)
+.env
+*.key
+# Systeembestanden
+.DS_Store
