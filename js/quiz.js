@@ -12,7 +12,7 @@ function schud(lijst) {
   return kopie;
 }
 
-// Vult één scherm met één vraag. naAntwoord() wordt opgeroepen na het kiezen.
+// Vult één scherm met één vraag. naAntwoord(juist) wordt opgeroepen na het kiezen.
 export function maakVraag(scherm, idee, nr, naAntwoord) {
   const vraag = idee.quiz[nr];
   // De opties staan telkens in een andere volgorde, zodat je de plaats niet onthoudt.
@@ -47,6 +47,6 @@ export function maakVraag(scherm, idee, nr, naAntwoord) {
       <p class="hint">Swipe omhoog om verder te gaan.</p>`;
 
     bewaarAntwoord(idee.id, nr, keuze.juist);
-    naAntwoord();
+    naAntwoord(keuze.juist);
   });
 }

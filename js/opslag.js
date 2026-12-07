@@ -9,6 +9,7 @@ function leeg() {
     bewaardeBoeken: [], // ids van bewaarde boeken
     gelezen: {},        // boek-id -> lijst van gelezen idee-ids
     quizscores: {},     // idee-id -> per vraag 1 (juist), 0 (fout) of null (nog niet)
+    // herhaling en vandaag worden bijgehouden door herhaling.js
   };
 }
 
@@ -20,9 +21,9 @@ function laad() {
   }
 }
 
-const data = laad();
+export const data = laad();
 
-function bewaar() {
+export function bewaar() {
   try {
     localStorage.setItem(SLEUTEL, JSON.stringify(data));
   } catch (fout) {

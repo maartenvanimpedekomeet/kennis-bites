@@ -1,6 +1,7 @@
 // Overzicht van wat je bewaarde ("stash").
 import { veilig, laadJson } from "./hulp.js";
 import { isBewaard, wisselBewaard, isBoekBewaard, wisselBoekBewaard } from "./opslag.js";
+import { volgBewaard } from "./herhaling.js";
 
 export async function toonStash(app) {
   const { boeken } = await laadJson("data/boeken.json");
@@ -35,7 +36,7 @@ export async function toonStash(app) {
         : "<p>Nog niets. Je kan een boek bewaren op zijn pagina.</p>"}`;
 
     app.querySelectorAll("button[data-idee]").forEach((knop) =>
-      knop.addEventListener("click", () => { wisselBewaard(knop.dataset.idee); teken(); }));
+      knop.addEventListener("click", () => { wisselBewaard(knop.dataset.idee); volgBewaard(knop.dataset.idee); teken(); }));
     app.querySelectorAll("button[data-boek]").forEach((knop) =>
       knop.addEventListener("click", () => { wisselBoekBewaard(knop.dataset.boek); teken(); }));
   }
