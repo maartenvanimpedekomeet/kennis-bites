@@ -31,6 +31,34 @@ export function bewaar() {
   }
 }
 
+// Eenmalige herstelling: bij deze vragen stond het verkeerde antwoord als juist.
+// Wat je toen scoorde, klopt dus niet. We wissen enkel die scores.
+const HERSTELD = {
+  "comfort-crisis-03": [0], "comfort-crisis-04": [1], "comfort-crisis-05": [1],
+  "comfort-crisis-06": [0], "comfort-crisis-07": [0], "comfort-crisis-08": [0],
+  "youre-not-listening-01": [0], "youre-not-listening-02": [0], "youre-not-listening-03": [0, 1],
+  "youre-not-listening-04": [0], "youre-not-listening-05": [0], "youre-not-listening-06": [0],
+  "youre-not-listening-07": [0], "youre-not-listening-08": [0],
+  "power-of-habit-01": [0, 1], "power-of-habit-04": [0], "power-of-habit-06": [0],
+  "power-of-habit-08": [0],
+};
+
+if (!data.quizHersteld) {
+  for (const [id, vragen] of Object.entries(HERSTELD)) {
+    const rij = data.quizscores[id];
+    if (!rij || !vragen.some((nr) => rij[nr] === 0 || rij[nr] === 1)) continue;
+    for (const nr of vragen) if (nr < rij.length) rij[nr] = null;
+    // Ook uit de herhaling, tenzij je het idee zelf met een ster bewaarde
+    // of een andere vraag ervan echt fout had.
+    const item = data.herhaling?.[id];
+    if (!item || rij.includes(0)) continue;
+    if (data.bewaard.includes(id)) Object.assign(item, { vak: 1, fout: false });
+    else delete data.herhaling[id];
+  }
+  data.quizHersteld = true;
+  bewaar();
+}
+
 // Zet een id in de lijst, of haalt het eruit als het er al stond.
 function wissel(lijst, id) {
   const plek = lijst.indexOf(id);

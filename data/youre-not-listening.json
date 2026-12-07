@@ -31,7 +31,7 @@
             "Het maakt hem afhankelijk van jou.",
             "Het zorgt dat hij minder vrienden nodig heeft."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Wie weet dat er iemand luistert, durft meer en voelt zich minder alleen."
         }
       ]
@@ -52,7 +52,7 @@
             "Let ook op toon en gedrag en vraagt rustig door.",
             "De woorden letterlijk nemen."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Luisteren omvat ook hoe iets gezegd wordt. Een rustige vraag nodigt uit om meer te vertellen."
         }
       ]
@@ -73,7 +73,7 @@
             "Oei, wat is er gebeurd?",
             "Ik ben ooit mijn gsm kwijtgeraakt, dat was erg."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Een open vraag richt de aandacht op de spreker. De andere reacties gaan over jezelf."
         },
         {
@@ -84,7 +84,7 @@
             "Ja, dan ben je een gesprekspartner zonder interesse.",
             "Ja, tenzij de ander erom vraagt."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Een gesprek is geven en nemen. Let op dat support en shift in evenwicht blijven."
         }
       ]
@@ -105,7 +105,7 @@
             "Luisteren naar wat jullie gemeen hebben en daar op verder gaan.",
             "Zo snel mogelijk veel persoonlijke vragen stellen."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Gemeenschappelijke punten bouwen vertrouwen op. Een rij vragen geeft juist een gevoel van ondervraging."
         }
       ]
@@ -126,7 +126,7 @@
             "Zeggen dat je dat al wist.",
             "Er niet op ingaan, want je kent haar toch."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Wat je van iemand weet, is nooit alles. Mensen veranderen, dus blijf luisteren."
         }
       ]
@@ -147,7 +147,7 @@
             "Vragen wat dit voor haar betekent.",
             "Zeggen dat ze dit al verteld heeft."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Je zoekt naar de reden achter het verhaal. Haastig advies of afkappen lost dat niet op."
         }
       ]
@@ -168,7 +168,7 @@
             "Je afvragen waarom de ander dit vertelt.",
             "Je antwoord alvast voorbereiden."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Zo blijft je aandacht bij de spreker. Je antwoord voorbereiden haalt je er net uit."
         }
       ]
@@ -189,7 +189,7 @@
             "Vragen: 'Wacht, ik begrijp het niet, kan je dat uitleggen?'",
             "Doen alsof je het begrijpt."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Een misverstand rechtzetten kan het gesprek verdiepen. Gokken laat het probleem bestaan."
         }
       ]

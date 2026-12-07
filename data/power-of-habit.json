@@ -31,7 +31,7 @@
             "Wil, gedrag en resultaat.",
             "Plan, actie en controle."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Duhigg noemt ze cue, routine en reward."
         },
         {
@@ -42,7 +42,7 @@
             "Het gevoel van even beter voelen.",
             "Het naar de koelkast lopen."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "De beloning is wat je brein als winst ervaart. Het lopen is de handeling."
         }
       ]
@@ -105,7 +105,7 @@
             "Een zware straf bij falen.",
             "Een lange lijst met regels."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Het voorgevoel van de beloning drijft je aan, niet de dwang."
         }
       ]
@@ -147,7 +147,7 @@
             "Het geheim houden voor anderen.",
             "Enkel op wilskracht vertrouwen."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Groepen versterken het geloof dat verandering kan. Dat helpt om vol te houden."
         }
       ]
@@ -189,7 +189,7 @@
             "Het gebruiken als hulpmiddel dat je zelf test.",
             "Het als wet zien die altijd geldt."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Het model is handig, maar niet in elk domein even sterk bewezen."
         }
       ]

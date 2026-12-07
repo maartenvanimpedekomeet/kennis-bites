@@ -73,7 +73,7 @@
             "Omdat ons brein harde geluiden met gevaar associeert.",
             "Omdat steden zo vuil zijn."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "In de natuur betekent lawaai vaak gevaar. Ons lichaam reageert nog altijd zo, ook in de stad."
         }
       ]
@@ -105,7 +105,7 @@
             "Elke maand.",
             "Elke week."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Easter stelt één trip per jaar voor. Na enkele dagen kan je brein ontspannen."
         }
       ]
@@ -137,7 +137,7 @@
             "Omdat je dan te veel tips krijgt.",
             "Omdat je het plan dan niet meer mag veranderen."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Delen verschuift de aandacht naar likes. De uitdaging zelf telt."
         }
       ]
@@ -158,7 +158,7 @@
             "Met een zware rugzak ver stappen.",
             "Heel snel sprinten."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Rucken is stappen met een belaste rugzak. Dat past bij wat ons lichaam van nature doet."
         },
         {
@@ -190,7 +190,7 @@
             "Meteen de hele zak opeten.",
             "Nog extra snacks klaarleggen."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Water drinken en even wachten helpt om echte honger van trek te onderscheiden. Heb je een medische reden, praat dan eerst met je arts voor je gaat vasten."
         }
       ]
@@ -211,7 +211,7 @@
             "Je gsm tevoorschijn halen.",
             "Muziek opzetten om niets te hoeven denken."
           ],
-          "juist": 1,
+          "juist": 0,
           "feedback": "Verveling geeft je brein ruimte. Dat is goed voor creativiteit en rust."
         }
       ]

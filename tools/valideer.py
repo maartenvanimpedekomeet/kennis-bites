@@ -1,6 +1,8 @@
 """Controleert de boekbestanden in data/ tegen de regels uit het plan.
 
 Gebruik: python3 tools/valideer.py
+         python3 tools/valideer.py --toon   (toont elke vraag met het aangeduide antwoord)
+Het script kan niet weten welk antwoord inhoudelijk juist is: lees daarvoor --toon na.
 Stopt met een foutmelding (exitcode 1) als iets niet klopt.
 """
 import json, sys, glob, os
@@ -45,6 +47,8 @@ for pad in sorted(glob.glob(os.path.join(MAP, "*.json"))):
                 fout(wie, "meerkeuze heeft precies 3 opties")
             if not 0 <= v["juist"] < len(v["opties"]):
                 fout(wie, "juiste optie bestaat niet")
+            elif "--toon" in sys.argv:
+                print(f"{i['id']}  {v['vraag']}\n    -> {v['opties'][v['juist']]}")
             if not v.get("feedback"):
                 fout(wie, "feedback ontbreekt")
 
