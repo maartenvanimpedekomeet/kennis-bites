@@ -2,10 +2,22 @@
 // naar het volgende. Dat "vastklikken" per scherm doet CSS (scroll-snap).
 // Na het gekozen boek loopt de stroom door met de andere boeken.
 import { veilig, laadJson } from "./hulp.js";
-import { maakVraag, scoreVanIdee } from "./quiz.js";
+import { maakVraag } from "./quiz.js";
+import { scoreVanIdee, markeerGelezen, isBewaard, wisselBewaard } from "./opslag.js";
 
 // Eén toetsenbordluisteraar tegelijk, anders stapelen ze zich op.
 let toetsLuisteraar = null;
+
+// Een idee telt pas als gelezen als het even in beeld blijft.
+// Zo telt razendsnel voorbij swipen niet mee.
+const LEESTIJD_MS = 2000;
+let leesTimer = null;
+
+function tekenSter(knop) {
+  const aan = isBewaard(knop.dataset.idee);
+  knop.textContent = aan ? "★" : "☆";
+  knop.setAttribute("aria-pressed", aan);
+}
 
 export async function toonIdee(app, boekId, nummer) {
   const { boeken } = await laadJson("data/boeken.json");
@@ -58,6 +70,7 @@ export async function toonIdee(app, boekId, nummer) {
     boek.ideeen.forEach((idee, index) => {
       nieuwScherm(boek, index, "idee").innerHTML = `
         <article class="kaartje">
+          <button type="button" class="ster" data-idee="${idee.id}" aria-label="Bewaar dit idee"></button>
           <h1>${veilig(idee.kop)}</h1>
           <p class="kernzin">${veilig(idee.kernzin)}</p>
           <p class="uitleg">${veilig(idee.uitleg)}</p>
@@ -81,6 +94,15 @@ export async function toonIdee(app, boekId, nummer) {
       <a class="knop" href="#/">Naar de bibliotheek</a>
     </article>`;
 
+  stroom.querySelectorAll(".ster").forEach(tekenSter);
+  stroom.addEventListener("click", (e) => {
+    const knop = e.target.closest(".ster");
+    if (!knop) return;
+    wisselBewaard(knop.dataset.idee);
+    // Hetzelfde idee kan maar één keer in de stroom staan, dus enkel deze ster.
+    tekenSter(knop);
+  });
+
   // Welk scherm staat in beeld? Het laatste dat boven het midden begint.
   let huidig = -1;
   function werkBij() {
@@ -89,7 +111,11 @@ export async function toonIdee(app, boekId, nummer) {
     schermen.forEach((s, i) => { if (s.element.offsetTop <= midden) nu = i; });
     if (nu === huidig) return;
     huidig = nu;
-    const { boek, index } = schermen[nu];
+    const { element, boek, index } = schermen[nu];
+    clearTimeout(leesTimer);
+    if (element.classList.contains("idee")) {
+      leesTimer = setTimeout(() => markeerGelezen(boek.id, boek.ideeen[index].id), LEESTIJD_MS);
+    }
     lezer.style.setProperty("--kleur", boek.kleur);
     const terug = lezer.querySelector(".terug");
     terug.href = `#/boek/${boek.id}`;
@@ -155,6 +181,7 @@ function tekenOverzicht(scherm, boek) {
 
 // Opruimen als we het leesscherm verlaten.
 export function stopLezer() {
+  clearTimeout(leesTimer);
   document.body.classList.remove("leest");
   if (toetsLuisteraar) {
     document.removeEventListener("keydown", toetsLuisteraar);

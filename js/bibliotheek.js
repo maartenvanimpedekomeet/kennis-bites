@@ -1,6 +1,7 @@
 // Overzicht van de boeken (met filter en zoekveld) en de pagina van één boek.
 
 import { veilig, laadJson } from "./hulp.js";
+import { gelezenIn, scoreVanBoek, scoreVanIdee, isBoekBewaard, wisselBoekBewaard, isBewaard } from "./opslag.js";
 
 export async function toonBibliotheek(app) {
   const { categorieen, boeken } = await laadJson("data/boeken.json");
@@ -38,7 +39,7 @@ export async function toonBibliotheek(app) {
           <span class="boek-cat">${veilig(categorieen[b.categorie] ?? b.categorie)}</span>
           <span class="boek-titel">${veilig(b.titel)}</span>
           <span class="boek-auteur">${veilig(b.auteur)}</span>
-          <span class="boek-aantal">${b.aantalIdeeen} ideeën</span>
+          <span class="boek-aantal">${gelezenIn(b.id).length} van ${b.aantalIdeeen} ideeën gelezen</span>
         </a>`).join("")
       : "<p>Geen boeken gevonden.</p>";
   }
@@ -69,6 +70,22 @@ export async function toonBoek(app, id) {
     .map((url) => `<li><a href="${veilig(url)}" target="_blank" rel="noopener">${veilig(new URL(url).hostname)}</a></li>`)
     .join("");
 
+  // Enkel ids die nog in het boek staan, tellen mee.
+  const gelezen = new Set(gelezenIn(boek.id));
+  const aantal = boek.ideeen.filter((i) => gelezen.has(i.id)).length;
+  const score = scoreVanBoek(boek);
+  const eersteOngelezen = boek.ideeen.findIndex((i) => !gelezen.has(i.id));
+  const startNummer = eersteOngelezen === -1 ? 1 : eersteOngelezen + 1;
+  const startTekst = aantal === 0 ? "Start met lezen" : eersteOngelezen === -1 ? "Opnieuw lezen" : "Verder lezen";
+  const stand = (idee) => {
+    const s = scoreVanIdee(idee);
+    return [
+      gelezen.has(idee.id) ? "✓ gelezen" : "",
+      s.beantwoord ? `quiz ${s.juist}/${s.totaal}` : "",
+      isBewaard(idee.id) ? "★ bewaard" : "",
+    ].filter(Boolean).join(" · ");
+  };
+
   app.innerHTML = `
     <a class="terug" href="#/">← Bibliotheek</a>
     <section class="boek-kop" style="background:${boek.kleur}">
@@ -77,17 +94,35 @@ export async function toonBoek(app, id) {
       <p class="klein">${veilig(boek.uitgave.uitgever)}, ${boek.uitgave.jaar}</p>
     </section>
     <p class="inleiding">${veilig(boek.inleiding)}</p>
-    <a class="knop knop-groot" href="#/lees/${boek.id}/1">Start met lezen</a>
+    <div class="voortgang">
+      <label for="balk">${aantal} van ${boek.ideeen.length} ideeën gelezen</label>
+      <progress id="balk" max="${boek.ideeen.length}" value="${aantal}" style="accent-color:${boek.kleur}"></progress>
+      <p>${score.beantwoord ? `Quiz: ${score.juist} van ${score.beantwoord} juist` : "Nog geen quizvragen beantwoord"}</p>
+    </div>
+    <div class="boek-knoppen">
+      <a class="knop" href="#/lees/${boek.id}/${startNummer}">${startTekst}</a>
+      <button type="button" id="bewaar-boek" class="knop knop-zacht"></button>
+    </div>
     <h2>Ideeën (${boek.ideeen.length})</h2>
     <ol class="ideeenlijst">
       ${boek.ideeen.map((i) => `
         <li><a class="idee-link" href="#/lees/${boek.id}/${boek.ideeen.indexOf(i) + 1}">
             <span class="idee-kop">${veilig(i.kop)}</span>
-            <span class="idee-kern">${veilig(i.kernzin)}</span></a></li>`).join("")}
+            <span class="idee-kern">${veilig(i.kernzin)}</span>
+            <span class="klein">${stand(i)}</span></a></li>`).join("")}
     </ol>
     <details class="bronnen">
       <summary>Bronnen</summary>
       <p>De ideeën zijn in eigen woorden geschreven op basis van deze pagina's. Ze zijn gecontroleerd tegen die bronnen, niet tegen het boek zelf.</p>
       <ul>${bronnen}</ul>
     </details>`;
+
+  const bewaarKnop = app.querySelector("#bewaar-boek");
+  const tekenKnop = () => {
+    const aan = isBoekBewaard(boek.id);
+    bewaarKnop.textContent = aan ? "★ Boek bewaard" : "☆ Bewaar boek";
+    bewaarKnop.setAttribute("aria-pressed", aan);
+  };
+  bewaarKnop.addEventListener("click", () => { wisselBoekBewaard(boek.id); tekenKnop(); });
+  tekenKnop();
 }

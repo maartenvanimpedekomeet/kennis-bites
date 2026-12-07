@@ -1,24 +1,6 @@
 // Quizvragen tonen en nakijken.
 import { veilig } from "./hulp.js";
-
-// Scores per idee. Ze blijven enkel bestaan tot je de pagina herlaadt;
-// echt bewaren (localStorage) komt in fase 4.
-const scores = new Map(); // idee-id -> Map(vraagnummer -> true/false)
-
-// Het eerste antwoord telt. Zo blijft de score eerlijk als je terugscrolt.
-function bewaarAntwoord(ideeId, nr, juist) {
-  if (!scores.has(ideeId)) scores.set(ideeId, new Map());
-  if (!scores.get(ideeId).has(nr)) scores.get(ideeId).set(nr, juist);
-}
-
-export function scoreVanIdee(idee) {
-  const antwoorden = scores.get(idee.id);
-  return {
-    juist: antwoorden ? [...antwoorden.values()].filter(Boolean).length : 0,
-    beantwoord: antwoorden ? antwoorden.size : 0,
-    totaal: idee.quiz.length,
-  };
-}
+import { bewaarAntwoord } from "./opslag.js";
 
 // Zet de volgorde van een lijst door elkaar (Fisher-Yates).
 function schud(lijst) {

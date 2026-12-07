@@ -14,7 +14,11 @@ body {
   line-height: 1.55;
   font-size: 1.05rem;
 }
-.kop { padding: 1rem 1.25rem; border-bottom: 1px solid var(--lijn); background: #fff; }
+.kop {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 1rem 1.25rem; border-bottom: 1px solid var(--lijn); background: #fff;
+}
+.kop-link { color: var(--tekst); text-decoration: none; font-weight: 600; padding: .4rem 0; }
 .logo { font-weight: 700; font-size: 1.2rem; color: var(--tekst); text-decoration: none; }
 main { max-width: 52rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
 h1 { font-size: 1.8rem; margin: 0 0 1rem; line-height: 1.2; }
@@ -141,4 +145,23 @@ body.leest main { max-width: none; padding: 0; }
   .kaartje { padding: 1.1rem; }
   .kaartje h1 { font-size: 1.35rem; }
   .kernzin { font-size: 1.15rem; }
+}
+
+/* Bewaren en voortgang */
+.ster {
+  float: right; width: 48px; height: 48px; margin: -.5rem -.5rem .25rem .5rem; padding: 0;
+  border: 0; background: none; cursor: pointer; font-size: 1.8rem; line-height: 1; color: var(--kleur);
+}
+.voortgang { margin-top: 1.25rem; }
+.voortgang label { display: block; font-weight: 600; }
+.voortgang progress { width: 100%; height: .9rem; }
+.voortgang p { margin: .25rem 0 0; color: var(--zacht); }
+.boek-knoppen { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.25rem; }
+button.knop { font: inherit; font-weight: 600; cursor: pointer; }
+button.knop-zacht { border: 1px solid var(--lijn); }
+.idee-link .klein { display: block; color: var(--zacht); }
+.bewaardlijst { list-style: none; padding: 0; }
+.bewaardlijst li {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: .6rem 0; border-bottom: 1px solid var(--lijn);
 }
