@@ -2,7 +2,9 @@
   "categorieen": {
     "gezondheid-en-gedrag": "Gezondheid en gedrag",
     "communicatie": "Communicatie",
-    "gewoontes": "Gewoontes"
+    "gewoontes": "Gewoontes",
+    "relaties": "Relaties",
+    "persoonlijke-groei": "Persoonlijke groei"
   },
   "boeken": [
     {
@@ -29,6 +31,51 @@
       "auteur": "Charles Duhigg",
       "categorie": "gewoontes",
       "kleur": "#b25b2a",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "science-of-trust",
+      "titel": "The Science of Trust",
+      "auteur": "John Gottman",
+      "categorie": "relaties",
+      "kleur": "#8c3f4d",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "how-to-talk-to-anyone",
+      "titel": "How to Talk to Anyone",
+      "auteur": "Leil Lowndes",
+      "categorie": "communicatie",
+      "kleur": "#2b5f86",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "how-to-win-friends",
+      "titel": "How to Win Friends and Influence People",
+      "auteur": "Dale Carnegie",
+      "categorie": "communicatie",
+      "kleur": "#80601a",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "boundaries",
+      "titel": "Boundaries",
+      "auteur": "Henry Cloud en John Townsend",
+      "categorie": "relaties",
+      "kleur": "#3f6b3a",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
+    },
+    {
+      "id": "notes-on-being-a-man",
+      "titel": "Notes on Being a Man",
+      "auteur": "Scott Galloway",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#45506e",
       "aantalIdeeen": 8,
       "gecontroleerd": true
     }

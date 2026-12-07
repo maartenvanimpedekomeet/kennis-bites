@@ -1,12 +1,15 @@
 // De leesstroom: elk idee en elke quizvraag is één scherm, en je swipet omhoog
 // naar het volgende. Dat "vastklikken" per scherm doet CSS (scroll-snap).
-// Na het gekozen boek loopt de stroom door met de andere boeken.
+// Na het gekozen boek loopt de stroom door met de volgende boeken.
 import { veilig, laadJson } from "./hulp.js";
 import { maakVraag } from "./quiz.js";
 import { tekening } from "./tekeningen.js";
 import { maakStroom, bijStoppen } from "./stroom.js";
 import { maakRonde, volgBewaard } from "./herhaling.js";
 import { scoreVanIdee, markeerGelezen, isBewaard, wisselBewaard } from "./opslag.js";
+
+// Niet alle boeken tegelijk laden: dat wordt traag op een gsm.
+const BOEKEN_IN_STROOM = 3;
 
 // Een idee telt pas als gelezen als het even in beeld blijft.
 // Zo telt razendsnel voorbij swipen niet mee.
@@ -27,8 +30,8 @@ export async function toonIdee(app, boekId, nummer) {
     app.innerHTML = `<p>Dit boek is nog niet klaar.</p><a href="#/">Terug naar de bibliotheek</a>`;
     return;
   }
-  // Eerst het gekozen boek, daarna de rest.
-  const volgorde = [...klaar.slice(start), ...klaar.slice(0, start)];
+  // Eerst het gekozen boek, daarna de volgende.
+  const volgorde = [...klaar.slice(start), ...klaar.slice(0, start)].slice(0, BOEKEN_IN_STROOM);
   const reeks = await Promise.all(volgorde.map((b) => laadJson(`data/${b.id}.json`)));
 
   const schermen = []; // { element, boek, index } in de volgorde van de stroom
@@ -79,8 +82,8 @@ export async function toonIdee(app, boekId, nummer) {
 
   nieuwScherm(reeks[reeks.length - 1], reeks[reeks.length - 1].ideeen.length - 1).innerHTML = `
     <article class="kaartje">
-      <h2>Je bent helemaal rond</h2>
-      <p>Je hebt alle boeken gezien.</p>
+      <h2>Tijd voor een pauze</h2>
+      <p>Wil je verder? Kies een volgend boek in de bibliotheek.</p>
       <a class="knop" href="#/">Naar de bibliotheek</a>
     </article>`;
 

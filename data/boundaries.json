@@ -1,0 +1,193 @@
+{
+  "id": "boundaries",
+  "titel": "Boundaries",
+  "auteur": "Henry Cloud en John Townsend",
+  "uitgave": {
+    "uitgever": "Zondervan",
+    "jaar": 1992
+  },
+  "categorie": "relaties",
+  "kleur": "#3f6b3a",
+  "inleiding": "Over grenzen: wat is van mij en wat niet? De auteurs zijn psychologen die vanuit een christelijke visie schrijven. Ze tonen wanneer je ja zegt en hoe je nee zegt.",
+  "bronnen": [
+    "https://www.bible.com/reading-plans/4835-boundaries-101/day/1",
+    "https://www.bible.com/reading-plans/4835-boundaries-101/day/2",
+    "https://www.bible.com/reading-plans/4835-boundaries-101/day/3",
+    "https://www.bible.com/reading-plans/4835-boundaries-101/day/5",
+    "https://www.wls.edu/boundaries/",
+    "https://accounseling.org/?p=4747",
+    "https://www.pursuegod.org/the-10-laws-of-boundaries/"
+  ],
+  "ideeen": [
+    {
+      "id": "boundaries-01",
+      "kop": "Een grens toont wat van jou is",
+      "kernzin": "Een grens laat zien waar jij stopt en een ander begint.",
+      "uitleg": "Daardoor weet je waarvoor je verantwoordelijk bent: je eigen gevoelens, houding en gedrag. Zonder die lijn neem je gemakkelijk alles van anderen op je.",
+      "voorbeeld": "Een collega is slechtgezind. Je merkt het, maar zijn humeur is niet jouw taak.",
+      "onthoud": "Weet wat van jou is.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een grens volgens de auteurs?",
+          "opties": [
+            "Ze maakt duidelijk waarvoor jij verantwoordelijk bent.",
+            "Ze houdt alle mensen op afstand.",
+            "Ze bepaalt wat anderen moeten voelen."
+          ],
+          "juist": 0,
+          "feedback": "Een grens gaat over eigenaarschap van wat bij jou hoort."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-02",
+      "kop": "Verantwoordelijk voor, en tegenover",
+      "kernzin": "Je bent verantwoordelijk voor jezelf en tegenover anderen, niet voor alles wat anderen doen.",
+      "uitleg": "Je kan zorgen voor iemand en steun bieden zonder hun keuzes over te nemen. Dat onderscheid voorkomt uitputting en verwijten.",
+      "voorbeeld": "Je helpt een vriend met zijn administratie, maar hij belt zelf de bank.",
+      "onthoud": "Steunen is niet overnemen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een vriend stelt zijn rekeningen steeds uit. Wat past hier?",
+          "opties": [
+            "Helpen nadenken, maar de verantwoordelijkheid bij hem laten.",
+            "Voortaan alles voor hem betalen en regelen.",
+            "Hem nooit meer willen zien."
+          ],
+          "juist": 0,
+          "feedback": "Je bent er voor hem zonder zijn taak over te nemen."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-03",
+      "kop": "Rugzak en rotsblok",
+      "kernzin": "Een rotsblok draag je samen. Je eigen rugzak draag je zelf.",
+      "uitleg": "Een zware crisis is een last die iemand niet alleen aankan: help dan. De gewone dagelijkse taken zijn ieders eigen rugzak. Wie die twee verwart, raakt overbelast of laat anderen niets leren.",
+      "voorbeeld": "Na een overlijden kook je voor de buur. Zijn gewone was doe je niet blijvend.",
+      "onthoud": "Help bij het rotsblok, niet elke rugzak.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een voorbeeld van een 'rotsblok'?",
+          "opties": [
+            "Iemand die door een zware crisis niet meer verder kan.",
+            "Iemand die geen zin heeft om zijn bureau op te ruimen.",
+            "Iemand die liever niet zelf zijn mails beantwoordt."
+          ],
+          "juist": 0,
+          "feedback": "Een crisis is te zwaar om alleen te dragen. Gewone taken niet."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-04",
+      "kop": "Een hek met een poort",
+      "kernzin": "Grenzen zijn geen muren: ze laten het goede binnen en houden het schadelijke buiten.",
+      "uitleg": "Een goede grens kan open en dicht. Wie alles buitensluit, mist ook steun en verbondenheid. Wie niets tegenhoudt, wordt overlopen.",
+      "voorbeeld": "Je laat hulp van een collega toe, maar niet zijn kleinerende opmerkingen.",
+      "onthoud": "Open waar het kan, dicht waar het moet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke houding past bij een hek met een poort?",
+          "opties": [
+            "Steun toelaten en kwetsend gedrag begrenzen.",
+            "Met niemand nog iets delen.",
+            "Alles toestaan om de vrede te bewaren."
+          ],
+          "juist": 0,
+          "feedback": "Een grens is selectief: ze sluit niet alles af."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-05",
+      "kop": "'Nee' is de eerste grens",
+      "kernzin": "Het meest basale woord om een grens te trekken is nee.",
+      "uitleg": "Wie nooit nee zegt, geeft anderen de regie over zijn tijd en energie. Een rustig en duidelijk nee is genoeg: je hoeft er geen aanval van te maken.",
+      "voorbeeld": "'Nee, dit weekend lukt me niet.'",
+      "onthoud": "Een kort, rustig nee mag.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke reactie trekt een duidelijke en rustige grens?",
+          "opties": [
+            "Nee, dat lukt mij deze week niet.",
+            "Euh, misschien, we zien wel, ik weet niet.",
+            "Jij vraagt ook altijd te veel, egoïst!"
+          ],
+          "juist": 0,
+          "feedback": "Duidelijk en kalm werkt beter dan vaag of aanvallend."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-06",
+      "kop": "Zeg waar je staat",
+      "kernzin": "Anderen kunnen je grenzen pas respecteren als je ze uitspreekt.",
+      "uitleg": "Met woorden toon je wat je wil, voelt en niet aanvaardt. Wie zwijgt en verwacht dat de ander het raadt, blijft teleurgesteld.",
+      "voorbeeld": "'Ik antwoord na 18 uur niet meer op werkberichten.'",
+      "onthoud": "Spreek je grens uit.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je stoort je aan late werkberichten. Wat helpt?",
+          "opties": [
+            "Zelf duidelijk zeggen wanneer je niet antwoordt.",
+            "Hopen dat ze het vanzelf merken.",
+            "Elke nacht antwoorden en inwendig boos zijn."
+          ],
+          "juist": 0,
+          "feedback": "Een uitgesproken grens is te begrijpen en te respecteren."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-07",
+      "kop": "Wat je zaait, oogst je",
+      "kernzin": "Gedrag heeft gevolgen. Wie die steeds wegneemt, ontneemt de ander een les.",
+      "uitleg": "De auteurs noemen dit de wet van zaaien en oogsten: oorzaak en gevolg. Als jij telkens de gevolgen opvangt, voelt de ander geen reden om te veranderen.",
+      "voorbeeld": "Je zoon vergeet zijn turnzak. Je brengt die niet elke keer na.",
+      "onthoud": "Laat gevolgen hun werk doen, waar het veilig is.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een volwassen huisgenoot vergeet steeds zijn afwas. Wat past bij dit idee?",
+          "opties": [
+            "De afwas niet telkens voor hem doen, zodat hij het gevolg merkt.",
+            "Alles zwijgend zelf blijven doen.",
+            "Zijn vergeetachtigheid goedpraten bij anderen."
+          ],
+          "juist": 0,
+          "feedback": "Wie de gevolgen wegneemt, houdt het gedrag in stand."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-08",
+      "kop": "Neem zelf het initiatief",
+      "kernzin": "Wacht niet passief af: een grens stellen vraagt dat jij zelf iets onderneemt.",
+      "uitleg": "Zeg vooraf en rustig wat je nodig hebt, in plaats van te zwijgen tot je ontploft. Dat is voor beide kanten eerlijker.",
+      "voorbeeld": "Voor het drukke rapportenmoment spreek je af wie wat doet.",
+      "onthoud": "Handel voor de emmer overloopt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een initiatief nemen?",
+          "opties": [
+            "Vooraf bespreken wat wel en niet haalbaar is.",
+            "Zwijgen tot het te veel wordt en dan uitvallen.",
+            "Wachten tot iemand anders je moeheid opmerkt."
+          ],
+          "juist": 0,
+          "feedback": "Op tijd zelf het gesprek openen voorkomt ontploffingen."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-07",
+  "gecontroleerd": true
+}

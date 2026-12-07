@@ -1,0 +1,189 @@
+{
+  "id": "how-to-win-friends",
+  "titel": "How to Win Friends and Influence People",
+  "auteur": "Dale Carnegie",
+  "uitgave": {
+    "uitgever": "Simon & Schuster",
+    "jaar": 1936
+  },
+  "categorie": "communicatie",
+  "kleur": "#80601a",
+  "inleiding": "Een klassieker over omgaan met mensen. Carnegie raadt aan minder te bekritiseren, oprecht te waarderen en te vertrekken vanuit wat de ander bezighoudt.",
+  "bronnen": [
+    "https://www.britannica.com/topic/How-to-Win-Friends-and-Influence-People",
+    "https://www.hubspot.com/sales/how-to-win-friends-and-influence-people-summary",
+    "https://www.shortform.com/blog/how-to-win-friends-and-influence-people-principles/"
+  ],
+  "ideeen": [
+    {
+      "id": "how-to-win-friends-01",
+      "kop": "Kritiek maakt mensen defensief",
+      "kernzin": "Wie veroordeelt of klaagt, krijgt vooral verdediging terug. Probeer eerst te begrijpen.",
+      "uitleg": "Carnegie raadt aan om te bedenken waarom iemand zo handelt voor je oordeelt. Wie zich aangevallen voelt, zoekt redenen om gelijk te hebben.",
+      "voorbeeld": "Een collega is te laat. Je vraagt wat er gebeurde in plaats van te sakkeren.",
+      "onthoud": "Eerst begrijpen, dan pas iets zeggen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een collega vergat een afspraak. Wat past bij Carnegie?",
+          "opties": [
+            "Eerst nagaan waarom het misliep.",
+            "Meteen zeggen dat die altijd slordig is.",
+            "Erover klagen bij anderen."
+          ],
+          "juist": 0,
+          "feedback": "Kritiek en geklaag wekken verdediging. Begrip opent het gesprek."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-02",
+      "kop": "Waardeer oprecht",
+      "kernzin": "Gemeende waardering werkt. Vleierij is niet hetzelfde.",
+      "uitleg": "Mensen willen zich belangrijk voelen. Carnegie vraagt om te zoeken wat iemand werkelijk goed doet en dat te zeggen. Lege lof wordt doorzien.",
+      "voorbeeld": "'Bedankt dat je de zaal klaarzette, dat scheelde me veel werk.'",
+      "onthoud": "Zeg wat je echt waardeert.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat onderscheidt waardering van vleierij?",
+          "opties": [
+            "Waardering is gemeend en gebaseerd op iets echts.",
+            "Waardering is altijd langer.",
+            "Vleierij komt enkel van vreemden."
+          ],
+          "juist": 0,
+          "feedback": "Het verschil zit in de oprechtheid."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-03",
+      "kop": "Vertrek van wat de ander wil",
+      "kernzin": "Wil je iemand in beweging krijgen, toon dan wat het voor die persoon betekent.",
+      "uitleg": "Mensen denken vooral aan hun eigen wensen. Over wat jij nodig hebt praten helpt weinig als de ander niet ziet wat erin zit.",
+      "voorbeeld": "Niet: 'Ik wil dat het stil is.' Wel: 'Als het stil is, ben je sneller klaar en kan je buiten spelen.'",
+      "onthoud": "Verbind jouw vraag met hun belang.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil dat een kind opruimt. Welke aanpak past bij Carnegie?",
+          "opties": [
+            "Tonen wat het kind eraan heeft, zoals sneller kunnen spelen.",
+            "Zeggen dat jij rommel vervelend vindt en daarmee uit.",
+            "Dreigen tot het gebeurt."
+          ],
+          "juist": 0,
+          "feedback": "Je vertrekt vanuit wat de ander zelf wil."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-04",
+      "kop": "Een naam doet ertoe",
+      "kernzin": "Onthoud iemands naam en gebruik die: voor de meeste mensen is dat belangrijk.",
+      "uitleg": "Een naam gebruiken toont dat je iemand als persoon ziet. Overdrijf niet. Lukt onthouden moeilijk, vraag het dan gerust nog eens.",
+      "voorbeeld": "'Goeiemorgen, Samira' in plaats van enkel 'Hallo'.",
+      "onthoud": "Gebruik iemands naam met aandacht.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je bent iemands naam vergeten. Wat is respectvol?",
+          "opties": [
+            "Vriendelijk vragen om de naam nog eens te zeggen.",
+            "Zomaar een naam gokken.",
+            "De persoon voortaan vermijden."
+          ],
+          "juist": 0,
+          "feedback": "De moeite doen om de naam te kennen toont respect."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-05",
+      "kop": "Een ruzie win je niet",
+      "kernzin": "De beste manier om een discussie te winnen is ze niet laten ontsporen.",
+      "uitleg": "Wie verliest, voelt zich gekrenkt en verandert zelden van mening. Hou je kalm, luister eerst, zoek waar je het eens bent en geef eigen fouten toe.",
+      "voorbeeld": "'Op dat punt heb je gelijk. Mag ik uitleggen waar ik anders kijk?'",
+      "onthoud": "Kalm blijven overtuigt meer dan doordrukken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Iemand valt je voorstel fel aan. Wat doe je eerst?",
+          "opties": [
+            "Rustig luisteren en zoeken waar je het eens bent.",
+            "Luider spreken tot de ander zwijgt.",
+            "Bewijzen dat de ander dom redeneert."
+          ],
+          "juist": 0,
+          "feedback": "Eerst luisteren en overeenkomst zoeken houdt de deur open."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-06",
+      "kop": "Zeg niet 'je hebt het fout'",
+      "kernzin": "Toon respect voor iemands mening, ook als je die niet deelt.",
+      "uitleg": "Iemand rechtstreeks fout noemen raakt het zelfbeeld. Stel liever een vraag of zeg dat jij het anders begreep en samen wil nakijken.",
+      "voorbeeld": "'Ik had een ander cijfer in gedachten. Zullen we het opzoeken?'",
+      "onthoud": "Verschil van mening zonder gezichtsverlies.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin past hier?",
+          "opties": [
+            "Ik begreep het anders, zullen we samen kijken?",
+            "Dat is gewoon fout.",
+            "Je weet er duidelijk niets van."
+          ],
+          "juist": 0,
+          "feedback": "Zo kan de ander bijsturen zonder af te gaan."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-07",
+      "kop": "Begin met waardering, dan de fout",
+      "kernzin": "Wie feedback geeft, begint het best met iets wat goed ging.",
+      "uitleg": "Daarna wijs je voorzichtig op wat beter kan en laat je zien dat het te herstellen is. Zo houdt iemand moed om het aan te pakken.",
+      "voorbeeld": "'Je opbouw is sterk. Als je het slot korter maakt, komt het nog beter over.'",
+      "onthoud": "Eerst het goede, dan de haalbare stap.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke feedback volgt dit advies?",
+          "opties": [
+            "Je inleiding is helder. De cijfers kunnen we nog samen nakijken.",
+            "Dit trekt op niets.",
+            "Alles is perfect, ook al zie ik fouten."
+          ],
+          "juist": 0,
+          "feedback": "Je start met iets echts en maakt de verbetering haalbaar."
+        }
+      ]
+    },
+    {
+      "id": "how-to-win-friends-08",
+      "kop": "Vraag in plaats van te bevelen",
+      "kernzin": "Een vraag geeft meer ruimte en medewerking dan een bevel.",
+      "uitleg": "Wie mag meedenken, voelt zich gerespecteerd en neemt de taak makkelijker op. Laat ook ruimte zodat iemand zijn gezicht niet verliest.",
+      "voorbeeld": "'Hoe zouden we dit tegen vrijdag kunnen rondkrijgen?'",
+      "onthoud": "Vraag mee te denken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke formulering past bij dit idee?",
+          "opties": [
+            "Kan jij bekijken hoe we dit best aanpakken?",
+            "Doe dit nu.",
+            "Je moet niet nadenken, alleen uitvoeren."
+          ],
+          "juist": 0,
+          "feedback": "Een vraag nodigt uit tot meedenken en meewerken."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-07",
+  "gecontroleerd": true
+}

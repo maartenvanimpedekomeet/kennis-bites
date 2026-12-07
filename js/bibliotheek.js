@@ -15,7 +15,7 @@ export async function toonBibliotheek(app) {
     <h1>Bibliotheek</h1>
     <p class="ondertitel">Eén idee per keer. Neem rustig de tijd.</p>
     <div class="filters">
-      <input id="zoek" type="search" placeholder="Zoek op titel" aria-label="Zoek op titel">
+      <input id="zoek" type="search" placeholder="Zoek op titel of auteur" aria-label="Zoek op titel of auteur">
       <div id="categorieen" class="chips" role="group" aria-label="Categorie"></div>
     </div>
     <div id="rooster" class="rooster"></div>`;
@@ -34,7 +34,7 @@ export async function toonBibliotheek(app) {
   function tekenBoeken() {
     const lijst = beschikbaar.filter((b) =>
       (gekozen === "alle" || b.categorie === gekozen) &&
-      b.titel.toLowerCase().includes(zoek.toLowerCase()));
+      `${b.titel} ${b.auteur}`.toLowerCase().includes(zoek.toLowerCase()));
     rooster.innerHTML = lijst.length
       ? lijst.map((b) => `
         <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}">

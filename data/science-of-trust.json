@@ -1,0 +1,191 @@
+{
+  "id": "science-of-trust",
+  "titel": "The Science of Trust",
+  "auteur": "John Gottman",
+  "uitgave": {
+    "uitgever": "W. W. Norton",
+    "jaar": 2011
+  },
+  "categorie": "relaties",
+  "kleur": "#8c3f4d",
+  "inleiding": "Gottman onderzoekt hoe vertrouwen tussen partners groeit en afbrokkelt. De kern is afstemming: de ander willen en kunnen begrijpen, vooral in gewone momenten en na een ruzie.",
+  "bronnen": [
+    "https://wwnorton.co.uk/books/9780393705959-the-science-of-trust",
+    "https://ccp.net.au/understanding-your-partners-inner-world-how-attunement-relates-to-the-health-of-adult-relationships/",
+    "https://www.huffpost.com/entry/sliding-door-moments-the-doorway-to-building-trust_us_5892fff9e4b0aa61e8f53545",
+    "https://community.thriveglobal.com/repair-your-relationship-after-fight/",
+    "https://www.gottman.com/blog/what-makes-love-last-exclusive-interview-with-john-gottman/"
+  ],
+  "ideeen": [
+    {
+      "id": "science-of-trust-01",
+      "kop": "Afstemmen op de ander",
+      "kernzin": "Vertrouwen groeit als je de binnenwereld van je partner wil en kan begrijpen en respecteren.",
+      "uitleg": "Gottman noemt dit attunement, of afstemming. Het gaat niet enkel om willen: je hebt ook de vaardigheid nodig. Die kan je oefenen.",
+      "voorbeeld": "Je partner komt stil thuis. Je vraagt wat er speelt en luistert, zonder meteen raad te geven.",
+      "onthoud": "Afstemmen is willen én kunnen begrijpen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat past het best bij afstemming?",
+          "opties": [
+            "Nieuwsgierig vragen wat er bij je partner speelt.",
+            "Meteen zeggen hoe het probleem opgelost moet worden.",
+            "Wachten tot je partner er zelf drie keer over begint."
+          ],
+          "juist": 0,
+          "feedback": "Afstemming draait om begrijpen en respecteren wat er in de ander omgaat."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-02",
+      "kop": "Kleine momenten beslissen veel",
+      "kernzin": "Alledaagse momenten waarop je partner contact zoekt, bouwen vertrouwen op of breken het af.",
+      "uitleg": "Gottman spreekt van 'sliding door moments': kleine keuzemomenten. Een opmerking over een onbeleefde chauffeur kan al een vraag om contact zijn.",
+      "voorbeeld": "Je partner zegt: 'Kijk eens wat een lucht.' Je kijkt even mee.",
+      "onthoud": "Kleine momenten tellen op.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je partner vertelt iets kleins terwijl je op je gsm kijkt. Wat bouwt vertrouwen op?",
+          "opties": [
+            "Even opkijken en reageren.",
+            "Knikken zonder te luisteren en verder scrollen.",
+            "Zeggen dat alleen belangrijke dingen aandacht vragen."
+          ],
+          "juist": 0,
+          "feedback": "Ook een klein verzoek om contact verdient een reactie."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-03",
+      "kop": "Wegkijken gebeurt vaak gedachteloos",
+      "kernzin": "Een gemiste vraag om contact is meestal geen kwade wil, maar de missers stapelen zich wel op.",
+      "uitleg": "Je hoeft niet elk moment perfect te reageren. Het patroon telt: wie telkens wegdraait, holt het vertrouwen langzaam uit.",
+      "voorbeeld": "Elke avond antwoord je 'hm' vanachter je laptop. Na maanden vertelt de ander minder.",
+      "onthoud": "Let op het patroon, niet op één misser.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ziet Gottman de meeste gemiste vragen om contact?",
+          "opties": [
+            "Als onoplettendheid die zich na verloop van tijd opstapelt.",
+            "Als een bewuste poging om de ander te kwetsen.",
+            "Als iets zonder enig gevolg."
+          ],
+          "juist": 0,
+          "feedback": "Het is zelden kwade wil, maar herhaling doet wel schade."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-04",
+      "kop": "Neem verantwoordelijkheid na een misser",
+      "kernzin": "Een ruzie na een gemiste reactie kan je oplossen als je jouw aandeel erkent. Ontwijken laat de pijn groeien.",
+      "uitleg": "Zonder herstel loopt de kwetsing op tot wat Gottman een 'regrettable incident' noemt. Eén keer is niet het einde, een terugkerend patroon zonder herstel is wel schadelijk.",
+      "voorbeeld": "Je was kortaf. Later zeg je: 'Dat lag aan mij, ik luisterde niet.'",
+      "onthoud": "Erken jouw deel en herstel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is volgens dit idee het schadelijkst?",
+          "opties": [
+            "Een terugkerend patroon van kwetsen zonder herstel.",
+            "Eén enkele ruzie die je daarna uitpraat.",
+            "Toegeven dat je zelf fout zat."
+          ],
+          "juist": 0,
+          "feedback": "Ruzies komen voor. Het uitblijven van herstel breekt het vertrouwen."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-05",
+      "kop": "Onafgewerkte ruzies blijven hangen",
+      "kernzin": "Wat niet uitgepraat is, blijft actief in je geheugen en blijft pijn doen.",
+      "uitleg": "Dit sluit aan bij het Zeigarnik-effect: onafgemaakte zaken onthouden we beter dan afgewerkte. Na erkennen, goedmaken en begrijpen kan je het loslaten.",
+      "voorbeeld": "Een opmerking van vorige zomer duikt bij elke nieuwe discussie weer op.",
+      "onthoud": "Uitpraten helpt om los te laten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom komt een oude, niet uitgesproken ruzie vaak terug?",
+          "opties": [
+            "Omdat onafgemaakte zaken beter in het geheugen blijven.",
+            "Omdat mensen graag ruzie maken.",
+            "Omdat tijd elke kwetsing vanzelf versterkt."
+          ],
+          "juist": 0,
+          "feedback": "Dat is het Zeigarnik-effect: onaf blijft actief."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-06",
+      "kop": "De negatieve bril",
+      "kernzin": "Na veel geschonden vertrouwen ga je zelfs neutrale of lieve dingen negatief opvatten.",
+      "uitleg": "Gottman noemt dit 'negative sentiment override'. Je zoekt dan verborgen bedoelingen. Die bril is moeilijk weer af te zetten, dus herstel liefst vroeg.",
+      "voorbeeld": "Je partner brengt bloemen mee en je denkt: wat heeft die uitgespookt?",
+      "onthoud": "Merk je argwaan op voor ze de norm wordt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een teken van de negatieve bril?",
+          "opties": [
+            "Achter een vriendelijk gebaar meteen een bijbedoeling zoeken.",
+            "Blij zijn met een onverwacht compliment.",
+            "Vragen wat de ander precies bedoelde en het antwoord geloven."
+          ],
+          "juist": 0,
+          "feedback": "Met die bril lees je ook goede dingen als verdacht."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-07",
+      "kop": "Praat na zonder opnieuw te ruziën",
+      "kernzin": "Bespreek een ruzie pas als jullie rustig zijn: eerst ieders gevoelens, dan ieders kijk.",
+      "uitleg": "In de herstelmethode van Gottman noemt elk eerst wat die voelde. Daarna spreekt één persoon in de ik-vorm, de ander vat samen en vraagt of het klopt. Pas dan wissel je.",
+      "voorbeeld": "'Ik voelde me alleen.' 'Dus je voelde je alleen toen ik wegging. Klopt dat?'",
+      "onthoud": "Eerst rustig, dan om de beurt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer wissel je van spreker en luisteraar?",
+          "opties": [
+            "Als de spreker zich begrepen voelt.",
+            "Zodra de luisteraar het oneens is.",
+            "Na precies tien seconden."
+          ],
+          "juist": 0,
+          "feedback": "Eerst moet de spreker zich begrepen voelen, dan draai je de rollen om."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-08",
+      "kop": "Begrip tonen is niet gelijk geven",
+      "kernzin": "Je kan iemands beleving erkennen zonder het ermee eens te zijn.",
+      "uitleg": "Julie Gottman benadrukt dit bij het herstellen. Daarna neem je jouw aandeel op, bied je excuses aan en spreekt elk iets af voor een volgende keer, als een positieve en haalbare vraag.",
+      "voorbeeld": "'Ik snap dat het zo aanvoelde. Mag ik je de volgende keer even bellen?'",
+      "onthoud": "Erkennen kan zonder instemmen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin erkent de ander zonder per se gelijk te geven?",
+          "opties": [
+            "Ik begrijp dat het voor jou zo voelde.",
+            "Je overdrijft, zo was het niet.",
+            "Goed, jij hebt gelijk en ik nooit."
+          ],
+          "juist": 0,
+          "feedback": "Erkennen gaat over de beleving van de ander, niet over wie wint."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-07",
+  "gecontroleerd": true
+}
