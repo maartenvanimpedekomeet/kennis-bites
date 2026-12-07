@@ -1,6 +1,7 @@
 // Overzicht van de boeken (met filter en zoekveld) en de pagina van één boek.
 
 import { veilig, laadJson } from "./hulp.js";
+import { tekening } from "./tekeningen.js";
 import { gelezenIn, scoreVanBoek, scoreVanIdee, isBoekBewaard, wisselBoekBewaard, isBewaard } from "./opslag.js";
 
 export async function toonBibliotheek(app) {
@@ -12,6 +13,7 @@ export async function toonBibliotheek(app) {
 
   app.innerHTML = `
     <h1>Bibliotheek</h1>
+    <p class="ondertitel">Eén idee per keer. Neem rustig de tijd.</p>
     <div class="filters">
       <input id="zoek" type="search" placeholder="Zoek op titel" aria-label="Zoek op titel">
       <div id="categorieen" class="chips" role="group" aria-label="Categorie"></div>
@@ -35,11 +37,13 @@ export async function toonBibliotheek(app) {
       b.titel.toLowerCase().includes(zoek.toLowerCase()));
     rooster.innerHTML = lijst.length
       ? lijst.map((b) => `
-        <a class="boek" href="#/boek/${b.id}" style="background:${b.kleur}">
+        <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}">
+          ${tekening(b.id)}
           <span class="boek-cat">${veilig(categorieen[b.categorie] ?? b.categorie)}</span>
           <span class="boek-titel">${veilig(b.titel)}</span>
           <span class="boek-auteur">${veilig(b.auteur)}</span>
           <span class="boek-aantal">${gelezenIn(b.id).length} van ${b.aantalIdeeen} ideeën gelezen</span>
+          <span class="boek-balk"><span style="width:${(100 * gelezenIn(b.id).length) / b.aantalIdeeen}%"></span></span>
         </a>`).join("")
       : "<p>Geen boeken gevonden.</p>";
   }
@@ -88,7 +92,8 @@ export async function toonBoek(app, id) {
 
   app.innerHTML = `
     <a class="terug" href="#/">← Bibliotheek</a>
-    <section class="boek-kop" style="background:${boek.kleur}">
+    <section class="boek-kop" style="--kleur:${boek.kleur}">
+      ${tekening(boek.id)}
       <h1>${veilig(boek.titel)}</h1>
       <p>${veilig(boek.auteur)}</p>
       <p class="klein">${veilig(boek.uitgave.uitgever)}, ${boek.uitgave.jaar}</p>
@@ -96,7 +101,7 @@ export async function toonBoek(app, id) {
     <p class="inleiding">${veilig(boek.inleiding)}</p>
     <div class="voortgang">
       <label for="balk">${aantal} van ${boek.ideeen.length} ideeën gelezen</label>
-      <progress id="balk" max="${boek.ideeen.length}" value="${aantal}" style="accent-color:${boek.kleur}"></progress>
+      <progress id="balk" max="${boek.ideeen.length}" value="${aantal}" style="--kleur:${boek.kleur}"></progress>
       <p>${score.beantwoord ? `Quiz: ${score.juist} van ${score.beantwoord} juist` : "Nog geen quizvragen beantwoord"}</p>
     </div>
     <div class="boek-knoppen">

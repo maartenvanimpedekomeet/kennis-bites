@@ -1,6 +1,8 @@
 // Het swipe-kader: schermvullend, één onderdeel per keer.
 // Gebruikt door de leesstroom en door het herhaalscherm.
 
+import { themaKnop, tekenThemaKnoppen } from "./thema.js";
+
 // Eén toetsenbordluisteraar tegelijk, anders stapelen ze zich op.
 let toetsLuisteraar = null;
 let opruimen = [];
@@ -13,13 +15,14 @@ export function maakStroom(app, bijScherm) {
     <div class="lezer">
       <div class="lezer-boven">
         <a class="terug"></a>
-        <span class="teller"></span>
+        <span class="lezer-rechts"><span class="teller"></span>${themaKnop}</span>
         <nav class="bolletjes" aria-label="Voortgang"></nav>
       </div>
       <div class="stroom"></div>
       <button type="button" class="verder" aria-label="Volgend scherm">↓</button>
     </div>`;
 
+  tekenThemaKnoppen();
   const lezer = app.querySelector(".lezer");
   const stroom = app.querySelector(".stroom");
   let huidig = -1;

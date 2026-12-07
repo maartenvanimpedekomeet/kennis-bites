@@ -7,6 +7,7 @@ import { stopStroom } from "./stroom.js";
 import { toonHerhaling } from "./herhaalscherm.js";
 import { setVanVandaag } from "./herhaling.js";
 import { toonStash } from "./stash.js";
+import "./thema.js";
 
 const app = document.getElementById("app");
 

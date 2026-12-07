@@ -3,7 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f2ea">
   <title>Kennis-bites</title>
+  <script>
+    // Meteen de juiste kleuren, vóór de pagina getekend wordt.
+    (function () {
+      var keuze;
+      try { keuze = localStorage.getItem("kennis-bites-thema"); } catch (e) {}
+      document.documentElement.dataset.thema =
+        keuze || (matchMedia("(prefers-color-scheme: dark)").matches ? "donker" : "licht");
+    })();
+  </script>
   <link rel="stylesheet" href="css/stijl.css">
 </head>
 <body>
@@ -13,6 +23,7 @@
       <a href="#/herhalen" class="kop-link" id="herhaal-link">↻ Herhalen</a>
       <a href="#/bewaard" class="kop-link">★ Bewaard</a>
     </nav>
+    <button type="button" class="thema-knop"></button>
   </header>
   <main id="app">
     <p>Even laden…</p>

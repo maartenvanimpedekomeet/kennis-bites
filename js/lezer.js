@@ -3,6 +3,7 @@
 // Na het gekozen boek loopt de stroom door met de andere boeken.
 import { veilig, laadJson } from "./hulp.js";
 import { maakVraag } from "./quiz.js";
+import { tekening } from "./tekeningen.js";
 import { maakStroom, bijStoppen } from "./stroom.js";
 import { maakRonde, volgBewaard } from "./herhaling.js";
 import { scoreVanIdee, markeerGelezen, isBewaard, wisselBewaard } from "./opslag.js";
@@ -44,7 +45,8 @@ export async function toonIdee(app, boekId, nummer) {
   reeks.forEach((boek, boekNr) => {
     if (boekNr > 0) {
       nieuwScherm(boek, 0).innerHTML = `
-        <div class="boek-kop" style="background:${boek.kleur}">
+        <div class="boek-kop" style="--kleur:${boek.kleur}">
+          ${tekening(boek.id)}
           <p class="klein">Volgend boek</p>
           <h2>${veilig(boek.titel)}</h2>
           <p>${veilig(boek.auteur)}</p>
@@ -54,6 +56,7 @@ export async function toonIdee(app, boekId, nummer) {
       nieuwScherm(boek, index, "idee").innerHTML = `
         <article class="kaartje">
           <button type="button" class="ster" data-idee="${idee.id}" aria-label="Bewaar dit idee"></button>
+          <p class="kaart-merk">${tekening(boek.id)}<span>Idee ${index + 1}</span></p>
           <h1>${veilig(idee.kop)}</h1>
           <p class="kernzin">${veilig(idee.kernzin)}</p>
           <p class="uitleg">${veilig(idee.uitleg)}</p>
