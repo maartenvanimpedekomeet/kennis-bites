@@ -1,17 +1,6 @@
 // Overzicht van de boeken (met filter en zoekveld) en de pagina van één boek.
 
-// Kleine hulpfunctie: maakt tekst veilig om in HTML te plaatsen.
-function veilig(tekst) {
-  const d = document.createElement("div");
-  d.textContent = tekst;
-  return d.innerHTML;
-}
-
-async function laadJson(pad) {
-  const antwoord = await fetch(pad);
-  if (!antwoord.ok) throw new Error(`Kon ${pad} niet laden`);
-  return antwoord.json();
-}
+import { veilig, laadJson } from "./hulp.js";
 
 export async function toonBibliotheek(app) {
   const { categorieen, boeken } = await laadJson("data/boeken.json");
