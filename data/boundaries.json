@@ -186,6 +186,132 @@
           "feedback": "Op tijd zelf het gesprek openen voorkomt ontploffingen."
         }
       ]
+    },
+    {
+      "id": "boundaries-09",
+      "kop": "Je macht stopt bij jezelf",
+      "kernzin": "Je hebt zeggenschap over je eigen reacties, niet over wie een ander is.",
+      "uitleg": "Wie een ander probeert te veranderen, raakt uitgeput. Richt je op wat jij zelf kan doen.",
+      "voorbeeld": "Je kan een vriend niet dwingen op tijd te komen. Je kan wel beslissen niet langer dan een kwartier te wachten.",
+      "onthoud": "Stuur wat van jou is.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover heb je zelf macht?",
+          "opties": [
+            "Over je eigen reacties.",
+            "Over het karakter van anderen.",
+            "Over wat anderen willen."
+          ],
+          "juist": 0,
+          "feedback": "Bij jezelf kan je beginnen."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-10",
+      "kop": "Respecteer ook hun grenzen",
+      "kernzin": "Wil je dat anderen jouw grens respecteren, respecteer dan die van hen.",
+      "uitleg": "Dat betekent ook een 'nee' van iemand anders aanvaarden zonder te straffen of te mokken.",
+      "voorbeeld": "Een collega wil niet ruilen van dienst. Je aanvaardt dat zonder verwijten.",
+      "onthoud": "Een nee geldt in twee richtingen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe hoort wederzijds respect voor grenzen eruit?",
+          "opties": [
+            "Ook het nee van een ander aanvaarden.",
+            "Enkel je eigen nee telt.",
+            "Aandringen tot de ander toegeeft."
+          ],
+          "juist": 0,
+          "feedback": "Wat je vraagt, geef je ook."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-11",
+      "kop": "Vrij om nee, dus vrij ja",
+      "kernzin": "Een ja is pas echt als je ook nee had kunnen zeggen.",
+      "uitleg": "Help je uit angst of om in de gunst te blijven, dan groeit er vaak wrok. De auteurs willen dat geven uit liefde komt.",
+      "voorbeeld": "Je helpt verhuizen omdat je wil, niet omdat je bang bent dat men boos wordt.",
+      "onthoud": "Geef vrij, niet uit angst.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is een ja oprecht?",
+          "opties": [
+            "Als je ook vrij was om nee te zeggen.",
+            "Als je bang was voor de reactie.",
+            "Als je geen keuze had."
+          ],
+          "juist": 0,
+          "feedback": "Vrijheid maakt een ja waardevol."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-12",
+      "kop": "Pijn is niet altijd schade",
+      "kernzin": "Een grens kan iemand teleurstellen zonder die persoon te schaden.",
+      "uitleg": "Weeg de pijn die je veroorzaakt eerlijk af. Ongemak hoort soms bij iets dat wel goed is.",
+      "voorbeeld": "Je kind is boos omdat de tablet uit moet. Dat doet even pijn, maar schaadt niet.",
+      "onthoud": "Teleurstelling mag.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil dat de auteurs maken?",
+          "opties": [
+            "Iets kan pijn doen zonder schade te geven.",
+            "Alle pijn is schade.",
+            "Grenzen doen nooit pijn."
+          ],
+          "juist": 0,
+          "feedback": "Boosheid van een ander bewijst niet dat je fout zit."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-13",
+      "kop": "Handel voor de wrok ontploft",
+      "kernzin": "Pak een probleem aan vanuit je waarden voor je uitbarst.",
+      "uitleg": "Wie lang slikt, reageert later vaak fel. Zeg tijdig en rustig wat je nodig hebt.",
+      "voorbeeld": "Na de tweede keer zeg je al dat je 's avonds geen werkberichten leest.",
+      "onthoud": "Spreek op tijd.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent proactief omgaan met grenzen?",
+          "opties": [
+            "Tijdig handelen vanuit je waarden.",
+            "Wachten tot je ontploft.",
+            "Hopen dat het vanzelf stopt."
+          ],
+          "juist": 0,
+          "feedback": "Vroeg spreken is zachter dan laat roepen."
+        }
+      ]
+    },
+    {
+      "id": "boundaries-14",
+      "kop": "Jaloezie houdt je vast",
+      "kernzin": "Staren naar wat een ander heeft, brengt je niet bij wat jij wil.",
+      "uitleg": "Jaloezie richt je aandacht buiten je eigen tuin. Vraag je liever af wat jij zelf kan doen.",
+      "voorbeeld": "Je benijdt iemands conditie. Je plant zelf drie wandelingen per week.",
+      "onthoud": "Kijk naar je eigen tuin.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt volgens de auteurs bij jaloezie?",
+          "opties": [
+            "Je richten op wat jij zelf kan doen.",
+            "Blijven vergelijken.",
+            "De ander minder gunnen."
+          ],
+          "juist": 0,
+          "feedback": "Je eigen stappen brengen je verder."
+        }
+      ]
     }
   ],
   "gemaakt": "2026-12-07",

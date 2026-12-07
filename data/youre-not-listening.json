@@ -12,7 +12,8 @@
   "bronnen": [
     "https://sive.rs/book/NotListening",
     "https://nextbigideaclub.com/magazine/conversational-narcissist-heres-find/23701/",
-    "https://www.penguin.co.uk/articles/2019/12/kate-murphy-on-the-habits-of-good-listeners"
+    "https://www.penguin.co.uk/articles/2019/12/kate-murphy-on-the-habits-of-good-listeners",
+    "https://readingraphics.com/book-summary-youre-not-listening/"
   ],
   "ideeen": [
     {
@@ -191,6 +192,216 @@
           ],
           "juist": 1,
           "feedback": "Een misverstand rechtzetten kan het gesprek verdiepen. Gokken laat het probleem bestaan."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-09",
+      "kop": "Niemand is saai",
+      "kernzin": "Met de juiste vragen blijkt bijna iedereen boeiend.",
+      "uitleg": "Volgens Murphy ligt het vaak aan de luisteraar als iemand saai lijkt: die heeft nog niet ontdekt wat de ander bezighoudt.",
+      "voorbeeld": "De stille buur blijkt een kenner van paddenstoelen.",
+      "onthoud": "Zoek het verhaal.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je als iemand saai lijkt?",
+          "opties": [
+            "Betere vragen stellen.",
+            "Het gesprek snel stoppen.",
+            "Zelf meer vertellen."
+          ],
+          "juist": 0,
+          "feedback": "Nieuwsgierigheid haalt verhalen boven."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-10",
+      "kop": "Niet meteen oplossen",
+      "kernzin": "Zeg niet te snel wat iemand voelt of moet doen.",
+      "uitleg": "Wie diagnoses of raad uitdeelt, snijdt het gesprek af. Open vragen helpen iemand zelf een antwoord te vinden.",
+      "voorbeeld": "In plaats van 'Zoek ander werk' vraag je: 'Wat zou je graag anders zien?'",
+      "onthoud": "Vragen voor raden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt iemand zelf een antwoord vinden?",
+          "opties": [
+            "Open vragen stellen.",
+            "Meteen een oplossing geven.",
+            "Zeggen dat je weet hoe het voelt."
+          ],
+          "juist": 0,
+          "feedback": "Raad kan later, als ernaar gevraagd wordt."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-11",
+      "kop": "Plak geen etiket",
+      "kernzin": "We steken mensen snel in een vakje en horen dan niet meer goed.",
+      "uitleg": "Een label zoals beroep, leeftijd of mening nodigt uit tot besluiten trekken. Elke persoon is meer dan dat.",
+      "voorbeeld": "Je denkt 'typisch puber' en mist dat er echt iets scheelt.",
+      "onthoud": "Mensen zijn meer dan een vakje.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevaar van een etiket?",
+          "opties": [
+            "Je trekt te snel conclusies.",
+            "Je onthoudt te veel details.",
+            "Je luistert te lang."
+          ],
+          "juist": 0,
+          "feedback": "Een vakje vervangt luisteren door invullen."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-12",
+      "kop": "Luister ook naar stiltes",
+      "kernzin": "Pauzes en stiltes kunnen veel vertellen.",
+      "uitleg": "Wie elke stilte meteen vult, mist wat nog moest komen. Geef de ander tijd.",
+      "voorbeeld": "Na 'Het gaat wel...' wacht je even. Dan komt de rest.",
+      "onthoud": "Laat de stilte even.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij een stilte?",
+          "opties": [
+            "Even wachten.",
+            "Snel iets over jezelf vertellen.",
+            "Van onderwerp veranderen."
+          ],
+          "juist": 0,
+          "feedback": "Een stilte is vaak een aanloop."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-13",
+      "kop": "Bewaar wat je toevertrouwd krijgt",
+      "kernzin": "Vertel je iets door, dan stopt de ander met delen.",
+      "uitleg": "Een betrouwbare luisteraar is zorgvuldig met wat gezegd werd. Bij gevaar voor iemand moet je wel hulp inschakelen.",
+      "voorbeeld": "Een collega vertelt over thuis. Dat blijft tussen jullie.",
+      "onthoud": "Vertrouwen vraagt zwijgen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt als je vertrouwelijke dingen doorvertelt?",
+          "opties": [
+            "De ander deelt niet meer met je.",
+            "De ander vertelt je meer.",
+            "Er verandert niets."
+          ],
+          "juist": 0,
+          "feedback": "Eén keer doorvertellen kan veel kosten."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-14",
+      "kop": "Kies wanneer je luistert",
+      "kernzin": "Aandachtig luisteren kost energie, dus je kan niet altijd.",
+      "uitleg": "Het is eerlijker een gesprek uit te stellen dan half te luisteren.",
+      "voorbeeld": "'Ik wil dit goed horen. Kan het na het eten?'",
+      "onthoud": "Liever later dan half.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je als je nu niet kan luisteren?",
+          "opties": [
+            "Eerlijk een ander moment voorstellen.",
+            "Knikken en aan iets anders denken.",
+            "De persoon negeren."
+          ],
+          "juist": 0,
+          "feedback": "Aandacht is niet onbeperkt."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-15",
+      "kop": "Wacht op het goede moment",
+      "kernzin": "Wacht tot de ander klaar is en jij zelf wat afgekoeld bent.",
+      "uitleg": "Met sterke emoties hoor je slecht en zeg je dingen waar je spijt van krijgt. Mensen hebben vaker spijt van wat ze zeiden dan van wat ze verzwegen.",
+      "voorbeeld": "Na een ruzie ga je eerst wandelen en praat je daarna.",
+      "onthoud": "Eerst rust, dan gesprek.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvan hebben mensen volgens het boek vaker spijt?",
+          "opties": [
+            "Van dingen die ze zeiden.",
+            "Van dingen die ze niet zeiden.",
+            "Van te veel luisteren."
+          ],
+          "juist": 0,
+          "feedback": "Even wachten voorkomt veel."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-16",
+      "kop": "Luisteren voedt je innerlijke stem",
+      "kernzin": "Wat je van anderen hoort, geeft je meer manieren om zelf na te denken.",
+      "uitleg": "De stem in je hoofd waarmee je overlegt, wordt rijker door verschillende kijken te horen. Ze kleurt ook hoe je anderen ziet.",
+      "voorbeeld": "Bij een probleem denk je: 'Wat zou oma hiervan zeggen?'",
+      "onthoud": "Anderen denken in je mee.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat levert luisteren je ook op?",
+          "opties": [
+            "Meer perspectieven om mee na te denken.",
+            "Een stillere geest zonder gedachten.",
+            "Altijd hetzelfde idee."
+          ],
+          "juist": 0,
+          "feedback": "Je neemt stukjes van anderen mee."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-17",
+      "kop": "Roddel heeft ook een rol",
+      "kernzin": "Via praten over anderen leren we wie te vertrouwen is en wat hoort.",
+      "uitleg": "Murphy verdedigt dat luisteren naar zulke verhalen helpt bij het vormen van normen. Dat is geen vrijbrief om iemand te kwetsen.",
+      "voorbeeld": "Je hoort hoe iemand een belofte brak en denkt na over hoe jij het wil doen.",
+      "onthoud": "Verhalen tonen normen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan je volgens Murphy leren uit roddel?",
+          "opties": [
+            "Wat als betrouwbaar gedrag geldt.",
+            "Niets, het is altijd nutteloos.",
+            "Hoe je iemand best kwetst."
+          ],
+          "juist": 0,
+          "feedback": "Het gaat om wat je eruit leert, niet om schaden."
+        }
+      ]
+    },
+    {
+      "id": "youre-not-listening-18",
+      "kop": "Bij wie luister je moeilijk?",
+      "kernzin": "Ga na wie jij het moeilijkst kan horen en waarom.",
+      "uitleg": "Het antwoord zegt vaak iets over je eigen aannames, angsten of ergernissen.",
+      "voorbeeld": "Je merkt dat je afhaakt bij een collega die altijd klaagt, en vraagt je af waarom.",
+      "onthoud": "Onderzoek je eigen drempel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is nuttig om jezelf af te vragen?",
+          "opties": [
+            "Naar wie luister ik moeilijk, en waarom?",
+            "Wie praat het luidst?",
+            "Hoe stop ik elk gesprek snel?"
+          ],
+          "juist": 0,
+          "feedback": "Zelfkennis maakt je een betere luisteraar."
         }
       ]
     }

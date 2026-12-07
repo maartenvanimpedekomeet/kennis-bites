@@ -12,7 +12,9 @@
   "bronnen": [
     "https://en.wikipedia.org/wiki/The_Power_of_Habit",
     "https://www.scienceofpeople.com/power-of-habit-summary/",
-    "https://commoncog.com/the-power-of-habit/"
+    "https://commoncog.com/the-power-of-habit/",
+    "https://grahammann.net/book-notes/the-power-of-habit-charles-duhigg",
+    "https://www.litcharts.com/lit/the-power-of-habit/summary"
   ],
   "ideeen": [
     {
@@ -170,6 +172,216 @@
           ],
           "juist": 0,
           "feedback": "Zo'n gewoonte werkt als een domino-steen: verandert ze, dan volgen andere veranderingen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-09",
+      "kop": "Kleine overwinningen tellen op",
+      "kernzin": "Een kleine zege geeft vaart voor grotere veranderingen.",
+      "uitleg": "Duhigg koppelt dit aan sleutelgewoontes. Bij het aluminiumbedrijf Alcoa zette de baas eerst in op veiligheid, en dat werkte door op andere dingen.",
+      "voorbeeld": "Eerst elke dag je boekentas klaarzetten; daarna gaat de ochtend vlotter.",
+      "onthoud": "Begin klein, bouw verder.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar zette de topman van Alcoa eerst op in?",
+          "opties": [
+            "Op de veiligheid van de werknemers.",
+            "Op meer reclame.",
+            "Op langere werkdagen."
+          ],
+          "juist": 0,
+          "feedback": "Veiligheid werd een hefboom voor andere veranderingen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-10",
+      "kop": "Wilskracht kan je oefenen",
+      "kernzin": "Wilskracht werkt als een spier: ze kan groeien en ook moe worden.",
+      "uitleg": "Op een zware dag blijft er minder over. Door geregeld te oefenen, volgens het boek, wordt ze sterker.",
+      "voorbeeld": "Na een dag vergaderen is het moeilijker om nog te gaan lopen.",
+      "onthoud": "Een spier: trainen en sparen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee vergelijkt Duhigg wilskracht?",
+          "opties": [
+            "Met een spier.",
+            "Met een aan-uitknop.",
+            "Met een vaste eigenschap."
+          ],
+          "juist": 0,
+          "feedback": "Ze kan groeien en ook uitgeput raken."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-11",
+      "kop": "Beslis vooraf wat je doet",
+      "kernzin": "Kies op voorhand je reactie voor een moeilijk moment.",
+      "uitleg": "Het personeel van Starbucks oefende vaste stappen voor lastige situaties. Dan moet je op het moment zelf niet meer bedenken wat te doen.",
+      "voorbeeld": "'Als een ouder boos belt, adem ik eerst en vraag ik wat er gebeurd is.'",
+      "onthoud": "Plan het lastige moment.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kies je je reactie vooraf?",
+          "opties": [
+            "Dan hoef je niet te improviseren onder druk.",
+            "Dan komt het lastige moment nooit.",
+            "Dan heb je geen wilskracht nodig om iets te leren."
+          ],
+          "juist": 0,
+          "feedback": "Een klaarliggende routine neemt het over."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-12",
+      "kop": "Crisis als kans",
+      "kernzin": "Een crisis kan een organisatie bereid maken om gewoontes te veranderen.",
+      "uitleg": "Duhigg geeft voorbeelden zoals een ziekenhuis dat na ernstige fouten bij operaties zijn werkcultuur aanpakte.",
+      "voorbeeld": "Na een bijna-ongeval op de speelplaats herbekijkt een school haar toezicht.",
+      "onthoud": "Na een schok kan veel bewegen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan een crisis volgens Duhigg doen?",
+          "opties": [
+            "Ruimte maken om gewoontes te veranderen.",
+            "Alle gewoontes onveranderbaar maken.",
+            "Problemen vanzelf oplossen."
+          ],
+          "juist": 0,
+          "feedback": "Wie dan handelt, kan vastgeroeste patronen doorbreken."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-13",
+      "kop": "Winkels lezen je gewoontes",
+      "kernzin": "Bedrijven kunnen uit aankoopgegevens je gewoontes en plannen voorspellen.",
+      "uitleg": "Duhigg beschrijft hoe de winkelketen Target uit aankopen probeerde af te leiden wie zwanger was, en kortingsbonnen daarop afstemde.",
+      "voorbeeld": "Je koopt een paar keer kattenvoer en krijgt daarna bonnen voor kattenspeelgoed.",
+      "onthoud": "Je kassaticket vertelt veel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat probeerde Target volgens het boek te voorspellen?",
+          "opties": [
+            "Of een klant zwanger was.",
+            "Wanneer een klant zou verhuizen naar het buitenland.",
+            "Welke klant zou stelen."
+          ],
+          "juist": 0,
+          "feedback": "Het voorbeeld roept ook vragen op over privacy."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-14",
+      "kop": "Verpak nieuw in vertrouwd",
+      "kernzin": "Iets nieuws wordt makkelijker aanvaard tussen bekende dingen.",
+      "uitleg": "Mensen houden van wat vertrouwd aanvoelt. Duhigg vertelt hoe een nieuw liedje op de radio tussen bekende nummers werd gezet.",
+      "voorbeeld": "Je voegt een nieuwe groente toe aan een saus die iedereen al lust.",
+      "onthoud": "Bekend maakt nieuw zachter.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe introduceer je volgens dit idee iets nieuws?",
+          "opties": [
+            "Tussen dingen die al vertrouwd zijn.",
+            "Helemaal alleen en onverwacht.",
+            "Door al het oude eerst te schrappen."
+          ],
+          "juist": 0,
+          "feedback": "Vertrouwdheid verlaagt de drempel."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-15",
+      "kop": "Bewegingen groeien via banden",
+      "kernzin": "Sociale bewegingen leunen op vrienden én op losse kennissen.",
+      "uitleg": "Bij de busboycot rond Rosa Parks hielpen haar vele banden. Een beweging houdt vol als mensen nieuwe gewoontes aannemen en zelf verder doen.",
+      "voorbeeld": "Een buurtactie lukt omdat ook kennissen van de sportclub meedoen.",
+      "onthoud": "Zwakke banden zijn sterk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie helpen een idee verspreiden?",
+          "opties": [
+            "Vrienden en ook losse kennissen.",
+            "Enkel de leider.",
+            "Alleen familie."
+          ],
+          "juist": 0,
+          "feedback": "Via kennissen bereikt een idee nieuwe groepen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-16",
+      "kop": "Je blijft verantwoordelijk",
+      "kernzin": "Gewoontes zijn geen noodlot: ken je ze, dan kan je kiezen.",
+      "uitleg": "Duhigg vindt dat wie zijn signalen en beloningen kan herkennen, ook de verantwoordelijkheid heeft om eraan te werken. Dat vraagt bewuste inspanning.",
+      "voorbeeld": "'Ik snauw altijd als ik honger heb. Nu ik dat weet, eet ik op tijd.'",
+      "onthoud": "Weten maakt kiezen mogelijk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt Duhigg over gewoontes en keuze?",
+          "opties": [
+            "Ze zijn geen noodlot en je kan eraan werken.",
+            "Je kan er niets aan doen.",
+            "Ze verdwijnen vanzelf als je ze kent."
+          ],
+          "juist": 0,
+          "feedback": "Inzicht is een begin; de inspanning blijft nodig. Verslaving kan professionele hulp vragen."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-17",
+      "kop": "Test welke beloning je zoekt",
+      "kernzin": "Probeer verschillende beloningen uit om te ontdekken wat je echt wil.",
+      "uitleg": "Vervang de beloning telkens door iets anders en noteer wat je daarna denkt of voelt. Zo zie je welk verlangen de gewoonte stuurt.",
+      "voorbeeld": "Om 15 uur neem je een koek. Test: een wandeling, een babbel, een appel. Wat stilt de drang?",
+      "onthoud": "Experimenteer.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom test je verschillende beloningen?",
+          "opties": [
+            "Om te weten welk verlangen je drijft.",
+            "Om meer te kunnen snoepen.",
+            "Om het signaal te negeren."
+          ],
+          "juist": 0,
+          "feedback": "Misschien zoek je geen suiker maar even pauze."
+        }
+      ]
+    },
+    {
+      "id": "power-of-habit-18",
+      "kop": "Vijf soorten signalen",
+      "kernzin": "Een signaal is vaak een plek, tijd, gevoel, persoon of vorige handeling.",
+      "uitleg": "Noteer die vijf dingen telkens je de drang voelt. Na een paar dagen zie je een patroon.",
+      "voorbeeld": "Je merkt dat je altijd scrolt in de zetel, rond 21 uur, als je moe bent.",
+      "onthoud": "Waar, wanneer, hoe voel ik me, wie, wat ervoor.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke hoort bij de vijf soorten signalen?",
+          "opties": [
+            "Je gemoedstoestand.",
+            "De prijs van het product.",
+            "Je schoenmaat."
+          ],
+          "juist": 0,
+          "feedback": "De andere zijn plaats, tijd, andere mensen en de handeling ervoor."
         }
       ]
     },

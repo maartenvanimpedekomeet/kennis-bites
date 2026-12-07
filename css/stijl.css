@@ -166,7 +166,7 @@ body.leest main { max-width: none; padding: 0; }
 .lezer-boven .terug { margin: 0; color: var(--tekst); font-weight: 600; text-decoration: none; }
 .lezer-rechts { display: flex; align-items: center; gap: .6rem; margin-left: auto; }
 .teller { color: var(--zacht); font-size: .9rem; white-space: nowrap; }
-.bolletjes { display: flex; gap: .4rem; width: 100%; margin: .5rem 0; }
+.bolletjes { display: flex; gap: 3px; width: 100%; margin: .5rem 0; }
 .bolletje {
   flex: 1; height: 6px; border: 0; padding: 0; border-radius: 3px; background: var(--lijn); cursor: pointer;
   /* Groot klikgebied rond het smalle streepje, voor vingers op een gsm. */

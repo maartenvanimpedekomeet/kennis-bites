@@ -13,7 +13,9 @@
     "https://readingraphics.com/book-summary-how-to-talk-to-anyone/",
     "https://kk.org/cooltools/book-freak-149-how-to-talk-to-anyone/",
     "https://sumizeit.com/books/140",
-    "https://search.worldcat.org/title/54026839"
+    "https://search.worldcat.org/title/54026839",
+    "https://vnthomas1.blogspot.com/2015/06/how-to-talk-to-anyone-92-little-tricks.html",
+    "https://marloyonocruz.com/2019/08/06/book-notes-how-to-talk-to-anyone-by-leil-lowndes/"
   ],
   "ideeen": [
     {
@@ -80,23 +82,170 @@
       ]
     },
     {
-      "id": "how-to-talk-to-anyone-04",
-      "kop": "Vraag niet meteen naar het beroep",
-      "kernzin": "Vraag liever hoe iemand zijn tijd doorbrengt dan wat voor werk die doet.",
-      "uitleg": "De klassieke vraag naar het werk kan iemand in een hokje duwen of ongemakkelijk maken. Een ruimere vraag laat de ander kiezen waarover die vertelt.",
-      "voorbeeld": "'Waar ben jij de laatste tijd veel mee bezig?'",
-      "onthoud": "Stel een open vraag over iemands tijd.",
+      "id": "how-to-talk-to-anyone-09",
+      "kop": "Begroet als een oude vriend",
+      "kernzin": "Stel je voor dat de nieuwe persoon een oude vriend is.",
+      "uitleg": "Volgens Lowndes worden je gezicht en houding dan vanzelf warmer, zonder dat je iets bijzonders moet zeggen.",
+      "voorbeeld": "Voor je de nieuwe buur aanspreekt, denk je: dit is iemand die ik graag terugzie.",
+      "onthoud": "Denk warm, kijk warm.",
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Welke openingsvraag past bij dit advies?",
+          "vraag": "Wat doe je bij deze tip?",
           "opties": [
-            "Waar hou jij je graag mee bezig?",
-            "Wat verdien je met je job?",
-            "Je hebt toch werk, hoop ik?"
+            "Je beeldt je in dat de ander een oude vriend is.",
+            "Je doet alsof je de persoon niet ziet.",
+            "Je vertelt meteen een geheim."
           ],
           "juist": 0,
-          "feedback": "Zo kiest de ander zelf of het over werk, hobby of gezin gaat."
+          "feedback": "Je lichaamstaal volgt je gedachte."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-10",
+      "kop": "Friemel minder",
+      "kernzin": "Hou bij belangrijke gesprekken je handen rustig en weg van je gezicht.",
+      "uitleg": "Gefriemel kan overkomen als zenuwen of onzekerheid. Lowndes raadt een rustige houding aan.",
+      "voorbeeld": "Bij een sollicitatie leg je je pen neer in plaats van ermee te klikken.",
+      "onthoud": "Rustige handen, rustige indruk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vermijd je volgens deze tip?",
+          "opties": [
+            "Friemelen en aan je gezicht komen.",
+            "Oogcontact maken.",
+            "Rechtop zitten."
+          ],
+          "juist": 0,
+          "feedback": "Rust in je lichaam helpt je boodschap. Voor sommige mensen helpt friemelen wel om te luisteren."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-11",
+      "kop": "Blijf de reactie lezen",
+      "kernzin": "Kijk terwijl je praat hoe de ander reageert en pas je verhaal aan.",
+      "uitleg": "Merk je verveling of verwarring, dan kort je in, leg je anders uit of stel je een vraag.",
+      "voorbeeld": "Je ziet dat je collega op de klok kijkt en rondt je verhaal af.",
+      "onthoud": "Praat met je ogen open.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je als de ander afhaakt?",
+          "opties": [
+            "Je past je verhaal aan.",
+            "Je praat sneller door tot het einde.",
+            "Je begint het opnieuw."
+          ],
+          "juist": 0,
+          "feedback": "De reactie van de ander is je beste wegwijzer."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-08",
+      "kop": "Stem eerst af op de stemming",
+      "kernzin": "Sluit eerst aan bij de energie en het tempo van de ander, en stuur pas daarna bij.",
+      "uitleg": "Dit heet 'mood match'. Wie opgewekt binnenstormt bij iemand die moe en stil is, botst. Begin op het niveau van de ander.",
+      "voorbeeld": "Een vriend praat traag en stil. Jij vertraagt ook, voor je iets vrolijks voorstelt.",
+      "onthoud": "Eerst aansluiten, dan sturen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je collega is stil en gespannen. Wat doe je eerst?",
+          "opties": [
+            "Rustig praten en aansluiten bij hoe die erbij zit.",
+            "Luid en vrolijk over je weekend beginnen.",
+            "Zeggen dat die niet zo moet kijken."
+          ],
+          "juist": 0,
+          "feedback": "Aansluiten bij de stemming schept eerst een band."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-12",
+      "kop": "Haak vriendelijk in",
+      "kernzin": "Je kan bij een groepje aansluiten via iets wat je net hoorde.",
+      "uitleg": "Lowndes stelt voor te beginnen met: 'Ik hoorde je toevallig zeggen ...'. Doe dit enkel bij een open gesprek, niet bij iets privé.",
+      "voorbeeld": "'Ik hoorde jullie over Portugal praten. Waar zijn jullie geweest?'",
+      "onthoud": "Gebruik wat je hoort als opstap.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe kan je bij een open gesprek aansluiten?",
+          "opties": [
+            "Verwijzen naar iets wat je net hoorde.",
+            "Zwijgend vlak achter iemand gaan staan.",
+            "Meteen over een ander onderwerp beginnen."
+          ],
+          "juist": 0,
+          "feedback": "Een link met het gesprek maakt instappen natuurlijk."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-13",
+      "kop": "Geef meer dan één woord",
+      "kernzin": "Vertel bij vragen over je woonplaats of werk iets extra's.",
+      "uitleg": "Een paar leuke details geven de ander iets om op in te pikken. Een kaal antwoord laat het gesprek stilvallen.",
+      "voorbeeld": "'Ik werk op een school; vandaag leerden we klok lezen met een reuzenklok.'",
+      "onthoud": "Geef een haakje.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom voeg je iets toe aan je antwoord?",
+          "opties": [
+            "De ander kan er dan op doorgaan.",
+            "Zo moet de ander langer wachten.",
+            "Zo hoef je zelf niets te vragen."
+          ],
+          "juist": 0,
+          "feedback": "Een detail is een uitnodiging."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-14",
+      "kop": "Speur naar wat iemand boeit",
+      "kernzin": "Let op woorden die verraden wat iemand bezighoudt en vraag daarop door.",
+      "uitleg": "In gewone zinnen zitten vaak aanwijzingen over hobby's, zorgen of plannen. Pik die op.",
+      "voorbeeld": "Iemand zegt 'na de training'. Jij vraagt: 'Welke sport doe je?'",
+      "onthoud": "Luister als een detective.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar let je op bij deze tip?",
+          "opties": [
+            "Op woorden die tonen wat iemand boeit.",
+            "Op taalfouten.",
+            "Op hoe duur iemands kleren zijn."
+          ],
+          "juist": 0,
+          "feedback": "Kleine woorden openen grote onderwerpen."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-15",
+      "kop": "Draai de spot op de ander",
+      "kernzin": "Hou de aandacht bij de ander door vragen te stellen en te luisteren.",
+      "uitleg": "Zie het gesprek als een schijnwerper: laat die vooral op je gesprekspartner schijnen.",
+      "voorbeeld": "In plaats van over je eigen verhuis te vertellen, vraag je hoe die van hen ging.",
+      "onthoud": "De spot op de ander.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent de spot op de ander richten?",
+          "opties": [
+            "Vragen stellen en luisteren.",
+            "Zelf zo opvallend mogelijk zijn.",
+            "De ander ondervragen tot die zwijgt."
+          ],
+          "juist": 0,
+          "feedback": "Aandacht geven maakt je aangenaam gezelschap."
         }
       ]
     },
@@ -122,6 +271,90 @@
       ]
     },
     {
+      "id": "how-to-talk-to-anyone-16",
+      "kop": "Vraag om dat ene verhaal",
+      "kernzin": "Laat iemand voor anderen een goed verhaal opnieuw vertellen.",
+      "uitleg": "De verteller mag even schitteren. Kies wel een verhaal dat die persoon graag deelt.",
+      "voorbeeld": "'Vertel eens van die geit op je vakantie, dat moeten zij horen.'",
+      "onthoud": "Geef iemand een podium.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarop let je bij deze tip?",
+          "opties": [
+            "Dat de persoon het verhaal graag deelt.",
+            "Dat het verhaal die persoon belachelijk maakt.",
+            "Dat het een geheim is."
+          ],
+          "juist": 0,
+          "feedback": "Het is een cadeau, geen valstrik."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-04",
+      "kop": "Vraag niet meteen naar het beroep",
+      "kernzin": "Vraag liever hoe iemand zijn tijd doorbrengt dan wat voor werk die doet.",
+      "uitleg": "De klassieke vraag naar het werk kan iemand in een hokje duwen of ongemakkelijk maken. Een ruimere vraag laat de ander kiezen waarover die vertelt.",
+      "voorbeeld": "'Waar ben jij de laatste tijd veel mee bezig?'",
+      "onthoud": "Stel een open vraag over iemands tijd.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke openingsvraag past bij dit advies?",
+          "opties": [
+            "Waar hou jij je graag mee bezig?",
+            "Wat verdien je met je job?",
+            "Je hebt toch werk, hoop ik?"
+          ],
+          "juist": 0,
+          "feedback": "Zo kiest de ander zelf of het over werk, hobby of gezin gaat."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-17",
+      "kop": "Bereid je werkverhaal voor",
+      "kernzin": "Maak een kort, waar verhaaltje over wat je doet en stem het af op wie luistert.",
+      "uitleg": "Zo sta je niet met je mond vol tanden en snapt de ander meteen waarover het gaat.",
+      "voorbeeld": "Tegen een kind: 'Ik help kinderen rekenen.' Tegen een collega leg je meer uit.",
+      "onthoud": "Kort, waar, op maat.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met je verhaal over je werk?",
+          "opties": [
+            "Je past het aan de luisteraar aan.",
+            "Je verzint er indrukwekkende dingen bij.",
+            "Je vertelt altijd alles."
+          ],
+          "juist": 0,
+          "feedback": "Op maat betekent niet verzonnen."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-18",
+      "kop": "Wacht met 'ik ook!'",
+      "kernzin": "Heb je iets gemeen, laat de ander eerst even vertellen.",
+      "uitleg": "Als je het iets later zegt, krijgt de ander de ruimte en komt jouw overeenkomst sterker aan.",
+      "voorbeeld": "Je vriend vertelt over koken. Je vraagt eerst door en zegt pas later dat jij ook kookt.",
+      "onthoud": "Niet te snel 'ik ook'.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom wacht je even met 'ik ook'?",
+          "opties": [
+            "De ander krijgt dan eerst de ruimte.",
+            "Dan vergeet je het niet.",
+            "Omdat overeenkomsten slecht zijn."
+          ],
+          "juist": 0,
+          "feedback": "Timing maakt de overeenkomst sterker."
+        }
+      ]
+    },
+    {
       "id": "how-to-talk-to-anyone-06",
       "kop": "Gebruik vaker 'je' dan 'ik'",
       "kernzin": "Begin zinnen vanuit de ander: dan voelt die zich sneller aangesproken.",
@@ -139,6 +372,90 @@
           ],
           "juist": 0,
           "feedback": "De zin start bij de ander en nodigt uit om te vertellen."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-19",
+      "kop": "Zeg 'dank je voor ...'",
+      "kernzin": "Zeg bij een bedankje meteen waarvoor.",
+      "uitleg": "'Dank je' klinkt snel automatisch. Met de reden erbij weet de ander dat je het gemerkt hebt.",
+      "voorbeeld": "'Dank je voor het klaarzetten van de stoelen.'",
+      "onthoud": "Dank plus reden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk bedankje werkt volgens deze tip het best?",
+          "opties": [
+            "Dank je voor je hulp met de dozen.",
+            "Ja ja, dank.",
+            "Merci hé."
+          ],
+          "juist": 0,
+          "feedback": "De reden maakt het persoonlijk."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-20",
+      "kop": "Spiegel rustig mee",
+      "kernzin": "Stem je manier van bewegen zacht af op die van de ander.",
+      "uitleg": "Lowndes raadt aan het subtiel te doen. Opvallend nadoen werkt tegen je en kan spottend lijken.",
+      "voorbeeld": "Praat iemand rustig en met weinig gebaren, dan doe jij het ook kalmer aan.",
+      "onthoud": "Afstemmen, niet imiteren.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe spiegel je volgens deze tip?",
+          "opties": [
+            "Subtiel, in dezelfde stijl.",
+            "Elk gebaar meteen nadoen.",
+            "Het tegenovergestelde doen."
+          ],
+          "juist": 0,
+          "feedback": "Wie te opvallend nadoet, komt vreemd over."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-21",
+      "kop": "Toon dat je het snapt",
+      "kernzin": "Reageer met een volle zin in plaats van enkel 'mm'.",
+      "uitleg": "Een zin als 'Ik snap dat dat tegenviel' laat horen dat je volgt wat de ander bedoelt.",
+      "voorbeeld": "'Dus je had alles klaar en dan ging het niet door. Wat jammer.'",
+      "onthoud": "Reageer in zinnen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke reactie past bij deze tip?",
+          "opties": [
+            "Ik begrijp wat je bedoelt, dat is lastig.",
+            "Mm.",
+            "Ja ja."
+          ],
+          "juist": 0,
+          "feedback": "Een volle zin toont echte aandacht."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-22",
+      "kop": "Geef complimenten door",
+      "kernzin": "Hoorde je iets goeds over iemand, vertel het aan die persoon.",
+      "uitleg": "Je maakt iemand blij met lof die anders verloren ging, en jij brengt goed nieuws.",
+      "voorbeeld": "'Je collega zei dat jouw les echt goed in elkaar zat.'",
+      "onthoud": "Wees een postduif voor lof.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat geef je volgens deze tip door?",
+          "opties": [
+            "Goede dingen die anderen over iemand zeiden.",
+            "Roddels over iemand.",
+            "Kritiek van een derde."
+          ],
+          "juist": 0,
+          "feedback": "Lof via een omweg klinkt vaak extra gemeend."
         }
       ]
     },
@@ -164,23 +481,44 @@
       ]
     },
     {
-      "id": "how-to-talk-to-anyone-08",
-      "kop": "Stem eerst af op de stemming",
-      "kernzin": "Sluit eerst aan bij de energie en het tempo van de ander, en stuur pas daarna bij.",
-      "uitleg": "Dit heet 'mood match'. Wie opgewekt binnenstormt bij iemand die moe en stil is, botst. Begin op het niveau van de ander.",
-      "voorbeeld": "Een vriend praat traag en stil. Jij vertraagt ook, voor je iets vrolijks voorstelt.",
-      "onthoud": "Eerst aansluiten, dan sturen.",
+      "id": "how-to-talk-to-anyone-23",
+      "kop": "Prijs meteen",
+      "kernzin": "Reageer op een prestatie op het moment zelf.",
+      "uitleg": "Vlak na een inspanning wil iemand weten hoe het was. Wacht je dagen, dan is het effect kleiner.",
+      "voorbeeld": "Direct na de presentatie zeg je: 'Dat deed je goed!'",
+      "onthoud": "Lof is vers het best.",
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Je collega is stil en gespannen. Wat doe je eerst?",
+          "vraag": "Wanneer prijs je een prestatie?",
           "opties": [
-            "Rustig praten en aansluiten bij hoe die erbij zit.",
-            "Luid en vrolijk over je weekend beginnen.",
-            "Zeggen dat die niet zo moet kijken."
+            "Meteen erna.",
+            "Een maand later.",
+            "Pas als iemand erom vraagt."
           ],
           "juist": 0,
-          "feedback": "Aansluiten bij de stemming schept eerst een band."
+          "feedback": "Snelle lof komt het best aan."
+        }
+      ]
+    },
+    {
+      "id": "how-to-talk-to-anyone-24",
+      "kop": "Neem een compliment warm aan",
+      "kernzin": "Stuur een compliment vriendelijk terug in plaats van het weg te wuiven.",
+      "uitleg": "Zeg bijvoorbeeld dat het lief is dat de ander het opmerkt. Zo voelt die zich niet afgewezen.",
+      "voorbeeld": "'Wat een mooie jas!' 'Dat is lief dat je het zegt.'",
+      "onthoud": "Wuif lof niet weg.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zeg je best na een compliment?",
+          "opties": [
+            "Dat is vriendelijk van je.",
+            "Ach, dit oud ding.",
+            "Dat meen je toch niet."
+          ],
+          "juist": 0,
+          "feedback": "Aannemen is ook een vorm van geven."
         }
       ]
     }

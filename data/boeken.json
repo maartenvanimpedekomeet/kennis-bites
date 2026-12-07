@@ -13,7 +13,7 @@
       "auteur": "Michael Easter",
       "categorie": "gezondheid-en-gedrag",
       "kleur": "#2f6f5e",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 15,
       "gecontroleerd": true
     },
     {
@@ -22,7 +22,7 @@
       "auteur": "Kate Murphy",
       "categorie": "communicatie",
       "kleur": "#7a4a8c",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 18,
       "gecontroleerd": true
     },
     {
@@ -31,7 +31,7 @@
       "auteur": "Charles Duhigg",
       "categorie": "gewoontes",
       "kleur": "#b25b2a",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 18,
       "gecontroleerd": true
     },
     {
@@ -40,7 +40,7 @@
       "auteur": "John Gottman",
       "categorie": "relaties",
       "kleur": "#8c3f4d",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 17,
       "gecontroleerd": true
     },
     {
@@ -49,7 +49,7 @@
       "auteur": "Leil Lowndes",
       "categorie": "communicatie",
       "kleur": "#2b5f86",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 24,
       "gecontroleerd": true
     },
     {
@@ -58,7 +58,7 @@
       "auteur": "Dale Carnegie",
       "categorie": "communicatie",
       "kleur": "#80601a",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 29,
       "gecontroleerd": true
     },
     {
@@ -67,7 +67,7 @@
       "auteur": "Henry Cloud en John Townsend",
       "categorie": "relaties",
       "kleur": "#3f6b3a",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 14,
       "gecontroleerd": true
     },
     {
@@ -76,7 +76,7 @@
       "auteur": "Scott Galloway",
       "categorie": "persoonlijke-groei",
       "kleur": "#45506e",
-      "aantalIdeeen": 8,
+      "aantalIdeeen": 12,
       "gecontroleerd": true
     }
   ]

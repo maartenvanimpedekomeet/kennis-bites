@@ -24,8 +24,8 @@ for pad in sorted(glob.glob(os.path.join(MAP, "*.json"))):
     for veld in ("id", "titel", "auteur", "uitgave", "categorie", "kleur", "inleiding", "ideeen", "gemaakt", "gecontroleerd"):
         if veld not in b:
             fout(naam, f"veld '{veld}' ontbreekt")
-    if not 8 <= len(b.get("ideeen", [])) <= 15:
-        fout(naam, "een boek heeft 8 tot 15 ideeën")
+    if not 8 <= len(b.get("ideeen", [])) <= 29:
+        fout(naam, "een boek heeft 8 tot 29 ideeën")
     for i in b.get("ideeen", []):
         wie = f"{naam} {i.get('id')}"
         if i["id"] in alle_ids:

@@ -14,7 +14,9 @@
     "https://ccp.net.au/understanding-your-partners-inner-world-how-attunement-relates-to-the-health-of-adult-relationships/",
     "https://www.huffpost.com/entry/sliding-door-moments-the-doorway-to-building-trust_us_5892fff9e4b0aa61e8f53545",
     "https://community.thriveglobal.com/repair-your-relationship-after-fight/",
-    "https://www.gottman.com/blog/what-makes-love-last-exclusive-interview-with-john-gottman/"
+    "https://www.gottman.com/blog/what-makes-love-last-exclusive-interview-with-john-gottman/",
+    "https://sobrief.com/books/the-science-of-trust",
+    "https://www.stirpsychology.com/post/the-science-behind-lasting-love-a-review-of-john-gottman-s-book-the-science-of-trust"
   ],
   "ideeen": [
     {
@@ -182,6 +184,195 @@
           ],
           "juist": 0,
           "feedback": "Erkennen gaat over de beleving van de ander, niet over wie wint."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-09",
+      "kop": "Overspoeld? Neem pauze",
+      "kernzin": "Bij een ruzie kan je lichaam zo gespannen raken dat luisteren niet meer lukt.",
+      "uitleg": "Gottman noemt dat 'flooding'. Neem minstens 20 minuten om te kalmeren, maal intussen niet verder en spreek af wanneer je verder praat.",
+      "voorbeeld": "'Ik zit te vol. Ik ga wandelen en om acht uur praten we verder.'",
+      "onthoud": "Kalmeer eerst, kom dan terug.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort bij een goede pauze?",
+          "opties": [
+            "Afspreken wanneer je verder praat.",
+            "Weglopen zonder iets te zeggen.",
+            "Intussen je argumenten opstapelen."
+          ],
+          "juist": 0,
+          "feedback": "Een pauze is geen vlucht als je terugkomt."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-10",
+      "kop": "Vier gevaarlijke patronen",
+      "kernzin": "Kritiek op de persoon, minachting, verdediging en dichtklappen schaden een relatie.",
+      "uitleg": "Gottman noemt ze de vier ruiters. Ze herkennen is een eerste stap om ze te vervangen.",
+      "voorbeeld": "'Jij denkt nooit na' is kritiek op de persoon, niet op wat er gebeurde.",
+      "onthoud": "Kritiek, minachting, verdediging, muur.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke hoort bij de vier ruiters?",
+          "opties": [
+            "Minachting.",
+            "Humor.",
+            "Vragen stellen."
+          ],
+          "juist": 0,
+          "feedback": "De andere zijn kritiek, verdediging en dichtklappen."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-11",
+      "kop": "Vijf goede tegenover één slechte",
+      "kernzin": "Stabiele koppels hebben ook tijdens ruzie veel meer positieve dan negatieve momenten.",
+      "uitleg": "Gottman noemt een verhouding van minstens vijf op één. Het is een bevinding uit zijn onderzoek, geen telsom om bij te houden.",
+      "voorbeeld": "Midden in een discussie toch knikken, even lachen of een hand vastnemen.",
+      "onthoud": "Veel meer warmte dan prikken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke verhouding noemt Gottman?",
+          "opties": [
+            "Minstens vijf positieve op één negatieve.",
+            "Eén positieve op vijf negatieve.",
+            "Evenveel van beide."
+          ],
+          "juist": 0,
+          "feedback": "Eén steek weegt zwaar en vraagt tegengewicht."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-12",
+      "kop": "Herstellen is de kunst",
+      "kernzin": "Een goede relatie heeft niet minder boosheid nodig, wel herstelpogingen die lukken.",
+      "uitleg": "Verantwoordelijkheid nemen, genegenheid of wat humor kan de spanning breken. De ander moet de poging ook aannemen.",
+      "voorbeeld": "'Dat kwam er harder uit dan ik wou. Mag ik opnieuw?'",
+      "onthoud": "Bied herstel en neem het aan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat telt naast de herstelpoging zelf?",
+          "opties": [
+            "Dat de ander ze aanneemt.",
+            "Dat ze zo luid mogelijk is.",
+            "Dat ze een week later komt."
+          ],
+          "juist": 0,
+          "feedback": "Herstel is werk van twee."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-13",
+      "kop": "Sommige ruzies blijven terugkomen",
+      "kernzin": "Niet elk meningsverschil kan je oplossen.",
+      "uitleg": "Veel terugkerende verschillen horen bij wie jullie zijn. Dan is het doel erover praten met nieuwsgierigheid en een werkbaar compromis.",
+      "voorbeeld": "De ene wil op tijd vertrekken, de andere niet. Jullie spreken een vertrekuur met marge af.",
+      "onthoud": "Leren leven met verschil.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het doel bij een blijvend verschil?",
+          "opties": [
+            "Er goed over kunnen praten en schikken.",
+            "Het koste wat het kost winnen.",
+            "Er nooit meer over spreken."
+          ],
+          "juist": 0,
+          "feedback": "Oplossen is niet altijd mogelijk, omgaan wel."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-14",
+      "kop": "Vriendschap komt voor het conflict",
+      "kernzin": "Elkaars wereld kennen en waarderen helpt later bij ruzies.",
+      "uitleg": "Weten wat de ander bezighoudt, bewondering tonen en ingaan op vragen om contact vormen een buffer.",
+      "voorbeeld": "Elke avond vraag je tien minuten naar elkaars dag.",
+      "onthoud": "Bouw krediet op in rustige tijden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt koppels om beter met onenigheid om te gaan?",
+          "opties": [
+            "Een sterke vriendschap.",
+            "Zo weinig mogelijk contact.",
+            "Alles van elkaar geheimhouden."
+          ],
+          "juist": 0,
+          "feedback": "Goede dagen dragen de moeilijke."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-15",
+      "kop": "Verraad is meer dan ontrouw",
+      "kernzin": "Ook liegen, beloftes breken of er niet zijn kan als verraad voelen.",
+      "uitleg": "Gottman ziet verraad breed: bedrog, oneerlijkheid, afstandelijkheid en gebrek aan respect tasten het vertrouwen aan.",
+      "voorbeeld": "Beloven mee te gaan naar het ziekenhuis en dan zonder reden wegblijven.",
+      "onthoud": "Kleine breuken tellen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan volgens Gottman ook verraad zijn?",
+          "opties": [
+            "Een belangrijke belofte niet nakomen.",
+            "Een andere mening hebben over een film.",
+            "Even alleen gaan wandelen."
+          ],
+          "juist": 0,
+          "feedback": "Verraad draait om in de steek laten."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-16",
+      "kop": "Vergelijken knaagt aan trouw",
+      "kernzin": "Je partner steeds vergelijken met anderen kan de band uithollen.",
+      "uitleg": "Wie bij elke teleurstelling denkt dat iemand anders beter zou zijn, en dat verbergt, zet een stap weg van de relatie.",
+      "voorbeeld": "In plaats van dromen over een andere partner zeg je thuis wat je mist.",
+      "onthoud": "Breng het tekort naar je partner.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gezonder alternatief voor stil vergelijken?",
+          "opties": [
+            "Met je partner bespreken wat je mist.",
+            "Het verborgen houden.",
+            "Meer vergelijken."
+          ],
+          "juist": 0,
+          "feedback": "Wat besproken wordt, kan veranderen."
+        }
+      ]
+    },
+    {
+      "id": "science-of-trust-17",
+      "kop": "Na verraad: eerst erkennen",
+      "kernzin": "Herstel begint met luisteren zonder verwijt terug, echte spijt en openheid.",
+      "uitleg": "Vergeven is de keuze van wie gekwetst is en vraagt zichtbare verandering. Bij misbruik of geweld gaat veiligheid voor.",
+      "voorbeeld": "Wie loog, beantwoordt vragen eerlijk en toont weken later nog dat het anders is.",
+      "onthoud": "Spijt moet je zien.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie beslist over vergeving?",
+          "opties": [
+            "Degene die gekwetst werd.",
+            "Degene die de fout maakte.",
+            "De vrienden."
+          ],
+          "juist": 0,
+          "feedback": "Vergeving kan je niet opeisen."
         }
       ]
     }

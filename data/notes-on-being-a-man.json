@@ -12,7 +12,9 @@
   "bronnen": [
     "https://www.stern.nyu.edu/experience-stern/faculty-research/notes-being-man",
     "https://griswoldd.substack.com/p/notes-on-scott-galloways-notes-on",
-    "https://www.simonandschuster.ca/books/Notes-on-Being-a-Man/Scott-Galloway/9781668084359"
+    "https://www.simonandschuster.ca/books/Notes-on-Being-a-Man/Scott-Galloway/9781668084359",
+    "https://lovelifeacademy.com/connection/lessons-from-scott-galloways-notes-on-being-a-man/",
+    "https://davidwgrebstad.substack.com/p/leaders-are-readers-book-review-notes"
   ],
   "ideeen": [
     {
@@ -180,6 +182,90 @@
           ],
           "juist": 0,
           "feedback": "Hoe je de andere ouder behandelt, maakt deel uit van vaderschap."
+        }
+      ]
+    },
+    {
+      "id": "notes-on-being-a-man-09",
+      "kop": "Goed zijn voor hun moeder",
+      "kernzin": "Een goede vader zijn betekent ook goed zijn voor de moeder van je kinderen.",
+      "uitleg": "Dit is een van de lessen die de universiteit van Galloway uit het boek aanhaalt. Kinderen zien hoe ouders met elkaar omgaan, ook na een breuk.",
+      "voorbeeld": "Gescheiden ouders spreken met respect over elkaar waar de kinderen bij zijn.",
+      "onthoud": "Respect voor de andere ouder.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort volgens Galloway bij goed vaderschap?",
+          "opties": [
+            "Goed zijn voor de moeder van de kinderen.",
+            "Enkel geld binnenbrengen.",
+            "Kinderen tegen de moeder opzetten."
+          ],
+          "juist": 0,
+          "feedback": "Hoe je met de andere ouder omgaat, telt mee."
+        }
+      ]
+    },
+    {
+      "id": "notes-on-being-a-man-10",
+      "kop": "Volg je talent",
+      "kernzin": "Zoek uit waar je goed in bent en bouw daarop.",
+      "uitleg": "Galloway raadt aan je talent te volgen. Wat je goed kan, ontdek je vaak pas door dingen uit te proberen.",
+      "voorbeeld": "Je merkt dat uitleggen je goed afgaat en zoekt werk waarin dat telt.",
+      "onthoud": "Ontdek wat je kan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar bouw je volgens Galloway op?",
+          "opties": [
+            "Op wat je goed kan.",
+            "Op wat het meest opvalt.",
+            "Op wat anderen toevallig doen."
+          ],
+          "juist": 0,
+          "feedback": "Talent vind je door te proberen."
+        }
+      ]
+    },
+    {
+      "id": "notes-on-being-a-man-11",
+      "kop": "Jongens hebben mentors nodig",
+      "kernzin": "Voorbeelden en begeleiders helpen jongens opgroeien tot goede mannen.",
+      "uitleg": "Galloway ziet schadelijk gedrag vooral voortkomen uit gebrek aan begeleiding en zelfkennis, niet uit man zijn op zich. Dat is zijn standpunt.",
+      "voorbeeld": "Een buurman leert een jongen herstellen en praat intussen over het leven.",
+      "onthoud": "Wees er voor een ander.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hebben jongens volgens Galloway nodig?",
+          "opties": [
+            "Mentors en begeleiding.",
+            "Meer tijd alleen met een scherm.",
+            "Zo weinig mogelijk voorbeelden."
+          ],
+          "juist": 0,
+          "feedback": "Ook als je geen vader bent, kan je een voorbeeld zijn."
+        }
+      ]
+    },
+    {
+      "id": "notes-on-being-a-man-12",
+      "kop": "Gevoel tonen is geen zwakte",
+      "kernzin": "Een man die gevoelens toont, is daarom niet zwak.",
+      "uitleg": "Galloway gaat in tegen het idee dat stoer zijn betekent alles binnenhouden. Dit komt uit een tweedehandse bespreking van het boek.",
+      "voorbeeld": "Een vader zegt tegen zijn zoon: 'Ik was ook bang.'",
+      "onthoud": "Kwetsbaar mag.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk idee bestrijdt Galloway?",
+          "opties": [
+            "Dat gevoelens tonen zwak is.",
+            "Dat mannen vrienden nodig hebben.",
+            "Dat actie kan helpen."
+          ],
+          "juist": 0,
+          "feedback": "Openheid kan juist moed vragen."
         }
       ]
     }
