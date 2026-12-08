@@ -9,6 +9,7 @@ function leeg() {
     bewaardeBoeken: [], // ids van bewaarde boeken
     gelezen: {},        // boek-id -> lijst van gelezen idee-ids
     quizscores: {},     // idee-id -> per vraag 1 (juist), 0 (fout) of null (nog niet)
+    laatst: {},         // boek-id -> tijdstip waarop je er het laatst in las
     // herhaling en vandaag worden bijgehouden door herhaling.js
   };
 }
@@ -76,10 +77,15 @@ export const wisselBoekBewaard = (boekId) => wissel(data.bewaardeBoeken, boekId)
 export const gelezenIn = (boekId) => data.gelezen[boekId] ?? [];
 
 export function markeerGelezen(boekId, ideeId) {
-  if (gelezenIn(boekId).includes(ideeId)) return;
-  data.gelezen[boekId] = [...gelezenIn(boekId), ideeId];
+  data.laatst[boekId] = Date.now(); // ook bij herlezen
+  if (!gelezenIn(boekId).includes(ideeId)) data.gelezen[boekId] = [...gelezenIn(boekId), ideeId];
   bewaar();
 }
+
+// Voor het sorteren: hoe hoger, hoe recenter je erin las. 0 = nog nooit.
+// Wat je las vóór we het tijdstip bijhielden, krijgt de volgorde waarin je eraan begon.
+export const laatstGelezen = (boekId) =>
+  data.laatst[boekId] ?? Object.keys(data.gelezen).indexOf(boekId) + 1;
 
 // Je laatste antwoord op een vraag telt.
 export function bewaarAntwoord(ideeId, nr, juist) {

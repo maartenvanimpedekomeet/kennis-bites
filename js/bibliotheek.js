@@ -2,7 +2,13 @@
 
 import { veilig, laadJson } from "./hulp.js";
 import { tekening } from "./tekeningen.js";
-import { gelezenIn, scoreVanBoek, scoreVanIdee, isBoekBewaard, wisselBoekBewaard, isBewaard } from "./opslag.js";
+import { gelezenIn, laatstGelezen, scoreVanBoek, scoreVanIdee, isBoekBewaard, wisselBoekBewaard, isBewaard } from "./opslag.js";
+
+// Welke tab openstaat, blijft zo wanneer je terugkeert van een boek.
+let tab = "lezen";
+
+const isUit = (b) => gelezenIn(b.id).length >= b.aantalIdeeen;
+const recentstEerst = (a, b) => laatstGelezen(b.id) - laatstGelezen(a.id);
 
 export async function toonBibliotheek(app) {
   const { categorieen, boeken } = await laadJson("data/boeken.json");
@@ -14,13 +20,17 @@ export async function toonBibliotheek(app) {
   app.innerHTML = `
     <h1>Bibliotheek</h1>
     <p class="ondertitel">Eén idee per keer. Neem rustig de tijd.</p>
+    <div id="tabs" class="tabs" role="group" aria-label="Welke boeken"></div>
+    <div id="bezig"></div>
     <div class="filters">
       <input id="zoek" type="search" placeholder="Zoek op titel of auteur" aria-label="Zoek op titel of auteur">
       <div id="categorieen" class="chips" role="group" aria-label="Categorie"></div>
     </div>
-    <div id="rooster" class="rooster"></div>`;
+    <div id="lijst"></div>`;
 
-  const rooster = app.querySelector("#rooster");
+  const houder = app.querySelector("#lijst");
+  const bovenaan = app.querySelector("#bezig");
+  const tabs = app.querySelector("#tabs");
   const chips = app.querySelector("#categorieen");
 
   function tekenChips() {
@@ -31,23 +41,57 @@ export async function toonBibliotheek(app) {
       .join("");
   }
 
-  function tekenBoeken() {
-    const lijst = beschikbaar.filter((b) =>
-      (gekozen === "alle" || b.categorie === gekozen) &&
-      `${b.titel} ${b.auteur}`.toLowerCase().includes(zoek.toLowerCase()));
-    rooster.innerHTML = lijst.length
-      ? lijst.map((b) => `
-        <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}">
-          ${tekening(b.id)}
-          <span class="boek-cat">${veilig(categorieen[b.categorie] ?? b.categorie)}</span>
-          <span class="boek-titel">${veilig(b.titel)}</span>
-          <span class="boek-auteur">${veilig(b.auteur)}</span>
-          <span class="boek-aantal">${gelezenIn(b.id).length} van ${b.aantalIdeeen} ideeën gelezen</span>
-          <span class="boek-balk"><span style="width:${(100 * gelezenIn(b.id).length) / b.aantalIdeeen}%"></span></span>
-        </a>`).join("")
-      : "<p>Geen boeken gevonden.</p>";
+  function tekenTabs() {
+    const uit = beschikbaar.filter(isUit).length;
+    const namen = { lezen: `Te lezen (${beschikbaar.length - uit})`, uit: `Gelezen (${uit})` };
+    tabs.innerHTML = Object.entries(namen)
+      .map(([sleutel, naam]) =>
+        `<button type="button" class="tab" data-tab="${sleutel}" aria-pressed="${sleutel === tab}">${naam}</button>`)
+      .join("");
   }
 
+  const kaart = (b) => `
+    <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}">
+      ${tekening(b.id)}
+      <span class="boek-cat">${veilig(categorieen[b.categorie] ?? b.categorie)}</span>
+      <span class="boek-titel">${veilig(b.titel)}</span>
+      <span class="boek-auteur">${veilig(b.auteur)}</span>
+      <span class="boek-aantal">${gelezenIn(b.id).length} van ${b.aantalIdeeen} ideeën gelezen</span>
+      <span class="boek-balk"><span style="width:${(100 * gelezenIn(b.id).length) / b.aantalIdeeen}%"></span></span>
+    </a>`;
+
+  const rooster = (boeken) => `<div class="rooster">${boeken.map(kaart).join("")}</div>`;
+
+  const begonnen = (b) => gelezenIn(b.id).length > 0 && !isUit(b);
+
+  // Bovenaan, boven de filters: waar je mee bezig bent, het laatst gelezen eerst.
+  function tekenBezig() {
+    const boeken = tab === "lezen" ? beschikbaar.filter(begonnen).sort(recentstEerst) : [];
+    bovenaan.innerHTML = boeken.length ? `<h2 class="groep">Mee bezig</h2>${rooster(boeken)}` : "";
+  }
+
+  // Onder de filters: de rest van de gekozen tab.
+  function tekenBoeken() {
+    const tabBoeken = beschikbaar.filter((b) => (tab === "uit" ? isUit(b) : !isUit(b) && !begonnen(b)));
+    const lijst = tabBoeken.filter((b) =>
+      (gekozen === "alle" || b.categorie === gekozen) &&
+      `${b.titel} ${b.auteur}`.toLowerCase().includes(zoek.toLowerCase()));
+    if (tab === "uit") lijst.sort(recentstEerst);
+    const kop = tab === "lezen" && bovenaan.innerHTML ? `<h2 class="groep">Nog niet begonnen</h2>` : "";
+    const leegTekst = tab === "uit" && !tabBoeken.length
+      ? "Nog geen boek helemaal uitgelezen."
+      : "Geen boeken gevonden.";
+    houder.innerHTML = kop + (lijst.length ? rooster(lijst) : `<p>${leegTekst}</p>`);
+  }
+
+  tabs.addEventListener("click", (e) => {
+    const knop = e.target.closest("button");
+    if (!knop) return;
+    tab = knop.dataset.tab;
+    tekenTabs();
+    tekenBezig();
+    tekenBoeken();
+  });
   chips.addEventListener("click", (e) => {
     const knop = e.target.closest("button");
     if (!knop) return;
@@ -60,6 +104,8 @@ export async function toonBibliotheek(app) {
     tekenBoeken();
   });
 
+  tekenTabs();
+  tekenBezig();
   tekenChips();
   tekenBoeken();
 }
