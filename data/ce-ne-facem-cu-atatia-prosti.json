@@ -1,0 +1,186 @@
+{
+  "id": "ce-ne-facem-cu-atatia-prosti",
+  "titel": "Ce ne facem cu atîția proști? (Wat doen we met al die dwazen?)",
+  "auteur": "Theodor Paleologu",
+  "uitgave": {
+    "uitgever": "Editura Trei",
+    "jaar": 2026
+  },
+  "categorie": "denken",
+  "kleur": "#6a4a2f",
+  "inleiding": "Een kort Roemeens essay van de filosoof Theodor Paleologu over domheid en hoe je ermee leeft zonder je levensvreugde te verliezen. Het boek loopt langs filosofische scholen en eindigt met zijn eigen oplossing.",
+  "bronnen": [],
+  "controle": "Gebaseerd op de uitgeversbeschrijving en zoekresultaten van recensies (de volledige teksten waren niet bereikbaar) en niet op het boek zelf; het is dus een beknopt overzicht.",
+  "ideeen": [
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-01",
+      "kop": "Domheid is overal",
+      "kernzin": "Het boek vertrekt van de vaststelling dat domheid altijd en overal voorkomt.",
+      "uitleg": "Volgens de uitgever en recensenten is de vraag niet hoe je domheid uitroeit, maar hoe je er mee leeft. Ook jijzelf hebt weleens domme momenten.",
+      "voorbeeld": "Je ergert je aan een onzinnige opmerking, en later ook aan een eigen vergissing.",
+      "onthoud": "Domheid hoort bij het leven.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vraag stelt het boek?",
+          "opties": [
+            "Hoe leef je met domheid zonder erdoor opgebruikt te worden?",
+            "Hoe straf je domme mensen?",
+            "Hoe word je de slimste?"
+          ],
+          "juist": 0,
+          "feedback": "Het gaat om omgaan met domheid."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-02",
+      "kop": "Iedereen is soms dom",
+      "kernzin": "Domheid is niet enkel iets van anderen; ook jij kan er in vallen.",
+      "uitleg": "De recensies vermelden dat het boek begint met een omschrijving van domheid en met het idee dat niemand er immuun voor is. Dat maakt een eerlijke kijk op jezelf nodig.",
+      "voorbeeld": "Je beseft dat je zelf een slecht besluit nam uit koppigheid.",
+      "onthoud": "Kijk ook naar jezelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt het boek over domheid?",
+          "opties": [
+            "Alleen anderen zijn dom.",
+            "Iedereen heeft er soms last van.",
+            "Alleen kinderen."
+          ],
+          "juist": 1,
+          "feedback": "Dat vraagt zelfkennis."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-03",
+      "kop": "Elke filosofie biedt een remedie",
+      "kernzin": "Het boek bespreekt hoe verschillende denkscholen met domheid omgaan.",
+      "uitleg": "Volgens de samenvattingen gaat het om onder meer Socrates, de epicuristen, de stoïcijnen, de cynici, de christelijke oplossing en Flauberts oplossing. De auteur sluit af met een eigen oplossing.",
+      "voorbeeld": "Je vergelijkt hoe verschillende denkers hetzelfde probleem aanpakken.",
+      "onthoud": "Bekijk meerdere antwoorden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe is het boek opgebouwd?",
+          "opties": [
+            "Het bestaat uit één theorie.",
+            "Het is een roman.",
+            "Het loopt langs oplossingen van verschillende denkscholen."
+          ],
+          "juist": 2,
+          "feedback": "Zo ontstaat een vergelijking."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-04",
+      "kop": "Socrates: weten dat je niet weet",
+      "kernzin": "Socrates zag nederigheid over je eigen kennis als eerste stap.",
+      "uitleg": "Dat is de bekende lijn: wie beseft hoe weinig hij zeker weet, blijft vragen stellen. Of Paleologu precies deze nadruk legt, kon ik niet nalezen.",
+      "voorbeeld": "Je vraagt 'waarom denk je dat?' in plaats van meteen te oordelen.",
+      "onthoud": "Blijf vragen stellen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat staat bij Socrates centraal?",
+          "opties": [
+            "Nederigheid en vragen stellen.",
+            "Winnen in een discussie.",
+            "Anderen uitlachen."
+          ],
+          "juist": 0,
+          "feedback": "Wie vraagt, leert."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-05",
+      "kop": "Epicurus en de stoïcijnen: bewaar je rust",
+      "kernzin": "Beide scholen zoeken innerlijke rust, ook als anderen je ergeren.",
+      "uitleg": "Algemeen gezegd: Epicurus zocht rust door eenvoudig te leven; de stoïcijnen oefenen om niet te laten bepalen door wat je niet kan sturen. Zo kan domheid je minder raken.",
+      "voorbeeld": "Je richt je op je eigen reactie in plaats van op de fout van de ander.",
+      "onthoud": "Stuur wat je kan sturen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bieden de stoïcijnen aan?",
+          "opties": [
+            "Alle domheid bestrijden.",
+            "Je concentreren op wat je zelf kan beïnvloeden.",
+            "Anderen vermijden."
+          ],
+          "juist": 1,
+          "feedback": "Rust komt van binnen."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-06",
+      "kop": "Cynici en humor",
+      "kernzin": "Spot en een afstandelijke blik kunnen helpen om dwaasheid te dragen.",
+      "uitleg": "Recensenten beschrijven het boek als geestig en ironisch. Humor lijkt dus ook een manier om met domheid om te gaan.",
+      "voorbeeld": "Je lacht om een absurde vergadering in plaats van kwaad te worden.",
+      "onthoud": "Humor geeft afstand.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke toon heeft het boek volgens recensenten?",
+          "opties": [
+            "Plechtig en droog.",
+            "Boos.",
+            "Geestig en ironisch."
+          ],
+          "juist": 2,
+          "feedback": "Ironie is een middel."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-07",
+      "kop": "Een boek met een scherpe kant",
+      "kernzin": "Een recensent vindt dat de auteur te snel mensen als dwaas bestempelt.",
+      "uitleg": "Die kritiek zegt dat wie het oneens is met de auteur snel 'dom' heet, en dat humor en kunst te weinig krediet krijgen. Andere besprekingen zijn positiever.",
+      "voorbeeld": "Je leest een boek en merkt dat de schrijver anderen snel afwijst.",
+      "onthoud": "Lees kritisch.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke kritiek bestaat er?",
+          "opties": [
+            "Dat de auteur anderen te snel dom noemt.",
+            "Dat het te kort is.",
+            "Dat het te zacht is."
+          ],
+          "juist": 0,
+          "feedback": "Verschillende lezers oordelen anders."
+        }
+      ]
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti-08",
+      "kop": "Zijn eigen oplossing",
+      "kernzin": "Het boek eindigt met de eigen manier van Paleologu om met domheid om te gaan.",
+      "uitleg": "Welke oplossing dat precies is, heb ik niet kunnen nalezen. Dit idee is een plaatshouder: lees het laatste hoofdstuk zelf.",
+      "voorbeeld": "Je leest het slot en vergelijkt het met de eerdere scholen.",
+      "onthoud": "Lees het slot zelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee eindigt het boek?",
+          "opties": [
+            "Met een quiz.",
+            "Met de eigen oplossing van de auteur.",
+            "Met een woordenlijst."
+          ],
+          "juist": 1,
+          "feedback": "Dat staat in het laatste deel."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

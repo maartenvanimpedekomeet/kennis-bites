@@ -262,6 +262,15 @@
       "kleur": "#8a3f2f",
       "aantalIdeeen": 10,
       "gecontroleerd": true
+    },
+    {
+      "id": "ce-ne-facem-cu-atatia-prosti",
+      "titel": "Ce ne facem cu atîția proști? (Wat doen we met al die dwazen?)",
+      "auteur": "Theodor Paleologu",
+      "categorie": "denken",
+      "kleur": "#6a4a2f",
+      "aantalIdeeen": 8,
+      "gecontroleerd": true
     }
   ]
 }
