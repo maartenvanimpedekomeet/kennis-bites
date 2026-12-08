@@ -1,6 +1,6 @@
 // De leesstroom: elk idee en elke quizvraag is één scherm, en je swipet omhoog
 // naar het volgende. Dat "vastklikken" per scherm doet CSS (scroll-snap).
-// Na het gekozen boek loopt de stroom door met de volgende boeken.
+// De stroom bevat alleen het gekozen boek. Aan het einde ga je terug naar de bibliotheek.
 import { veilig, laadJson } from "./hulp.js";
 import { maakVraag } from "./quiz.js";
 import { tekening } from "./tekeningen.js";
@@ -8,8 +8,8 @@ import { maakStroom, bijStoppen } from "./stroom.js";
 import { maakRonde, volgBewaard } from "./herhaling.js";
 import { scoreVanIdee, markeerGelezen, isBewaard, wisselBewaard } from "./opslag.js";
 
-// Niet alle boeken tegelijk laden: dat wordt traag op een gsm.
-const BOEKEN_IN_STROOM = 3;
+// Na het laatste scherm gaat de app vanzelf terug naar de bibliotheek.
+const TERUG_NA_MS = 3000;
 
 // Een idee telt pas als gelezen als het even in beeld blijft.
 // Zo telt razendsnel voorbij swipen niet mee.
@@ -30,9 +30,7 @@ export async function toonIdee(app, boekId, nummer) {
     app.innerHTML = `<p>Dit boek is nog niet klaar.</p><a href="#/">Terug naar de bibliotheek</a>`;
     return;
   }
-  // Eerst het gekozen boek, daarna de volgende.
-  const volgorde = [...klaar.slice(start), ...klaar.slice(0, start)].slice(0, BOEKEN_IN_STROOM);
-  const reeks = await Promise.all(volgorde.map((b) => laadJson(`data/${b.id}.json`)));
+  const reeks = [await laadJson(`data/${klaar[start].id}.json`)];
 
   const schermen = []; // { element, boek, index } in de volgorde van de stroom
   const overzichten = []; // functies die een scoreoverzicht opnieuw tekenen
@@ -45,16 +43,7 @@ export async function toonIdee(app, boekId, nummer) {
     return element;
   }
 
-  reeks.forEach((boek, boekNr) => {
-    if (boekNr > 0) {
-      nieuwScherm(boek, 0).innerHTML = `
-        <div class="boek-kop" style="--kleur:${boek.kleur}">
-          ${tekening(boek.id)}
-          <p class="klein">Volgend boek</p>
-          <h2>${veilig(boek.titel)}</h2>
-          <p>${veilig(boek.auteur)}</p>
-        </div>`;
-    }
+  reeks.forEach((boek) => {
     boek.ideeen.forEach((idee, index) => {
       nieuwScherm(boek, index, "idee").innerHTML = `
         <article class="kaartje">
@@ -80,10 +69,10 @@ export async function toonIdee(app, boekId, nummer) {
     teken();
   });
 
-  nieuwScherm(reeks[reeks.length - 1], reeks[reeks.length - 1].ideeen.length - 1).innerHTML = `
+  nieuwScherm(reeks[0], reeks[0].ideeen.length - 1, "einde").innerHTML = `
     <article class="kaartje">
-      <h2>Tijd voor een pauze</h2>
-      <p>Wil je verder? Kies een volgend boek in de bibliotheek.</p>
+      <h2>Boek uit!</h2>
+      <p>Je bent klaar met dit boek. Je gaat zo terug naar de bibliotheek om een nieuw boek te kiezen.</p>
       <a class="knop" href="#/">Naar de bibliotheek</a>
     </article>`;
 
@@ -100,6 +89,9 @@ export async function toonIdee(app, boekId, nummer) {
   function bijScherm(nu) {
     const { element, boek, index } = schermen[nu];
     clearTimeout(leesTimer);
+    if (element.classList.contains("einde")) {
+      leesTimer = setTimeout(() => { location.hash = "#/"; }, TERUG_NA_MS);
+    }
     if (element.classList.contains("idee")) {
       leesTimer = setTimeout(() => markeerGelezen(boek.id, boek.ideeen[index].id), LEESTIJD_MS);
     }

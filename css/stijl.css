@@ -110,7 +110,7 @@ input[type="search"] {
 .boek > .tekening, .boek-kop > .tekening {
   position: absolute; top: .75rem; right: .75rem; width: 5.5rem; height: 5.5rem; opacity: .35;
 }
-.rooster { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); }
+.rooster { display: grid; gap: .6rem; grid-template-columns: repeat(2, 1fr); }
 .boek {
   display: flex; flex-direction: column; gap: .35rem; min-height: 13rem;
   padding: 1.25rem; text-decoration: none; transition: transform .15s;
@@ -281,3 +281,23 @@ body.leest main { max-width: none; padding: 0; }
   object-fit: cover; border-radius: 3px; box-shadow: 0 2px 8px rgb(0 0 0 / .4); background: #fff;
 }
 .boek-kop > .cover { width: 5.5rem; max-height: 8.5rem; }
+
+/* Bibliotheek: compacte tegels, 2 naast elkaar op een gsm en 4 op een breder scherm. */
+@media (min-width: 40rem) { .rooster { grid-template-columns: repeat(4, 1fr); } }
+.rooster .boek { min-height: 9rem; padding: .75rem; gap: .2rem; }
+.rooster .boek-cat { font-size: .6rem; letter-spacing: .05em; max-width: 60%; }
+.rooster .boek-titel { font-size: 1rem; }
+.rooster .boek-auteur { font-size: .75rem; }
+.rooster .boek-aantal { font-size: .7rem; margin-top: .3rem; }
+.rooster .boek > .tekening { width: 2.6rem; height: 2.6rem; top: .5rem; right: .5rem; }
+.rooster .boek > .cover { width: 2.6rem; max-height: 4rem; top: .5rem; right: .5rem; }
+
+/* Filters blijven compact: de categorieën schuiven zijdelings in één rij. */
+.chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: .25rem; }
+.chips::-webkit-scrollbar { display: none; }
+.chip { flex: none; padding: .3rem .75rem; font-size: .85rem; white-space: nowrap; }
+@media (max-width: 40rem) {
+  .ondertitel { margin-bottom: .75rem; }
+  .filters { gap: .5rem; margin-bottom: .75rem; }
+  #bezig .groep, #lijst .groep { margin: .75rem 0 .5rem; font-size: 1rem; }
+}
