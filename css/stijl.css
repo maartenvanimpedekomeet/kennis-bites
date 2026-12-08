@@ -273,3 +273,11 @@ body.leest main { max-width: none; padding: 0; }
 @media (prefers-reduced-motion: reduce) {
   .boek { transition: none; }
 }
+
+/* Echte boekomslagen (als ze gevonden worden) vervangen de tekening. */
+.heeft-cover > .tekening { display: none; }
+.boek > .cover, .boek-kop > .cover {
+  position: absolute; top: .75rem; right: .75rem; width: 4.5rem; height: auto; max-height: 7rem;
+  object-fit: cover; border-radius: 3px; box-shadow: 0 2px 8px rgb(0 0 0 / .4); background: #fff;
+}
+.boek-kop > .cover { width: 5.5rem; max-height: 8.5rem; }

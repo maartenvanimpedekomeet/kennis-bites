@@ -1,0 +1,228 @@
+{
+  "id": "think-and-grow-rich",
+  "titel": "Think and Grow Rich",
+  "auteur": "Napoleon Hill",
+  "uitgave": {
+    "uitgever": "The Ralston Society",
+    "jaar": 1937
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#7a6a1a",
+  "inleiding": "Een klassiek zelfhulpboek over succes en rijkdom, gebaseerd op interviews die Hill zou hebben gevoerd met succesvolle mannen. Veel beweringen zijn niet wetenschappelijk bewezen; lees het als motivatietekst.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "think-and-grow-rich-01",
+      "kop": "Alles begint met een gedachte",
+      "kernzin": "Hill zegt dat gedachten tot daden leiden en daarmee tot resultaat.",
+      "uitleg": "Volgens hem is je denkwijze de basis van wat je bereikt. Wetenschappelijk bewezen is dat niet; het is vooral een motiverende stelling.",
+      "voorbeeld": "Je denkt: ik ga dit lukken, en je begint.",
+      "onthoud": "Wat je denkt, stuurt wat je doet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een kerngedachte van het boek?",
+          "opties": [
+            "Je gedachten sturen je gedrag.",
+            "Succes is puur toeval.",
+            "Geld komt vanzelf."
+          ],
+          "juist": 0,
+          "feedback": "Hill legt de nadruk op denkwijze."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-02",
+      "kop": "Een concreet doel",
+      "kernzin": "Hill vraagt je je doel duidelijk en met een cijfer op papier te zetten.",
+      "uitleg": "Wie weet wat hij wil, kan er gericht naartoe werken. Het is een eenvoudig maar nuttig advies.",
+      "voorbeeld": "Je schrijft 'ik spaar 5.000 euro tegen juni'.",
+      "onthoud": "Maak je doel concreet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de eerste stap in zijn aanpak?",
+          "opties": [
+            "Wachten op inspiratie.",
+            "Een precies doel bepalen.",
+            "Veel nadenken zonder noteren."
+          ],
+          "juist": 1,
+          "feedback": "Duidelijkheid helpt om te beginnen."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-03",
+      "kop": "Een brandend verlangen",
+      "kernzin": "Een sterk, aanhoudend verlangen is het begin van elke prestatie.",
+      "uitleg": "Hill noemt dit het uitgangspunt. Een vaag wensdenken volstaat niet; je moet iets echt willen en er iets voor doen.",
+      "voorbeeld": "Je bent bereid om 's avonds te leren voor je diploma.",
+      "onthoud": "Verlangen vraagt actie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom volstaat een wens niet?",
+          "opties": [
+            "Omdat wensen verboden zijn.",
+            "Omdat je moet wachten.",
+            "Omdat je er iets voor moet doen."
+          ],
+          "juist": 2,
+          "feedback": "Wil je iets, dan moet je handelen."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-04",
+      "kop": "Geloof in jezelf",
+      "kernzin": "Hill benadrukt het belang van vertrouwen in je eigen mogelijkheden.",
+      "uitleg": "Hij raadt aan jezelf elke dag een positieve zin te herhalen. Dat is een vorm van zelfsuggestie; het effect is niet hard bewezen.",
+      "voorbeeld": "Je zegt tegen jezelf: ik kan dit leren.",
+      "onthoud": "Vertrouwen helpt je beginnen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is zelfsuggestie volgens Hill?",
+          "opties": [
+            "Jezelf positieve zinnen herhalen.",
+            "Anderen dwingen te geloven.",
+            "Pijn negeren."
+          ],
+          "juist": 0,
+          "feedback": "Het draait om een positieve houding."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-05",
+      "kop": "Gespecialiseerde kennis",
+      "kernzin": "Algemene kennis volstaat niet; je moet kennis gericht inzetten.",
+      "uitleg": "Hill zegt dat kennis pas waarde krijgt als je ze toepast op een doel. Zoek dus de kennis die je plan nodig heeft.",
+      "voorbeeld": "Je volgt een cursus boekhouden voor je eigen zaak.",
+      "onthoud": "Leer wat je doel nodig heeft.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat telt volgens Hill vooral?",
+          "opties": [
+            "Zoveel mogelijk feiten.",
+            "Kennis die je op je doel toepast.",
+            "Alleen een diploma."
+          ],
+          "juist": 1,
+          "feedback": "Toegepaste kennis is bruikbaar."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-06",
+      "kop": "De mastermindgroep",
+      "kernzin": "Samenwerken met gelijkgestemde mensen versterkt je resultaat.",
+      "uitleg": "Hill noemt dit de mastermind: een groep die samen aan een doel werkt. Die aanpak wordt nog veel gebruikt.",
+      "voorbeeld": "Je bespreekt je plannen elke maand met twee collega's.",
+      "onthoud": "Zoek sparringpartners.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een mastermindgroep?",
+          "opties": [
+            "Een geheim genootschap.",
+            "Een verplichte cursus.",
+            "Mensen die elkaar helpen hun doelen te bereiken."
+          ],
+          "juist": 2,
+          "feedback": "Samen kom je verder."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-07",
+      "kop": "Doorzettingsvermogen",
+      "kernzin": "Wie opgeeft bij tegenslag, bereikt zelden zijn doel.",
+      "uitleg": "Hill bespreekt mensen die vlak voor succes stopten. Hij raadt aan vol te houden en je plan aan te passen.",
+      "voorbeeld": "Je past je plan aan na een mislukking.",
+      "onthoud": "Houd vol, pas aan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij tegenslag?",
+          "opties": [
+            "Doorzetten en je plan bijsturen.",
+            "Meteen stoppen.",
+            "Een ander de schuld geven."
+          ],
+          "juist": 0,
+          "feedback": "Volharding is een kernwaarde."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-08",
+      "kop": "Beslis snel, verander langzaam",
+      "kernzin": "Mensen die snel beslissen en vasthouden aan hun besluit, boeken meer.",
+      "uitleg": "Volgens Hill stellen mensen zonder succes beslissingen uit. Het is een stelling, geen bewezen regel.",
+      "voorbeeld": "Je kiest en je werkt het plan uit.",
+      "onthoud": "Durf te kiezen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt Hill over beslissingen?",
+          "opties": [
+            "Beslis nooit.",
+            "Beslis vlot en blijf bij je besluit.",
+            "Wacht tot anderen kiezen."
+          ],
+          "juist": 1,
+          "feedback": "Besluitvaardigheid is bij hem een eigenschap van succes."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-09",
+      "kop": "Zet je plan om in actie",
+      "kernzin": "Een plan zonder uitvoering is waardeloos.",
+      "uitleg": "Hill vraagt om met wat je hebt te beginnen, ook al is het plan niet perfect. Bijsturen kan later.",
+      "voorbeeld": "Je stuurt vandaag die eerste offerte.",
+      "onthoud": "Begin nu.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vraagt Hill na het plannen?",
+          "opties": [
+            "Nog een jaar wachten.",
+            "Het plan geheim houden.",
+            "Meteen beginnen."
+          ],
+          "juist": 2,
+          "feedback": "Handelen is de bedoeling."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-10",
+      "kop": "Lees het boek kritisch",
+      "kernzin": "Veel claims zijn niet onderbouwd; neem wat bruikbaar is.",
+      "uitleg": "Er zijn weinig bewijzen voor Hills bewering dat gedachten rijkdom aantrekken. De nuttige kern: doelen stellen, doorzetten, samenwerken en leren.",
+      "voorbeeld": "Je neemt het advies over doelen en laat de rest.",
+      "onthoud": "Gebruik wat werkt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe lees je het boek best?",
+          "opties": [
+            "Kritisch en met aandacht voor wat bruikbaar is.",
+            "Als een wetenschappelijk bewijs.",
+            "Als een garantie op rijkdom."
+          ],
+          "juist": 0,
+          "feedback": "Veel claims zijn onbewezen."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

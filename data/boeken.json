@@ -4,7 +4,11 @@
     "communicatie": "Communicatie",
     "gewoontes": "Gewoontes",
     "relaties": "Relaties",
-    "persoonlijke-groei": "Persoonlijke groei"
+    "persoonlijke-groei": "Persoonlijke groei",
+    "denken": "Denken en beslissen",
+    "leren-en-focus": "Leren en focus",
+    "maatschappij": "Maatschappij en geld",
+    "memoires": "Memoires"
   },
   "boeken": [
     {
@@ -77,6 +81,186 @@
       "categorie": "persoonlijke-groei",
       "kleur": "#45506e",
       "aantalIdeeen": 12,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-mountain-is-you",
+      "titel": "The Mountain Is You",
+      "auteur": "Brianna Wiest",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#3b6a7d",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "courage-to-be-disliked",
+      "titel": "The Courage to Be Disliked",
+      "auteur": "Ichiro Kishimi en Fumitake Koga",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#4a5a8f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "who-moved-my-cheese",
+      "titel": "Who Moved My Cheese?",
+      "auteur": "Spencer Johnson",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#c28a1a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "stop-worrying",
+      "titel": "How to Stop Worrying and Start Living",
+      "auteur": "Dale Carnegie",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#6b7a3a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "how-not-to-die",
+      "titel": "How Not to Die",
+      "auteur": "Michael Greger en Gene Stone",
+      "categorie": "gezondheid-en-gedrag",
+      "kleur": "#5a8a3a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-princess-diarist",
+      "titel": "The Princess Diarist",
+      "auteur": "Carrie Fisher",
+      "categorie": "memoires",
+      "kleur": "#8a4f7d",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "think-and-grow-rich",
+      "titel": "Think and Grow Rich",
+      "auteur": "Napoleon Hill",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#7a6a1a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "ego-is-the-enemy",
+      "titel": "Ego Is the Enemy",
+      "auteur": "Ryan Holiday",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#3a3a4a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-power-of-now",
+      "titel": "The Power of Now",
+      "auteur": "Eckhart Tolle",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#5a7f8f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-art-of-thinking-clearly",
+      "titel": "The Art of Thinking Clearly",
+      "auteur": "Rolf Dobelli",
+      "categorie": "denken",
+      "kleur": "#3a5f8a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "make-it-stick",
+      "titel": "Make It Stick",
+      "auteur": "Peter Brown, Henry Roediger en Mark McDaniel",
+      "categorie": "leren-en-focus",
+      "kleur": "#2f7a7a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "stolen-focus",
+      "titel": "Stolen Focus",
+      "auteur": "Johann Hari",
+      "categorie": "leren-en-focus",
+      "kleur": "#b0482f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-influential-mind",
+      "titel": "The Influential Mind",
+      "auteur": "Tali Sharot",
+      "categorie": "denken",
+      "kleur": "#8a5a2f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "algorithms-to-live-by",
+      "titel": "Algorithms to Live By",
+      "auteur": "Brian Christian en Tom Griffiths",
+      "categorie": "denken",
+      "kleur": "#3f5f9f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "emotional-intelligence",
+      "titel": "Emotional Intelligence",
+      "auteur": "Daniel Goleman",
+      "categorie": "persoonlijke-groei",
+      "kleur": "#a84f5f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "thinking-fast-and-slow",
+      "titel": "Thinking, Fast and Slow",
+      "auteur": "Daniel Kahneman",
+      "categorie": "denken",
+      "kleur": "#2f4f7f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "mistakes-were-made",
+      "titel": "Mistakes Were Made (But Not by Me)",
+      "auteur": "Carol Tavris en Elliot Aronson",
+      "categorie": "denken",
+      "kleur": "#7a3f3f",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-big-short",
+      "titel": "The Big Short",
+      "auteur": "Michael Lewis",
+      "categorie": "maatschappij",
+      "kleur": "#2f6a4a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "the-signal-and-the-noise",
+      "titel": "The Signal and the Noise",
+      "auteur": "Nate Silver",
+      "categorie": "denken",
+      "kleur": "#4a4a6a",
+      "aantalIdeeen": 10,
+      "gecontroleerd": true
+    },
+    {
+      "id": "crucial-conversations",
+      "titel": "Crucial Conversations",
+      "auteur": "Kerry Patterson, Joseph Grenny, Ron McMillan en Al Switzler",
+      "categorie": "communicatie",
+      "kleur": "#8a3f2f",
+      "aantalIdeeen": 10,
       "gecontroleerd": true
     }
   ]

@@ -1,0 +1,228 @@
+{
+  "id": "mistakes-were-made",
+  "titel": "Mistakes Were Made (But Not by Me)",
+  "auteur": "Carol Tavris en Elliot Aronson",
+  "uitgave": {
+    "uitgever": "Harcourt",
+    "jaar": 2007
+  },
+  "categorie": "denken",
+  "kleur": "#7a3f3f",
+  "inleiding": "Twee sociaal psychologen leggen uit waarom we ons gedrag rechtvaardigen en moeilijk fouten toegeven. Ze gebruiken het begrip cognitieve dissonantie.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "mistakes-were-made-01",
+      "kop": "Cognitieve dissonantie",
+      "kernzin": "We voelen spanning als twee overtuigingen botsen en proberen die te verminderen.",
+      "uitleg": "Zo'n spanning lossen we vaak op door onze mening aan te passen, niet door ons gedrag. Dat is de kern van het boek.",
+      "voorbeeld": "Je bent een goed mens, maar deed iets gemeens; je zoekt een excuus.",
+      "onthoud": "Spanning drijft zelfbescherming.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is cognitieve dissonantie?",
+          "opties": [
+            "De spanning tussen twee botsende overtuigingen.",
+            "Een geheugenstoornis.",
+            "Een ziekte."
+          ],
+          "juist": 0,
+          "feedback": "We willen consistent blijven."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-02",
+      "kop": "Zelfrechtvaardiging",
+      "kernzin": "We zoeken redenen waarom we gelijk hadden.",
+      "uitleg": "Hoe dieper we iets hebben geïnvesteerd, hoe sterker we ons verdedigen. Zo houden we ons zelfbeeld in stand.",
+      "voorbeeld": "Je zegt: iedereen zou dat doen.",
+      "onthoud": "Een excuus voelt veilig.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doen we vaak met fouten?",
+          "opties": [
+            "We erkennen ze meteen.",
+            "We rechtvaardigen ze.",
+            "We vergeten ze niet."
+          ],
+          "juist": 1,
+          "feedback": "Het beschermt ons zelfbeeld."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-03",
+      "kop": "De piramide van keuzes",
+      "kernzin": "Een kleine keuze kan je langs een steile weg naar een extreem standpunt leiden.",
+      "uitleg": "Eenmaal gekozen, verdedig je je keuze. Elke stap verwijdert je van de tegengestelde mening.",
+      "voorbeeld": "Een kleine leugen wordt een gewoonte.",
+      "onthoud": "Kleine stappen tellen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat beschrijft de piramide?",
+          "opties": [
+            "Een bouwwerk.",
+            "Een rangorde.",
+            "Hoe kleine keuzes uitmonden in grote verschillen."
+          ],
+          "juist": 2,
+          "feedback": "Eerste stap bepaalt veel."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-04",
+      "kop": "Bevooroordeeld zien",
+      "kernzin": "We zien wat we willen zien en vergeten wat niet past.",
+      "uitleg": "Geheugen is geen camera: het herschikt dingen zodat het bij ons zelfbeeld past.",
+      "voorbeeld": "Je herinnert je enkel je goede daden.",
+      "onthoud": "Geheugen is zelfbeschermend.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is geheugen onbetrouwbaar?",
+          "opties": [
+            "Het herschikt dingen volgens ons zelfbeeld.",
+            "Het is exact.",
+            "Het bewaart alles."
+          ],
+          "juist": 0,
+          "feedback": "Herinneringen zijn gekleurd."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-05",
+      "kop": "Zelfrechtvaardiging in de rechtbank",
+      "kernzin": "Ook mensen met macht verdedigen vaak hun eerdere fouten.",
+      "uitleg": "Het boek geeft voorbeelden van politie en justitie die een verkeerde verdachte blijven geloven. Dat leidde tot onterechte veroordelingen.",
+      "voorbeeld": "Een rechercheur wil niet toegeven dat hij zich vergiste.",
+      "onthoud": "Macht verhoogt de druk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat toont dit voorbeeld?",
+          "opties": [
+            "Dat justitie nooit fouten maakt.",
+            "Ook professionals houden vast aan fouten.",
+            "Dat het geheugen perfect is."
+          ],
+          "juist": 1,
+          "feedback": "Dat is gevaarlijk."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-06",
+      "kop": "Liefde en conflicten",
+      "kernzin": "In relaties zorgt zelfrechtvaardiging voor escalatie.",
+      "uitleg": "Beide partners verdedigen hun eigen kant. Wie zijn aandeel erkent, verlaagt het conflict.",
+      "voorbeeld": "Je zegt: ik zie in dat ik ook fout was.",
+      "onthoud": "Erken je deel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat verkleint conflict?",
+          "opties": [
+            "De ander verwijten.",
+            "Zwijgen.",
+            "Je eigen aandeel erkennen."
+          ],
+          "juist": 2,
+          "feedback": "Eigen aandeel verzacht."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-07",
+      "kop": "Wrok en wederzijdse bevestiging",
+      "kernzin": "Elke partij ziet zichzelf als slachtoffer in een conflict.",
+      "uitleg": "De spiraal van wraak komt voort uit het idee dat jouw daad een reactie was. Zo blijven partijen elkaar beschuldigen.",
+      "voorbeeld": "Twee buren blijven elkaar beschuldigen.",
+      "onthoud": "Zie ook de andere kant.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe groeit een conflict?",
+          "opties": [
+            "Beide zijden rechtvaardigen hun daden.",
+            "Door open gesprek.",
+            "Door afstand."
+          ],
+          "juist": 0,
+          "feedback": "Een spiraal."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-08",
+      "kop": "Fouten toegeven vraagt moed",
+      "kernzin": "Wie fouten toegeeft, leert meer.",
+      "uitleg": "De auteurs raden aan met nieuwsgierigheid naar je fout te kijken in plaats van met schaamte.",
+      "voorbeeld": "Je zegt in het team: dat was mijn fout.",
+      "onthoud": "Eerlijkheid loont.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt je om te leren?",
+          "opties": [
+            "Een ander beschuldigen.",
+            "Een fout toegeven zonder schaamte.",
+            "Een excuus zoeken."
+          ],
+          "juist": 1,
+          "feedback": "Open houding."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-09",
+      "kop": "Wat helpt tegen dissonantie",
+      "kernzin": "Zoek feedback, vraag je af wat je fout zag, en stel je open voor tegenspraak.",
+      "uitleg": "Er is geen wondermiddel. Je kan wel bewuste gewoontes opbouwen, zoals een tweede mening vragen.",
+      "voorbeeld": "Je vraagt een collega kritisch mee te kijken.",
+      "onthoud": "Zoek tegenstem.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt tegen zelfrechtvaardiging?",
+          "opties": [
+            "Alleen eigen mening volgen.",
+            "Fouten verbergen.",
+            "Een kritische mening vragen."
+          ],
+          "juist": 2,
+          "feedback": "Open staan voor tegenspraak."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-10",
+      "kop": "Een fout is geen identiteit",
+      "kernzin": "Zie je fout als iets wat je deed, niet als wie je bent.",
+      "uitleg": "Dat verlaagt de drempel om te veranderen. Je kan een goed mens zijn die een slechte beslissing nam.",
+      "voorbeeld": "Je zegt: ik deed iets fout, ik ben niet fout.",
+      "onthoud": "Gedrag is aanpasbaar.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt je verandering aanvaarden?",
+          "opties": [
+            "Een fout losmaken van je identiteit.",
+            "Jezelf veroordelen.",
+            "Het ontkennen."
+          ],
+          "juist": 0,
+          "feedback": "Zelfcompassie."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

@@ -1,0 +1,228 @@
+{
+  "id": "the-power-of-now",
+  "titel": "The Power of Now",
+  "auteur": "Eckhart Tolle",
+  "uitgave": {
+    "uitgever": "Namaste Publishing",
+    "jaar": 1997
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#5a7f8f",
+  "inleiding": "Tolle schrijft over aanwezig zijn in het huidige moment en over het loslaten van piekeren. Het boek is spiritueel van toon en bevat weinig wetenschappelijk onderbouwde claims.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "the-power-of-now-01",
+      "kop": "Het nu is het enige echte moment",
+      "kernzin": "Je leeft altijd nu; verleden en toekomst bestaan alleen in gedachten.",
+      "uitleg": "Tolle zegt dat veel lijden ontstaat doordat we in gedachten elders zijn. Door aandacht naar het nu te brengen, vermindert dat.",
+      "voorbeeld": "Je voelt je voeten tijdens het wandelen.",
+      "onthoud": "Kom terug naar nu.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het kernidee?",
+          "opties": [
+            "Het enige echte moment is het nu.",
+            "De toekomst is belangrijker.",
+            "Het verleden verklaart alles."
+          ],
+          "juist": 0,
+          "feedback": "Aandacht in het nu verlicht lijden."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-02",
+      "kop": "Je bent niet je gedachten",
+      "kernzin": "Je kan naar je gedachten kijken in plaats van er in op te gaan.",
+      "uitleg": "Tolle noemt dat 'de waarnemer'. Als je merkt dat je denkt, ben je er niet meer volledig door gevangen.",
+      "voorbeeld": "Je merkt: ik pieker alweer.",
+      "onthoud": "Observeer je gedachten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat leert hij over gedachten?",
+          "opties": [
+            "Je moet ze bestrijden.",
+            "Je kan ze observeren zonder erin te verdwijnen.",
+            "Ze zijn altijd waar."
+          ],
+          "juist": 1,
+          "feedback": "Waarnemen schept ruimte."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-03",
+      "kop": "Het pijnlichaam",
+      "kernzin": "Oude, emotionele pijn kan zichzelf voeden.",
+      "uitleg": "Tolle spreekt van een 'pijnlichaam': opgebouwde pijn die opkomt in bepaalde situaties. Herken je het, dan verliest het kracht.",
+      "voorbeeld": "Je merkt dat een oud verdriet opkomt en je ademt rustig.",
+      "onthoud": "Herken oude pijn.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij opkomende oude pijn?",
+          "opties": [
+            "Je voedt het.",
+            "Je gaat ruziën.",
+            "Je merkt het op zonder je erin te verliezen."
+          ],
+          "juist": 2,
+          "feedback": "Erkennen zwakt het af."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-04",
+      "kop": "Aanvaard wat is",
+      "kernzin": "Verzet tegen het huidige moment geeft lijden.",
+      "uitleg": "Je hoeft niet alles goed te vinden, maar je kan eerst aanvaarden wat is. Van daaruit kan je handelen.",
+      "voorbeeld": "Je staat in de file en je ademt rustig in plaats van te vloeken.",
+      "onthoud": "Accepteer, dan handel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is zijn advies bij een moeilijke situatie?",
+          "opties": [
+            "Eerst aanvaarden wat er is.",
+            "Er hard tegen vechten.",
+            "Het negeren."
+          ],
+          "juist": 0,
+          "feedback": "Aanvaarding geeft rust."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-05",
+      "kop": "Het ego en de identiteit",
+      "kernzin": "We identificeren ons met rollen en ideeën, en dat geeft spanning.",
+      "uitleg": "Tolle zegt dat het ego zich definieert door verhaal, bezit en vergelijking. Wie dat doorziet, wordt vrijer.",
+      "voorbeeld": "Je laat los dat je 'altijd gelijk moet hebben'.",
+      "onthoud": "Je bent meer dan je rol.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vormt volgens hem het ego?",
+          "opties": [
+            "Alleen je lichaam.",
+            "Rollen, verhalen en vergelijking.",
+            "Het weer."
+          ],
+          "juist": 1,
+          "feedback": "Identificatie schept spanning."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-06",
+      "kop": "Aandacht voor je ademhaling",
+      "kernzin": "Je ademhaling brengt je terug in het nu.",
+      "uitleg": "Een eenvoudige oefening: volg enkele ademhalingen met je aandacht. Zo verlaat je het gedachtenlawaai.",
+      "voorbeeld": "Je neemt drie rustige ademhalingen voor een vergadering.",
+      "onthoud": "Adem en kom aan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een eenvoudige oefening?",
+          "opties": [
+            "Harder denken.",
+            "Een boek lezen.",
+            "Je ademhaling volgen."
+          ],
+          "juist": 2,
+          "feedback": "Ademhaling is een anker."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-07",
+      "kop": "Stilte en ruimte",
+      "kernzin": "Tussen je gedachten zit rust.",
+      "uitleg": "Tolle moedigt aan regelmatig stil te zijn. In die stilte merk je dat je gedachten niet alles zijn.",
+      "voorbeeld": "Je zit tien minuten zonder telefoon.",
+      "onthoud": "Zoek stilte.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar vind je volgens Tolle rust?",
+          "opties": [
+            "In de stilte tussen gedachten.",
+            "In drukte.",
+            "In meer taken."
+          ],
+          "juist": 0,
+          "feedback": "Stilte biedt ruimte."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-08",
+      "kop": "Relaties in het nu",
+      "kernzin": "Echt luisteren vraagt volledige aandacht.",
+      "uitleg": "Als je met iemand praat en met je gedachten elders bent, mis je hem. Aandacht is een geschenk.",
+      "voorbeeld": "Je legt je telefoon weg tijdens een gesprek.",
+      "onthoud": "Luister met aandacht.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat verbetert relaties?",
+          "opties": [
+            "Meer praten.",
+            "Aanwezig zijn tijdens het gesprek.",
+            "Snel antwoorden."
+          ],
+          "juist": 1,
+          "feedback": "Aandacht bouwt verbinding."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-09",
+      "kop": "Stop met je tijd te verspillen aan 'later'",
+      "kernzin": "Wie altijd naar later leeft, mist het heden.",
+      "uitleg": "Tolle zegt dat mensen vaak denken: ik zal gelukkig zijn als... Maar het leven gebeurt nu.",
+      "voorbeeld": "Je geniet vandaag van een kop koffie.",
+      "onthoud": "Leef nu.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevaar van 'later'?",
+          "opties": [
+            "Je werkt te veel.",
+            "Je plant te weinig.",
+            "Je mist het leven dat nu gebeurt."
+          ],
+          "juist": 2,
+          "feedback": "Het heden is waar je leeft."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-10",
+      "kop": "Lees het met een open maar kritische geest",
+      "kernzin": "Het boek is spiritueel en bevat claims die niet getoetst zijn.",
+      "uitleg": "De oefeningen over aandacht komen overeen met mindfulness, dat onderzocht is. Andere ideeën zijn geloof of ervaring.",
+      "voorbeeld": "Je probeert de ademoefening en laat de rest.",
+      "onthoud": "Probeer wat helpt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe benader je het boek?",
+          "opties": [
+            "Met open maar kritische blik.",
+            "Als wetenschappelijk bewijs.",
+            "Als medische behandeling."
+          ],
+          "juist": 0,
+          "feedback": "Neem wat bruikbaar is."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

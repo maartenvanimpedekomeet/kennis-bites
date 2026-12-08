@@ -1,0 +1,228 @@
+{
+  "id": "emotional-intelligence",
+  "titel": "Emotional Intelligence",
+  "auteur": "Daniel Goleman",
+  "uitgave": {
+    "uitgever": "Bantam Books",
+    "jaar": 1995
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#a84f5f",
+  "inleiding": "Goleman, psycholoog en wetenschapsjournalist, betoogt dat emotionele vaardigheden minstens zo belangrijk zijn als IQ. Sommige beweringen zijn later genuanceerd.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "emotional-intelligence-01",
+      "kop": "Emoties sturen onze beslissingen",
+      "kernzin": "Gevoel en verstand werken samen.",
+      "uitleg": "Goleman legt uit hoe de amygdala snel op gevoelens reageert. Daardoor beslissen we vaak voor we bewust nadenken.",
+      "voorbeeld": "Je reageert boos op een bericht voor je erover nadenkt.",
+      "onthoud": "Gevoel gaat vaak vooraf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet de amygdala?",
+          "opties": [
+            "Ze reageert snel op emoties.",
+            "Ze plant lange termijn.",
+            "Ze bewaart cijfers."
+          ],
+          "juist": 0,
+          "feedback": "Dat verklaart impulsieve reacties."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-02",
+      "kop": "Emotionele hijack",
+      "kernzin": "Soms nemen emoties het over en handelen we spijtig.",
+      "uitleg": "Bij een bedreiging schakelt je brein over op snel reageren. Herken je het moment, dan kan je even stoppen.",
+      "voorbeeld": "Je telt tot tien voor je antwoordt.",
+      "onthoud": "Pauzeer voor je reageert.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een emotionele hijack?",
+          "opties": [
+            "Een bewuste keuze.",
+            "Je gevoelens nemen je gedrag over.",
+            "Een slaapstoornis."
+          ],
+          "juist": 1,
+          "feedback": "Pauzeren helpt."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-03",
+      "kop": "Zelfbewustzijn",
+      "kernzin": "Je emoties kunnen benoemen is de basis.",
+      "uitleg": "Wie zijn gevoel herkent, kan er beter mee omgaan. Zonder besef blijf je erdoor gestuurd.",
+      "voorbeeld": "Je zegt: ik ben gespannen.",
+      "onthoud": "Benoem je gevoel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de eerste vaardigheid?",
+          "opties": [
+            "Anderen controleren.",
+            "Alles verbergen.",
+            "Je eigen emoties herkennen."
+          ],
+          "juist": 2,
+          "feedback": "Zelfinzicht komt eerst."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-04",
+      "kop": "Zelfregulatie",
+      "kernzin": "Je kan leren je emoties te sturen, niet te onderdrukken.",
+      "uitleg": "Bijvoorbeeld door ademhalen, afstand nemen of anders interpreteren. Doel is geen gevoelloosheid maar evenwicht.",
+      "voorbeeld": "Je gaat even wandelen na een ruzie.",
+      "onthoud": "Stuur, onderdruk niet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is zelfregulatie?",
+          "opties": [
+            "Je gevoelens beheren zodat je goed kan handelen.",
+            "Je gevoelens ontkennen.",
+            "Anderen laten beslissen."
+          ],
+          "juist": 0,
+          "feedback": "Evenwicht is de bedoeling."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-05",
+      "kop": "Motivatie en uitstel van beloning",
+      "kernzin": "Wie een beloning kan uitstellen, haalt vaak meer bereik.",
+      "uitleg": "Goleman verwijst naar het marshmallowexperiment. Latere studies nuanceren de uitkomst, maar het idee van zelfdiscipline blijft nuttig.",
+      "voorbeeld": "Je spaart voor iets groters.",
+      "onthoud": "Wacht voor meer.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat testte het marshmallowexperiment?",
+          "opties": [
+            "Hoeveel kinderen snoep eten.",
+            "Of kinderen een beloning konden uitstellen.",
+            "Hoe snel kinderen lezen."
+          ],
+          "juist": 1,
+          "feedback": "Uitstel is een vorm van zelfcontrole."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-06",
+      "kop": "Empathie",
+      "kernzin": "Anderen begrijpen vraagt dat je op hun signalen let.",
+      "uitleg": "Empathie begint met aandachtig kijken naar toon, gezicht en houding. Het is een basis voor goede relaties.",
+      "voorbeeld": "Je merkt dat een collega stil is en vraagt hoe het gaat.",
+      "onthoud": "Let op signalen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar begint empathie mee?",
+          "opties": [
+            "Je mening geven.",
+            "Een oplossing opleggen.",
+            "Aandachtig op anderen letten."
+          ],
+          "juist": 2,
+          "feedback": "Luisteren en zien."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-07",
+      "kop": "Sociale vaardigheden",
+      "kernzin": "Je omgaan met anderen kan je leren.",
+      "uitleg": "Goleman beschrijft vaardigheden zoals samenwerken, bemiddelen en leiding geven. Die combineren eigen en andermans emoties.",
+      "voorbeeld": "Je helpt een conflict tussen collega's te bemiddelen.",
+      "onthoud": "Oefen sociale vaardigheden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort bij sociale vaardigheden?",
+          "opties": [
+            "Samenwerken en bemiddelen.",
+            "Alleen werken.",
+            "Altijd gelijk krijgen."
+          ],
+          "juist": 0,
+          "feedback": "Het is oefenbaar."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-08",
+      "kop": "EQ naast IQ",
+      "kernzin": "Succes hangt niet enkel af van intelligentie.",
+      "uitleg": "Goleman beweert dat emotionele vaardigheden vaak het verschil maken in werk en leven. Wetenschappers vinden dat een overdrijving; het blijft wel een nuttig idee.",
+      "voorbeeld": "Je collega wordt leider door zijn mensenkennis.",
+      "onthoud": "Beide tellen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat benadrukt Goleman?",
+          "opties": [
+            "Enkel IQ.",
+            "Ook emotionele vaardigheden tellen.",
+            "Enkel geluk."
+          ],
+          "juist": 1,
+          "feedback": "Het idee is bruikbaar maar niet zo absoluut."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-09",
+      "kop": "Emoties leren op school",
+      "kernzin": "Kinderen kunnen emotionele vaardigheden aanleren.",
+      "uitleg": "Goleman pleit voor onderwijs dat gevoelens bespreekt en conflicten oefent. Het helpt gedrag en sfeer.",
+      "voorbeeld": "Een klas bespreekt hoe je rustig blijft.",
+      "onthoud": "Leer ze vroeg.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor pleit hij?",
+          "opties": [
+            "Meer toetsen.",
+            "Minder pauzes.",
+            "Emotionele vaardigheden in het onderwijs."
+          ],
+          "juist": 2,
+          "feedback": "Het kan geleerd worden."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-10",
+      "kop": "Gebruik het boek kritisch",
+      "kernzin": "Het boek is invloedrijk, maar niet elk onderzoek houdt stand.",
+      "uitleg": "Het begrip emotionele intelligentie wordt soms te breed gebruikt. Neem de praktische vaardigheden mee en blijf kritisch bij sterke claims.",
+      "voorbeeld": "Je oefent zelfbewustzijn en negeert de overdrijvingen.",
+      "onthoud": "Neem wat werkt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe lees je het boek?",
+          "opties": [
+            "Met oog voor nuance.",
+            "Als wetenschappelijke waarheid.",
+            "Als fictie."
+          ],
+          "juist": 0,
+          "feedback": "Sommige claims zijn omstreden."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

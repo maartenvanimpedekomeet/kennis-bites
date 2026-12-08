@@ -1,0 +1,228 @@
+{
+  "id": "stolen-focus",
+  "titel": "Stolen Focus",
+  "auteur": "Johann Hari",
+  "uitgave": {
+    "uitgever": "Crown",
+    "jaar": 2022
+  },
+  "categorie": "leren-en-focus",
+  "kleur": "#b0482f",
+  "inleiding": "Hari onderzoekt waarom onze aandacht afneemt en geeft twaalf oorzaken. Hij legt de nadruk op systemen en technologiebedrijven, niet enkel op je eigen discipline.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "stolen-focus-01",
+      "kop": "Je aandacht wordt je afgenomen",
+      "kernzin": "Volgens Hari is ons gebrek aan concentratie niet enkel onze schuld.",
+      "uitleg": "Hij zegt dat bedrijven en omstandigheden onze aandacht ondermijnen. Zo verschuift het van schuld naar systeem.",
+      "voorbeeld": "Je telefoon is ontworpen om je te laten kijken.",
+      "onthoud": "Het ligt niet enkel aan jouw wilskracht.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat stelt Hari voorop?",
+          "opties": [
+            "Aandachtsproblemen komen ook door externe factoren.",
+            "Het ligt volledig aan jou.",
+            "Aandacht is niet belangrijk."
+          ],
+          "juist": 0,
+          "feedback": "Het systeem speelt een rol."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-02",
+      "kop": "Schakelen kost je meer dan je denkt",
+      "kernzin": "Tussen taken wisselen vermindert je kwaliteit en snelheid.",
+      "uitleg": "Hari verwijst naar onderzoek over multitasking: je bent trager en maakt meer fouten.",
+      "voorbeeld": "Je beantwoordt mails tijdens het schrijven van een rapport.",
+      "onthoud": "Eén ding tegelijk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt hij over multitasking?",
+          "opties": [
+            "Het is efficiënt.",
+            "Het kost tijd en verhoogt fouten.",
+            "Het verbetert je geheugen."
+          ],
+          "juist": 1,
+          "feedback": "Taakwisselingen zijn duur."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-03",
+      "kop": "Sociale media zijn ontworpen om te grijpen",
+      "kernzin": "Platformen gebruiken technieken die je meer laten scrollen.",
+      "uitleg": "Hari beschrijft ontwerptrucs zoals eindeloos scrollen en meldingen. Dat houdt je langer vast dan je wou.",
+      "voorbeeld": "Je opent je telefoon voor één bericht en blijft twintig minuten.",
+      "onthoud": "Zet meldingen uit.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom blijf je zo lang scrollen?",
+          "opties": [
+            "Omdat je te weinig discipline hebt.",
+            "Omdat het gezond is.",
+            "Omdat de apps zijn ontworpen om je vast te houden."
+          ],
+          "juist": 2,
+          "feedback": "Ontwerp stuurt gedrag."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-04",
+      "kop": "Slaap is een basis voor aandacht",
+      "kernzin": "Slaaptekort schaadt je concentratie.",
+      "uitleg": "Hari wijst op onderzoek dat vermoeidheid je aandacht sterk verlaagt. Voldoende slapen is dus een voorwaarde.",
+      "voorbeeld": "Je gaat eerder naar bed.",
+      "onthoud": "Slaap eerst.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt aandacht direct?",
+          "opties": [
+            "Genoeg slaap.",
+            "Meer koffie.",
+            "Meer schermtijd."
+          ],
+          "juist": 0,
+          "feedback": "Moe zijn maakt afleiding sterker."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-05",
+      "kop": "Je mind mag dwalen",
+      "kernzin": "Mijmeren is niet verspild: het helpt bij creativiteit en verwerking.",
+      "uitleg": "Hari zegt dat we te weinig tijd hebben om te dwalen. Een rustig moment zonder prikkels geeft je hoofd ruimte.",
+      "voorbeeld": "Je gaat wandelen zonder telefoon.",
+      "onthoud": "Gun jezelf leegte.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een voordeel van mind-wandering?",
+          "opties": [
+            "Het is gevaarlijk.",
+            "Het helpt creativiteit en verwerking.",
+            "Het kost veel energie."
+          ],
+          "juist": 1,
+          "feedback": "Rust geeft ruimte."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-06",
+      "kop": "Voeding en stress spelen mee",
+      "kernzin": "Voeding, vervuiling en stress kunnen aandacht beïnvloeden.",
+      "uitleg": "Hari bespreekt onder meer bewerkte voeding en chronische stress. Een deel van zijn argumenten is voorlopig; lees ze met enige voorzichtigheid.",
+      "voorbeeld": "Je eet regelmatig en gezond.",
+      "onthoud": "Zorg voor je lichaam.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke factor noemt hij?",
+          "opties": [
+            "Te veel water.",
+            "Te veel rust.",
+            "Chronische stress."
+          ],
+          "juist": 2,
+          "feedback": "Stress verkleint je focus."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-07",
+      "kop": "Lezen verdwijnt uit onze dagen",
+      "kernzin": "Diep lezen vraagt aandacht die we steeds minder oefenen.",
+      "uitleg": "Hij pleit ervoor om bewust tijd te reserveren voor lange teksten of boeken. Dat oefent je concentratie.",
+      "voorbeeld": "Je leest elke avond twintig minuten een boek.",
+      "onthoud": "Oefen diep lezen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt je concentratie?",
+          "opties": [
+            "Regelmatig lange teksten lezen.",
+            "Enkel korte berichten lezen.",
+            "Nooit lezen."
+          ],
+          "juist": 0,
+          "feedback": "Oefening verbetert het."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-08",
+      "kop": "Maak afspraken met jezelf",
+      "kernzin": "Beperk afleiders met concrete regels.",
+      "uitleg": "Hari raadt aan om je telefoon weg te leggen, apps te beperken en vaste tijden voor mails te kiezen.",
+      "voorbeeld": "Je laat je telefoon in een andere kamer.",
+      "onthoud": "Verlaag verleiding.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een praktische maatregel?",
+          "opties": [
+            "Meer apps installeren.",
+            "De telefoon uit je buurt leggen.",
+            "Melding aanzetten."
+          ],
+          "juist": 1,
+          "feedback": "Maak afleiding moeilijker."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-09",
+      "kop": "Pak ook het systeem aan",
+      "kernzin": "Persoonlijke tips zijn niet genoeg; er is verandering in de samenleving nodig.",
+      "uitleg": "Volgens Hari moeten er regels komen voor technologiebedrijven en een andere werkcultuur. Dat is zijn standpunt.",
+      "voorbeeld": "Je ondersteunt regels die je privacy beschermen.",
+      "onthoud": "Persoonlijk en collectief.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is zijn conclusie?",
+          "opties": [
+            "Alles is een persoonlijke keuze.",
+            "Technologie is nooit schadelijk.",
+            "Ook collectieve veranderingen zijn nodig."
+          ],
+          "juist": 2,
+          "feedback": "Systemen moeten mee veranderen."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-10",
+      "kop": "Neem niet alles letterlijk",
+      "kernzin": "Het boek combineert onderzoek en persoonlijke verhalen, en simplificeert soms.",
+      "uitleg": "Sommige stellingen zijn voorlopig of omstreden. Lees het als aanzet om na te denken.",
+      "voorbeeld": "Je leest een bron na voor je een mening neemt.",
+      "onthoud": "Blijf kritisch.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe lees je het boek best?",
+          "opties": [
+            "Kritisch en met aandacht voor bronnen.",
+            "Als medisch advies.",
+            "Als onbetwistbaar feit."
+          ],
+          "juist": 0,
+          "feedback": "Controleer claims waar je kan."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

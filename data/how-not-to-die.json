@@ -1,0 +1,228 @@
+{
+  "id": "how-not-to-die",
+  "titel": "How Not to Die",
+  "auteur": "Michael Greger en Gene Stone",
+  "uitgave": {
+    "uitgever": "Flatiron Books",
+    "jaar": 2015
+  },
+  "categorie": "gezondheid-en-gedrag",
+  "kleur": "#5a8a3a",
+  "inleiding": "Greger, arts, bespreekt de vaakste doodsoorzaken en wat voeding daarbij kan doen. Zijn aanbevelingen zijn sterk plantaardig; sommige conclusies zijn omstreden. Dit is geen medisch advies.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "how-not-to-die-01",
+      "kop": "Voeding beïnvloedt veel ziekten",
+      "kernzin": "Veel vaak voorkomende doodsoorzaken hangen samen met wat we eten.",
+      "uitleg": "Greger bespreekt onder meer hartziekten, kanker, diabetes en hoge bloeddruk. Volgens hem kan voeding veel risico's verlagen.",
+      "voorbeeld": "Je eet bewust meer groenten bij elke maaltijd.",
+      "onthoud": "Voeding telt mee.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een kernidee van het boek?",
+          "opties": [
+            "Voeding kan het risico op veel ziekten verlagen.",
+            "Genen bepalen alles.",
+            "Voeding heeft geen invloed."
+          ],
+          "juist": 0,
+          "feedback": "Wat je eet kan je gezondheid sturen."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-02",
+      "kop": "Plantaardig eten staat centraal",
+      "kernzin": "Greger raadt vooral onbewerkte plantaardige voeding aan.",
+      "uitleg": "Hij stelt dat een voeding rijk aan groenten, fruit, peulvruchten en volle granen het gezondst is. Dat is een standpunt dat niet iedereen deelt.",
+      "voorbeeld": "Je maakt een bonensoep met veel groenten.",
+      "onthoud": "Meer planten, minder bewerkt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke voeding raadt het boek vooral aan?",
+          "opties": [
+            "Veel vlees.",
+            "Onbewerkte plantaardige voeding.",
+            "Veel suiker."
+          ],
+          "juist": 1,
+          "feedback": "Het is zijn centrale aanbeveling."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-03",
+      "kop": "Dagelijkse dozijn",
+      "kernzin": "Greger noemt twaalf voedingsgroepen die je dagelijks wil eten.",
+      "uitleg": "Dat zijn onder meer bonen, bessen, ander fruit, kruisbloemige groenten, groene bladgroenten, noten en zaden, kruiden en specerijen, volle granen en water.",
+      "voorbeeld": "Je eet elke dag een handvol noten.",
+      "onthoud": "Eet een breed assortiment.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de 'Daily Dozen'?",
+          "opties": [
+            "Twaalf pillen.",
+            "Twaalf regels voor sport.",
+            "Een lijst met twaalf voedselgroepen voor dagelijks gebruik."
+          ],
+          "juist": 2,
+          "feedback": "Het is een praktische checklist."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-04",
+      "kop": "Hart en bloedvaten",
+      "kernzin": "Hartziekten zijn de nummer één doodsoorzaak, en voeding speelt een rol.",
+      "uitleg": "Greger noemt vezelrijke voeding en minder verzadigd vet als belangrijk. Hij verwijst naar studies die cholesterol en bloeddruk verlagen.",
+      "voorbeeld": "Je kiest havermout in plaats van spek.",
+      "onthoud": "Beschermend eten voor je hart.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke ziekte staat vooraan in het boek?",
+          "opties": [
+            "Hartziekten.",
+            "Verkoudheid.",
+            "Allergie."
+          ],
+          "juist": 0,
+          "feedback": "Het is de meest voorkomende doodsoorzaak."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-05",
+      "kop": "Bessen en kruisbloemigen",
+      "kernzin": "Greger benadrukt specifieke groenten en fruit voor je gezondheid.",
+      "uitleg": "Bessen en groenten zoals broccoli en bloemkool bevatten stoffen die volgens hem beschermen. Hij pleit voor variatie.",
+      "voorbeeld": "Je voegt bessen toe aan je ontbijt.",
+      "onthoud": "Kies kleurrijk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke groente past in zijn advies?",
+          "opties": [
+            "Frieten.",
+            "Broccoli.",
+            "Witbrood."
+          ],
+          "juist": 1,
+          "feedback": "Kruisbloemigen staan in het boek centraal."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-06",
+      "kop": "Zout, suiker en bewerkte voeding",
+      "kernzin": "Bewerkte voeding bevat vaak veel zout en suiker.",
+      "uitleg": "Greger raadt aan zulke producten te beperken. Kies liever volle producten waar je zelf de ingrediënten ziet.",
+      "voorbeeld": "Je leest etiketten voor je iets koopt.",
+      "onthoud": "Lees het etiket.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Greger aan bij bewerkte voeding?",
+          "opties": [
+            "Eet er veel van.",
+            "Alleen light-producten.",
+            "Beperk ze en eet liever volle producten."
+          ],
+          "juist": 2,
+          "feedback": "Minder bewerkt is zijn motto."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-07",
+      "kop": "Wetenschap lees je kritisch",
+      "kernzin": "Studies verschillen in kwaliteit; het boek verwijst naar veel onderzoek.",
+      "uitleg": "Greger citeert veel studies, maar niet alles is even sterk. Het is verstandig om bij gezondheidsadvies kritisch te blijven.",
+      "voorbeeld": "Je bespreekt een nieuw dieet eerst met je huisarts.",
+      "onthoud": "Wees kritisch.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom lees je het boek met een kritische blik?",
+          "opties": [
+            "Omdat sommige conclusies omstreden zijn.",
+            "Omdat alles bewezen is.",
+            "Omdat het fictie is."
+          ],
+          "juist": 0,
+          "feedback": "Raadpleeg een arts voor persoonlijk advies."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-08",
+      "kop": "Kleine stappen werken",
+      "kernzin": "Je hoeft niet alles in één keer te veranderen.",
+      "uitleg": "Greger moedigt aan met kleine veranderingen te beginnen. Elke extra portie groente telt.",
+      "voorbeeld": "Je voegt deze week één extra groente toe.",
+      "onthoud": "Begin klein.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe begin je best?",
+          "opties": [
+            "Met alles tegelijk.",
+            "Met een kleine, haalbare verandering.",
+            "Met een streng dieet."
+          ],
+          "juist": 1,
+          "feedback": "Kleine stappen zijn makkelijker vol te houden."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-09",
+      "kop": "Beweging en slaap horen erbij",
+      "kernzin": "Eten is niet alles; een gezond leven heeft meerdere pijlers.",
+      "uitleg": "Hoewel het boek op voeding focust, noemt Greger ook beweging en niet roken als belangrijke factoren.",
+      "voorbeeld": "Je gaat na het eten kort wandelen.",
+      "onthoud": "Eten is één pijler.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort ook bij een gezond leven?",
+          "opties": [
+            "Enkel supplementen.",
+            "Veel zitten.",
+            "Beweging en niet roken."
+          ],
+          "juist": 2,
+          "feedback": "Een gezond leven heeft meerdere factoren."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-10",
+      "kop": "Neem het niet als medisch advies",
+      "kernzin": "Het boek is informatief, maar vervangt geen arts.",
+      "uitleg": "Wie ziek is of medicijnen neemt, past zijn voeding best niet zomaar aan. Overleg met een arts of diëtist.",
+      "voorbeeld": "Je bespreekt je plannen eerst met je huisarts.",
+      "onthoud": "Overleg met je arts.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je doen bij een ziekte?",
+          "opties": [
+            "Eerst overleggen met je arts.",
+            "Het boek volgen zonder overleg.",
+            "Medicatie stoppen."
+          ],
+          "juist": 0,
+          "feedback": "Persoonlijk advies is nodig."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

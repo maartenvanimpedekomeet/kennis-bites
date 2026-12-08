@@ -1,0 +1,228 @@
+{
+  "id": "make-it-stick",
+  "titel": "Make It Stick",
+  "auteur": "Peter Brown, Henry Roediger en Mark McDaniel",
+  "uitgave": {
+    "uitgever": "Belknap Press",
+    "jaar": 2014
+  },
+  "categorie": "leren-en-focus",
+  "kleur": "#2f7a7a",
+  "inleiding": "Drie auteurs, onder wie twee cognitief psychologen, leggen uit hoe leren echt werkt. Veel gangbare studietips blijken minder te werken dan we denken.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "make-it-stick-01",
+      "kop": "Herhalen door lezen werkt slecht",
+      "kernzin": "Een tekst opnieuw lezen geeft een valse indruk van kennis.",
+      "uitleg": "Door vertrouwdheid denk je dat je het kent. Maar als je het moet oproepen, blijkt het niet te zitten.",
+      "voorbeeld": "Je leest je samenvatting drie keer en toch weet je het niet.",
+      "onthoud": "Lezen is geen leren.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een zwakte van herlezen?",
+          "opties": [
+            "Je krijgt het gevoel dat je het kent, zonder het echt te kunnen.",
+            "Het kost te weinig tijd.",
+            "Het is te moeilijk."
+          ],
+          "juist": 0,
+          "feedback": "Bekendheid is geen kennis."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-02",
+      "kop": "Testen is leren",
+      "kernzin": "Jezelf overhoren versterkt je geheugen meer dan nog eens lezen.",
+      "uitleg": "Terugroepen uit je geheugen kost moeite, en precies die moeite maakt dat de kennis blijft hangen.",
+      "voorbeeld": "Je sluit het boek en schrijft op wat je weet.",
+      "onthoud": "Haal het op uit je hoofd.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat versterkt je geheugen het best?",
+          "opties": [
+            "De tekst opnieuw lezen.",
+            "Jezelf overhoren.",
+            "Markeren met stift."
+          ],
+          "juist": 1,
+          "feedback": "Ophalen werkt beter dan herlezen."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-03",
+      "kop": "Spreid je oefening",
+      "kernzin": "Verdeel leren over meerdere dagen in plaats van alles in één keer.",
+      "uitleg": "Als je tussendoor wat vergeet en dan weer ophaalt, blijft de kennis langer zitten. Blokstudie geeft snelle maar vluchtige resultaten.",
+      "voorbeeld": "Je studeert elke dag een half uur in plaats van een nacht ervoor.",
+      "onthoud": "Spreid, niet blokken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is beter?",
+          "opties": [
+            "Alles in één avond.",
+            "Enkel de dag voor het examen.",
+            "Spreid je leren over verschillende dagen."
+          ],
+          "juist": 2,
+          "feedback": "Een tussenpauze versterkt het onthouden."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-04",
+      "kop": "Wissel af",
+      "kernzin": "Meng soorten oefeningen in plaats van steeds hetzelfde te herhalen.",
+      "uitleg": "Afwisselen voelt moeilijker, maar je leert beter kiezen welke aanpak past. Dat blijkt uit studies bij bijvoorbeeld sport en wiskunde.",
+      "voorbeeld": "Je mengt breuken, procenten en meetkunde in één oefenreeks.",
+      "onthoud": "Meng het door elkaar.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelen de auteurs met afwisselen?",
+          "opties": [
+            "Verschillende soorten opgaven door elkaar oefenen.",
+            "Elke oefening één dag herhalen.",
+            "Alleen het makkelijkste oefenen."
+          ],
+          "juist": 0,
+          "feedback": "Moeilijker voelt, maar werkt beter."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-05",
+      "kop": "Wenselijke moeilijkheden",
+      "kernzin": "Leren mag wat inspanning kosten; dat maakt het duurzamer.",
+      "uitleg": "Bjork noemt dit 'desirable difficulties'. Als leren te makkelijk lijkt, is het vaak oppervlakkig.",
+      "voorbeeld": "Je legt zelf uit wat je geleerd hebt in plaats van het enkel te lezen.",
+      "onthoud": "Wat moeite kost, blijft hangen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zijn wenselijke moeilijkheden?",
+          "opties": [
+            "Moeilijkheden die je moet vermijden.",
+            "Inspanning die het leren versterkt.",
+            "Uitleg zonder oefening."
+          ],
+          "juist": 1,
+          "feedback": "Een beetje moeite loont."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-06",
+      "kop": "Foutjes zijn leerkansen",
+      "kernzin": "Fouten maken en corrigeren helpt je beter te leren dan alles meteen goed doen.",
+      "uitleg": "Wie eerst probeert een antwoord te geven, leert daarna beter de juiste uitleg. Zorg wel voor snelle feedback.",
+      "voorbeeld": "Je probeert een vraag eerst zonder het antwoord op te zoeken.",
+      "onthoud": "Probeer eerst zelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt bij leren?",
+          "opties": [
+            "Fouten vermijden.",
+            "Direct het antwoord lezen.",
+            "Proberen, fouten maken en feedback krijgen."
+          ],
+          "juist": 2,
+          "feedback": "Foutenanalyse versterkt."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-07",
+      "kop": "Verbind nieuwe kennis met oude",
+      "kernzin": "Koppel wat je leert aan wat je al weet.",
+      "uitleg": "Door verbanden te leggen, vormt je brein een netwerk. Dat maakt terugvinden makkelijker.",
+      "voorbeeld": "Je legt een nieuw begrip uit aan de hand van een voorbeeld uit je werk.",
+      "onthoud": "Maak verbindingen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt de nieuwe kennis te onthouden?",
+          "opties": [
+            "Ze koppelen aan bestaande kennis.",
+            "Ze apart bewaren.",
+            "Ze letterlijk memoriseren."
+          ],
+          "juist": 0,
+          "feedback": "Betekenis maakt onthouden gemakkelijker."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-08",
+      "kop": "Leerstijlen zijn een mythe",
+      "kernzin": "Het is niet bewezen dat leren beter werkt in je 'eigen stijl'.",
+      "uitleg": "De auteurs zeggen dat het bewijs voor leerstijlen zwak is. Wel is het nuttig om informatie op meerdere manieren aan te bieden.",
+      "voorbeeld": "Je gebruikt tekst, beeld en voorbeeld samen.",
+      "onthoud": "Combineer werkvormen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zeggen de auteurs over leerstijlen?",
+          "opties": [
+            "Ze zijn wetenschappelijk bewezen.",
+            "Het bewijs dat ze werken is zwak.",
+            "Iedereen leert enkel visueel."
+          ],
+          "juist": 1,
+          "feedback": "Variatie in aanpak helpt iedereen."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-09",
+      "kop": "Wees voorzichtig met je gevoel van kennis",
+      "kernzin": "We overschatten wat we kunnen, vooral na korte oefening.",
+      "uitleg": "Illusies van kennis ontstaan snel. Een zelftest toont wat je écht weet.",
+      "voorbeeld": "Je doet een proeftoets en ontdekt gaten.",
+      "onthoud": "Test je kennis.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ontdek je wat je écht weet?",
+          "opties": [
+            "Er zeker van zijn.",
+            "Je medeleerlingen vragen.",
+            "Een zelftest doen."
+          ],
+          "juist": 2,
+          "feedback": "Een test onthult gaten."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-10",
+      "kop": "Maak je kennis bruikbaar",
+      "kernzin": "Gebruik wat je leert in nieuwe situaties.",
+      "uitleg": "Door te oefenen met varianten en in andere contexten, kan je het later toepassen. Dat noemen de auteurs transfer.",
+      "voorbeeld": "Je gebruikt een leerstrategie ook voor je nieuwe hobby.",
+      "onthoud": "Oefen met variatie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is transfer?",
+          "opties": [
+            "Wat je leert gebruiken in nieuwe situaties.",
+            "Het archiveren van notities.",
+            "Alles uit het hoofd leren."
+          ],
+          "juist": 0,
+          "feedback": "Variatie helpt bij toepassen."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

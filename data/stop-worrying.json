@@ -1,0 +1,228 @@
+{
+  "id": "stop-worrying",
+  "titel": "How to Stop Worrying and Start Living",
+  "auteur": "Dale Carnegie",
+  "uitgave": {
+    "uitgever": "Simon & Schuster",
+    "jaar": 1948
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#6b7a3a",
+  "inleiding": "Een praktisch klassiek boek van Carnegie met voorbeelden over piekeren en hoe je er iets aan doet. Het is oud en soms gedateerd, maar de adviezen zijn heel concreet.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "stop-worrying-01",
+      "kop": "Leef in dagdichte compartimenten",
+      "kernzin": "Concentreer je op vandaag; het verleden en de toekomst kunnen wachten.",
+      "uitleg": "Carnegie vergelijkt je leven met een schip met waterdichte schotten. Sluit het verleden en de toekomst af en leef met de dag.",
+      "voorbeeld": "Je doet vandaag wat kan en piekert niet over volgende maand.",
+      "onthoud": "Leef vandaag.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt Carnegie met dagdichte compartimenten?",
+          "opties": [
+            "Je leeft per dag en sluit verleden en toekomst af.",
+            "Je maakt een planning voor een jaar.",
+            "Je vergeet je verleden."
+          ],
+          "juist": 0,
+          "feedback": "Het gaat om de dag van vandaag."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-02",
+      "kop": "Stel jezelf drie vragen",
+      "kernzin": "Wat is het ergste dat kan gebeuren? Aanvaard het. Verbeter dan wat kan.",
+      "uitleg": "Dit is de formule van Willis Carrier. Als je het ergste durft te bekijken, vermindert je angst en kan je constructief werken.",
+      "voorbeeld": "Je denkt eerst na over wat er gebeurt als je de job niet krijgt.",
+      "onthoud": "Bekijk het ergste, bouw dan op.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de eerste stap in de formule?",
+          "opties": [
+            "Het probleem negeren.",
+            "Vraag wat het ergste is dat kan gebeuren.",
+            "Anderen de schuld geven."
+          ],
+          "juist": 1,
+          "feedback": "Door het ergste te benoemen, krimpt de angst."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-03",
+      "kop": "Verzamel de feiten",
+      "kernzin": "Veel zorgen komen voort uit onduidelijkheid; feiten maken je rustiger.",
+      "uitleg": "Carnegie zegt dat de helft van de zorgen verdwijnt als je ze met feiten onderbouwt. Schrijf op wat je weet en wat je niet weet.",
+      "voorbeeld": "Je vraagt de dokter wat de test echt aantoont.",
+      "onthoud": "Zoek feiten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt volgens Carnegie bij piekeren?",
+          "opties": [
+            "Gokken wat er kan gebeuren.",
+            "Het probleem uitstellen.",
+            "Eerst de feiten verzamelen."
+          ],
+          "juist": 2,
+          "feedback": "Duidelijkheid vermindert zorgen."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-04",
+      "kop": "Hou jezelf bezig",
+      "kernzin": "Actie is een goed middel tegen piekeren.",
+      "uitleg": "Je hoofd kan moeilijk tegelijk piekeren en zich concentreren op een taak. Daarom raadt Carnegie aan jezelf bezig te houden.",
+      "voorbeeld": "Je gaat de tuin in als je hoofd vol zit.",
+      "onthoud": "Doe iets.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom helpt bezig zijn tegen piekeren?",
+          "opties": [
+            "Omdat je hoofd moeilijk twee dingen tegelijk doet.",
+            "Omdat je moe wordt.",
+            "Omdat het probleem dan verdwijnt."
+          ],
+          "juist": 0,
+          "feedback": "Concentratie verdringt zorgen."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-05",
+      "kop": "Zorg niet om kleinigheden",
+      "kernzin": "Laat je niet gek maken door dingen die weinig uitmaken.",
+      "uitleg": "Het leven is te kort voor kleine ergernissen. Vraag jezelf af of dit over een jaar nog uitmaakt.",
+      "voorbeeld": "Je laat een kleine opmerking los.",
+      "onthoud": "Maak het niet groter.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vraag helpt bij kleinigheden?",
+          "opties": [
+            "Wie heeft hier schuld aan?",
+            "Maakt dit over een jaar nog uit?",
+            "Wat vinden anderen?"
+          ],
+          "juist": 1,
+          "feedback": "Het gaat om het relativeren."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-06",
+      "kop": "Gebruik de wet van de gemiddelden",
+      "kernzin": "De meeste dingen waar je bang voor bent, gebeuren niet.",
+      "uitleg": "Carnegie raadt aan de kans dat iets gebeurt realistisch in te schatten. Meestal valt het mee.",
+      "voorbeeld": "Je weet dat vliegtuigen veilig zijn, ook al voelt het anders.",
+      "onthoud": "Schat de kans realistisch in.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je volgens de wet van de gemiddelden?",
+          "opties": [
+            "Je bereidt je op alles voor.",
+            "Je negeert risico's.",
+            "Je kijkt naar hoe vaak iets echt gebeurt."
+          ],
+          "juist": 2,
+          "feedback": "Cijfers temperen vrees."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-07",
+      "kop": "Aanvaard het onvermijdelijke",
+      "kernzin": "Wat je niet kan veranderen, kost alleen energie als je het blijft bevechten.",
+      "uitleg": "Carnegie vraagt je mee te buigen met wat gebeurt, zoals een boom bij storm. Daarna kan je kijken wat je nog wel kan doen.",
+      "voorbeeld": "Je aanvaardt dat de trein vertraging heeft en gebruikt de tijd om te lezen.",
+      "onthoud": "Aanvaard wat vast ligt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je om met iets wat je niet kan veranderen?",
+          "opties": [
+            "Je aanvaardt het en richt je op wat wel kan.",
+            "Je blijft ertegen vechten.",
+            "Je doet alsof het niet bestaat."
+          ],
+          "juist": 0,
+          "feedback": "Aanvaarding bespaart energie."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-08",
+      "kop": "Zet een stop-loss op je zorgen",
+      "kernzin": "Bepaal hoeveel aandacht iets waard is en stop dan.",
+      "uitleg": "Net zoals beleggers een verlieslimiet instellen, kan je bepalen hoe lang je ergens mee bezig wil zijn.",
+      "voorbeeld": "Je geeft een probleem een uur en dan is het genoeg.",
+      "onthoud": "Bepaal een limiet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent een stop-loss voor zorgen?",
+          "opties": [
+            "Je piekert zonder grens.",
+            "Je bepaalt hoeveel tijd een zorg verdient.",
+            "Je lost alles meteen op."
+          ],
+          "juist": 1,
+          "feedback": "Je stelt een grens aan het piekeren."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-09",
+      "kop": "Doe wat je kan en laat de rest",
+      "kernzin": "Een probleem aanpakken lukt beter met een plan dan met zorgen.",
+      "uitleg": "Schrijf de beslissing op, zet de volgende stap en handel. Daarna wacht je op het resultaat zonder je eindeloos af te vragen of het goed was.",
+      "voorbeeld": "Je stuurt de offerte weg en wacht af.",
+      "onthoud": "Handel en laat los.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je nadat je een beslissing hebt genomen?",
+          "opties": [
+            "Blijven herzien.",
+            "Het uitstellen.",
+            "Handelen en niet blijven twijfelen."
+          ],
+          "juist": 2,
+          "feedback": "Een beslissing nemen verlicht."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-10",
+      "kop": "Waardeer wat je hebt",
+      "kernzin": "Dankbaarheid verkleint zorgen.",
+      "uitleg": "Carnegie citeert voorbeelden van mensen die hun zorgen kleiner zagen toen ze waardeerden wat ze al hebben.",
+      "voorbeeld": "Je schrijft elke avond drie goede dingen op.",
+      "onthoud": "Tel je zegeningen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat verkleint zorgen volgens het boek?",
+          "opties": [
+            "Waarderen wat je al hebt.",
+            "Meer bezit.",
+            "Je vergelijken met anderen."
+          ],
+          "juist": 0,
+          "feedback": "Dankbaarheid verschuift je aandacht."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

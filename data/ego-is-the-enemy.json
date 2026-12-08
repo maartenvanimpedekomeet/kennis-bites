@@ -1,0 +1,228 @@
+{
+  "id": "ego-is-the-enemy",
+  "titel": "Ego Is the Enemy",
+  "auteur": "Ryan Holiday",
+  "uitgave": {
+    "uitgever": "Portfolio",
+    "jaar": 2016
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#3a3a4a",
+  "inleiding": "Holiday toont met voorbeelden uit de geschiedenis hoe ego ons in de weg staat in drie fasen: streven, succes en falen. Hij put sterk uit stoïcijnse filosofie.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "ego-is-the-enemy-01",
+      "kop": "Ego is het probleem",
+      "kernzin": "Ons ego, het beeld dat we van onszelf hebben, houdt ons vaak tegen.",
+      "uitleg": "Holiday zegt dat ego ons laat praten in plaats van werken en ons doet overschatten wat we kunnen.",
+      "voorbeeld": "Je schept op over je plannen in plaats van ze uit te voeren.",
+      "onthoud": "Doe, praat niet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat noemt Holiday de vijand?",
+          "opties": [
+            "Het ego.",
+            "Concurrenten.",
+            "Pech."
+          ],
+          "juist": 0,
+          "feedback": "Een opgeblazen zelfbeeld remt ons."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-02",
+      "kop": "Praten bespaart je energie, zegt je ego",
+      "kernzin": "Wie veel praat over plannen, voelt zich al succesvol.",
+      "uitleg": "Het boek raadt aan stil te werken en te laten spreken wat je doet.",
+      "voorbeeld": "Je vertelt niet aan iedereen dat je een boek schrijft; je schrijft het.",
+      "onthoud": "Werk, vertel later.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je volgens Holiday best?",
+          "opties": [
+            "Alles aankondigen.",
+            "Doen in plaats van praten.",
+            "Op applaus wachten."
+          ],
+          "juist": 1,
+          "feedback": "Actie is waardevoller dan woorden."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-03",
+      "kop": "Blijf leerling",
+      "kernzin": "Een leerlingenhouding houdt je open voor groei.",
+      "uitleg": "Wie denkt alles te weten, leert niet meer. Holiday raadt aan een leerling te blijven, ook als je ervaren bent.",
+      "voorbeeld": "Je vraagt een jongere collega hoe hij iets doet.",
+      "onthoud": "Blijf leren.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke houding past?",
+          "opties": [
+            "Die van een expert die alles weet.",
+            "Die van een criticus.",
+            "Die van een leerling."
+          ],
+          "juist": 2,
+          "feedback": "Nederigheid houdt je scherp."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-04",
+      "kop": "Wees niet passioneel, wees gericht",
+      "kernzin": "Passie kan blind maken; doelgerichtheid brengt je verder.",
+      "uitleg": "Holiday waarschuwt voor grote ambities zonder plan. Kies een concrete taak die je nu kan uitvoeren.",
+      "voorbeeld": "Je werkt aan de volgende stap in plaats van aan een grote droom.",
+      "onthoud": "Kies een haalbare taak.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt meer dan blinde passie?",
+          "opties": [
+            "Een duidelijk, haalbaar doel.",
+            "Nog grotere dromen.",
+            "Meer aandacht van anderen."
+          ],
+          "juist": 0,
+          "feedback": "Richting maakt het verschil."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-05",
+      "kop": "Doe het werk",
+      "kernzin": "Vandaag doen wat nodig is, is belangrijker dan erkenning.",
+      "uitleg": "Hij raadt aan te focussen op het werk zelf, niet op wat het je oplevert.",
+      "voorbeeld": "Je schrijft elke dag, ook zonder reactie.",
+      "onthoud": "Het werk eerst.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar focus je op?",
+          "opties": [
+            "Op de beloning.",
+            "Op het werk zelf.",
+            "Op je imago."
+          ],
+          "juist": 1,
+          "feedback": "Het proces telt."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-06",
+      "kop": "Succes vraagt nederigheid",
+      "kernzin": "Als het goed gaat, wordt ego gevaarlijk.",
+      "uitleg": "Holiday waarschuwt dat succes kan zorgen voor arrogantie en slechte beslissingen. Blijf nuchter en blijf werken.",
+      "voorbeeld": "Je blijft naar kritiek luisteren na een succes.",
+      "onthoud": "Blijf bescheiden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gevaar van succes?",
+          "opties": [
+            "Dat je te veel slaapt.",
+            "Dat je geld verliest.",
+            "Dat het ego te groot wordt."
+          ],
+          "juist": 2,
+          "feedback": "Nuchterheid is de oplossing."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-07",
+      "kop": "Wees bereid kleiner te beginnen",
+      "kernzin": "Een bescheiden start is beter dan wachten op de perfecte kans.",
+      "uitleg": "Wie vindt dat hij te goed is voor een taak, mist leermomenten. Begin waar je kan.",
+      "voorbeeld": "Je neemt een kleine opdracht aan om ervaring op te doen.",
+      "onthoud": "Begin waar je staat.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat past bij het advies?",
+          "opties": [
+            "Een kleine opdracht aannemen om te leren.",
+            "Wachten op de ideale job.",
+            "Alleen grote projecten."
+          ],
+          "juist": 0,
+          "feedback": "Klein beginnen bouwt vakmanschap."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-08",
+      "kop": "Bereid je voor op tegenslag",
+      "kernzin": "Falen hoort bij een lang parcours; ego maakt het erger.",
+      "uitleg": "Holiday zegt dat je veerkrachtig blijft door het falen te zien als iets wat je kan leren. Verdraag het zonder het te dramatiseren.",
+      "voorbeeld": "Je analyseert wat misliep in plaats van te klagen.",
+      "onthoud": "Leer van falen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je om met falen?",
+          "opties": [
+            "Je geeft anderen de schuld.",
+            "Je leert eruit en gaat verder.",
+            "Je verbergt het."
+          ],
+          "juist": 1,
+          "feedback": "Ego maakt falen persoonlijk."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-09",
+      "kop": "Verantwoordelijkheid nemen",
+      "kernzin": "Zoek de fout eerst bij jezelf voor je naar anderen kijkt.",
+      "uitleg": "Wie verantwoordelijkheid neemt, kan leren en bijsturen. Wie schuld doorschuift, blijft hetzelfde doen.",
+      "voorbeeld": "Je geeft toe dat je een deadline hebt gemist.",
+      "onthoud": "Eerst bij jezelf kijken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt je groeien?",
+          "opties": [
+            "Een ander beschuldigen.",
+            "Alles ontkennen.",
+            "Je eigen aandeel zien."
+          ],
+          "juist": 2,
+          "feedback": "Eigenaarschap geeft ruimte."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-10",
+      "kop": "Kies je gewone moed",
+      "kernzin": "Echt succes bestaat uit rustig volhouden, niet uit spektakel.",
+      "uitleg": "Holiday waardeert mensen die stil werken en consequent zijn. Dat is minder opvallend maar duurzamer.",
+      "voorbeeld": "Je bouwt elke dag een klein stukje.",
+      "onthoud": "Stilte en consistentie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat levert uiteindelijk resultaat?",
+          "opties": [
+            "Rustig en consequent werken.",
+            "Veel opvallen.",
+            "Snel opgeven."
+          ],
+          "juist": 0,
+          "feedback": "Het draait om duurzaamheid."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

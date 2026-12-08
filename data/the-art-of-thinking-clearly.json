@@ -1,0 +1,228 @@
+{
+  "id": "the-art-of-thinking-clearly",
+  "titel": "The Art of Thinking Clearly",
+  "auteur": "Rolf Dobelli",
+  "uitgave": {
+    "uitgever": "Harper",
+    "jaar": 2013
+  },
+  "categorie": "denken",
+  "kleur": "#3a5f8a",
+  "inleiding": "Een verzameling korte hoofdstukken over denkfouten, zoals bevestigingsdrift en sunk costs. Dobelli schrijft toegankelijk; de ideeën komen vooral uit de psychologie en gedragseconomie.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "the-art-of-thinking-clearly-01",
+      "kop": "Overlevingsbias",
+      "kernzin": "We zien enkel de winnaars, niet de mislukkelingen.",
+      "uitleg": "Over succesvolle mensen horen we veel; over wie faalde hoor je weinig. Daardoor overschatten we onze kansen.",
+      "voorbeeld": "Je ziet alleen de bands die doorbraken, niet de duizenden die stopten.",
+      "onthoud": "Vergeet de mislukkingen niet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overlevingsbias?",
+          "opties": [
+            "Je ziet alleen wie succes had en overschat zo je kans.",
+            "Je ziet enkel de fouten.",
+            "Je vergeet je eigen succes."
+          ],
+          "juist": 0,
+          "feedback": "Zoek ook de verhalen van wie faalde."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-02",
+      "kop": "Bevestigingsdrift",
+      "kernzin": "We zoeken informatie die onze mening bevestigt.",
+      "uitleg": "Dat maakt dat we tegenargumenten negeren. Door actief te zoeken naar wat ons tegenspreekt, denk je beter.",
+      "voorbeeld": "Je leest alleen artikels die je gelijk geven.",
+      "onthoud": "Zoek ook tegenargumenten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doen we bij bevestigingsdrift?",
+          "opties": [
+            "We zoeken altijd het tegendeel.",
+            "We zoeken wat onze mening bevestigt.",
+            "We vergeten alles."
+          ],
+          "juist": 1,
+          "feedback": "Test je ideeën tegen kritiek."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-03",
+      "kop": "Sunk-costfout",
+      "kernzin": "Wat je al hebt geïnvesteerd, is weg; laat het je beslissing niet bepalen.",
+      "uitleg": "We willen niet verliezen wat we al betaald hebben en gaan daarom door met iets slechts. Kijk enkel naar wat nog komt.",
+      "voorbeeld": "Je kijkt een slechte film uit omdat je betaald hebt.",
+      "onthoud": "Kijk vooruit, niet achterom.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de sunk-costfout?",
+          "opties": [
+            "Alles verkopen.",
+            "Te weinig investeren.",
+            "Doorgaan om wat je al investeerde."
+          ],
+          "juist": 2,
+          "feedback": "Verloren kosten horen niet mee te beslissen."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-04",
+      "kop": "Sociaal bewijs",
+      "kernzin": "We volgen wat de menigte doet.",
+      "uitleg": "Als veel mensen iets doen, denken we dat het wel goed zal zijn. Dat kan misgaan, bijvoorbeeld bij hypes.",
+      "voorbeeld": "Je kiest een restaurant omdat het vol zit.",
+      "onthoud": "De menigte is niet altijd wijs.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is sociaal bewijs?",
+          "opties": [
+            "We doen wat anderen doen.",
+            "We doen altijd iets anders.",
+            "We luisteren enkel naar experts."
+          ],
+          "juist": 0,
+          "feedback": "Controleer waarom iets populair is."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-05",
+      "kop": "Beschikbaarheidsdrift",
+      "kernzin": "We schatten iets waarschijnlijker in als we er gemakkelijk aan denken.",
+      "uitleg": "Dramatische nieuwsberichten maken een risico groter dan het is. Wie cijfers raadpleegt, schat beter in.",
+      "voorbeeld": "Je denkt dat vliegen gevaarlijk is na een nieuwsbericht.",
+      "onthoud": "Check cijfers.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet beschikbaarheidsdrift?",
+          "opties": [
+            "Het verlaagt je angst.",
+            "Het maakt opvallende gebeurtenissen waarschijnlijker dan ze zijn.",
+            "Het maakt ons rationeel."
+          ],
+          "juist": 1,
+          "feedback": "Cijfers corrigeren dit."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-06",
+      "kop": "Verliesaversie",
+      "kernzin": "Verlies voelt erger dan winst goed voelt.",
+      "uitleg": "Daardoor blijven we te lang vasthouden aan wat we hebben. Realiseer je dat en weeg zakelijk af.",
+      "voorbeeld": "Je houdt een aandeel vast om niet te moeten verliezen.",
+      "onthoud": "Weeg koel af.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt verliesaversie?",
+          "opties": [
+            "Winst en verlies voelen gelijk.",
+            "We houden van risico.",
+            "Een verlies weegt zwaarder dan een gelijke winst."
+          ],
+          "juist": 2,
+          "feedback": "Besef dat je oordeel scheef staat."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-07",
+      "kop": "Ankereffect",
+      "kernzin": "Een eerste getal beïnvloedt je oordeel, ook als het willekeurig is.",
+      "uitleg": "Onderhandelaars gebruiken dit: de eerste prijs bepaalt het verloop. Bedenk zelf je waarde voor je het getal hoort.",
+      "voorbeeld": "Je noemt eerst je gewenste loon.",
+      "onthoud": "Pas op voor het eerste getal.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het ankereffect?",
+          "opties": [
+            "Een eerste getal stuurt je oordeel.",
+            "Je negeert getallen.",
+            "Je rekent altijd zorgvuldig."
+          ],
+          "juist": 0,
+          "feedback": "Bepaal je eigen waarde vooraf."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-08",
+      "kop": "Overmoed",
+      "kernzin": "We overschatten onze kennis en kunnen.",
+      "uitleg": "Mensen denken vaak dat ze beter zijn dan gemiddeld. Plan daarom met marge en vraag feedback.",
+      "voorbeeld": "Je plant meer tijd in dan je denkt nodig te hebben.",
+      "onthoud": "Maak ruimte voor fouten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gevolg van overmoed?",
+          "opties": [
+            "Je werkt trager.",
+            "Je plant te krap.",
+            "Je durft niets."
+          ],
+          "juist": 1,
+          "feedback": "Overschatting kost tijd en geld."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-09",
+      "kop": "Toeval verklaren we als verhaal",
+      "kernzin": "We zoeken oorzaken, ook als het toeval is.",
+      "uitleg": "Ons brein houdt van verhalen. Daardoor leggen we verbanden die er niet zijn. Wees voorzichtig met uitleg achteraf.",
+      "voorbeeld": "Je denkt dat een rode sok geluk bracht.",
+      "onthoud": "Niet alles heeft een reden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet ons brein met toeval?",
+          "opties": [
+            "Het negeert het.",
+            "Het meet het nauwkeurig.",
+            "Het bedenkt verklaringen."
+          ],
+          "juist": 2,
+          "feedback": "Wees voorzichtig met gemakkelijke verhalen."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-10",
+      "kop": "Minder is vaak meer",
+      "kernzin": "Een keuzeoverload verlamt; beperk je opties.",
+      "uitleg": "Veel opties maken beslissen moeilijker en je tevredenheid lager. Bepaal vooraf wat je wil en kies dan.",
+      "voorbeeld": "Je kiest uit drie opties in plaats van dertig.",
+      "onthoud": "Beperk je keuzes.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt bij keuzestress?",
+          "opties": [
+            "Het aantal opties beperken.",
+            "Meer opties zoeken.",
+            "Niet kiezen."
+          ],
+          "juist": 0,
+          "feedback": "Een vooraf bepaald criterium helpt."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

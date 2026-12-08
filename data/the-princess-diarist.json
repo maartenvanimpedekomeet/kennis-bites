@@ -1,0 +1,228 @@
+{
+  "id": "the-princess-diarist",
+  "titel": "The Princess Diarist",
+  "auteur": "Carrie Fisher",
+  "uitgave": {
+    "uitgever": "Blue Rider Press",
+    "jaar": 2016
+  },
+  "categorie": "memoires",
+  "kleur": "#8a4f7d",
+  "inleiding": "Memoires van Carrie Fisher over de opnames van de eerste Star Wars-film, met dagboekfragmenten uit 1976 en haar affaire met Harrison Ford. Geen zelfhulpboek: eerder een eerlijk, grappig portret.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "the-princess-diarist-01",
+      "kop": "Een dagboek van een negentienjarige",
+      "kernzin": "Fisher vond haar oude dagboeken terug en publiceert fragmenten.",
+      "uitleg": "Ze schreef die als negentienjarige tijdens de opnames. Ze legt uit dat ze er veel over twijfelde, en leest ze met de blik van nu.",
+      "voorbeeld": "Je leest je eigen brieven van vroeger terug en schrikt.",
+      "onthoud": "Kijk met mildheid naar je jonge zelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar komt het boek deels op gebaseerd?",
+          "opties": [
+            "Dagboeken die Fisher als jonge vrouw schreef.",
+            "Een biografie door iemand anders.",
+            "Een filmscript."
+          ],
+          "juist": 0,
+          "feedback": "Het boek combineert oude dagboeken met nieuw commentaar."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-02",
+      "kop": "De rol van prinses Leia",
+      "kernzin": "Plots werd Fisher een icoon, zonder dat ze erop voorbereid was.",
+      "uitleg": "Een groot deel van haar leven werd bepaald door één rol. Ze beschrijft hoe vreemd en soms lastig die vaste identiteit was.",
+      "voorbeeld": "Mensen herkennen je enkel nog van één ding.",
+      "onthoud": "Roem verandert hoe anderen je zien.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bracht de rol van Leia mee?",
+          "opties": [
+            "Enkel geldzorgen.",
+            "Een blijvend publiek beeld dat haar leven bepaalde.",
+            "Een rustig leven."
+          ],
+          "juist": 1,
+          "feedback": "Ze werd één figuur in de ogen van het publiek."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-03",
+      "kop": "Onzekerheid achter de glamour",
+      "kernzin": "Ook iemand die er zelfverzekerd uitziet, kan veel twijfelen.",
+      "uitleg": "Fisher schrijft eerlijk over haar onzekerheid, haar lichaam en het gevoel niet goed genoeg te zijn voor de rol.",
+      "voorbeeld": "Een collega lijkt zelfzeker maar is nerveus.",
+      "onthoud": "Wat je ziet, is niet alles.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat blijkt uit haar dagboek?",
+          "opties": [
+            "Dat ze nooit zenuwachtig was.",
+            "Dat ze alles onder controle had.",
+            "Dat ze veel twijfelde aan zichzelf."
+          ],
+          "juist": 2,
+          "feedback": "Het boek toont wat achter het imago zit."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-04",
+      "kop": "Een geheime affaire",
+      "kernzin": "Fisher onthult dat ze tijdens de opnames een relatie had met Harrison Ford.",
+      "uitleg": "Ze beschrijft het als intens, verwarrend en beperkt in tijd. Hij was getrouwd; zij was jong en onervaren.",
+      "voorbeeld": "Je hebt een liefde die nergens naartoe kan.",
+      "onthoud": "Soms is gevoel groter dan de situatie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe beschrijft ze de affaire?",
+          "opties": [
+            "Als intens maar verwarrend en tijdelijk.",
+            "Als een lang huwelijk.",
+            "Als een publiciteitsstunt."
+          ],
+          "juist": 0,
+          "feedback": "Het boek vertelt die gebeurtenis zonder het te verfraaien."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-05",
+      "kop": "Humor als overlevingsstrategie",
+      "kernzin": "Fisher gebruikt grappen om met pijnlijke dingen om te gaan.",
+      "uitleg": "Haar schrijfstijl is droog en zelfspottend. Daardoor leest het boek luchtig, ook al gaan sommige fragmenten over verdriet.",
+      "voorbeeld": "Je maakt een grapje om spanning te breken.",
+      "onthoud": "Humor kan helpen, maar lost niet alles op.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke rol speelt humor in haar leven?",
+          "opties": [
+            "Ze vermijdt humor.",
+            "Ze gebruikt het om met moeilijke dingen om te gaan.",
+            "Ze maakt zich nooit grappen over zichzelf."
+          ],
+          "juist": 1,
+          "feedback": "Het is haar manier om pijn draaglijk te maken."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-06",
+      "kop": "Roem is vreemd en vermoeiend",
+      "kernzin": "Fisher beschrijft de handtekeningenbeurzen en hoe fans haar benaderen.",
+      "uitleg": "Ze zegt dat ze lang moeite had met de rol van 'idool', maar dat ze fans uiteindelijk op haar manier is gaan waarderen.",
+      "voorbeeld": "Je krijgt aandacht voor iets wat je lang geleden deed.",
+      "onthoud": "Aandacht is niet altijd makkelijk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar schrijft ze over in het deel over conventions?",
+          "opties": [
+            "Over haar kookboek.",
+            "Over een reis naar Mars.",
+            "Over haar ervaringen met fans en handtekeningen."
+          ],
+          "juist": 2,
+          "feedback": "Ze beschrijft de aandacht met humor."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-07",
+      "kop": "Eenzaamheid en verlangen",
+      "kernzin": "Een veel voorkomend thema is het verlangen naar nabijheid.",
+      "uitleg": "In haar dagboek zoekt ze naar bevestiging en verbinding. Dat maakt de teksten kwetsbaar en herkenbaar.",
+      "voorbeeld": "Je wacht op een berichtje dat niet komt.",
+      "onthoud": "Verlangen is menselijk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar zoekt de jonge Fisher naar?",
+          "opties": [
+            "Naar bevestiging en nabijheid.",
+            "Naar een nieuwe rol.",
+            "Naar rust van media."
+          ],
+          "juist": 0,
+          "feedback": "Het verlangen loopt als rode draad door het dagboek."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-08",
+      "kop": "Schrijven helpt haar begrijpen",
+      "kernzin": "Fisher schrijft om orde te brengen in haar gevoelens.",
+      "uitleg": "Het dagboek en later het boek geven haar een manier om te verwerken wat ze meemaakte.",
+      "voorbeeld": "Je schrijft op wat je dwarszit.",
+      "onthoud": "Schrijven maakt gedachten helderder.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom schrijft ze?",
+          "opties": [
+            "Om beroemd te worden.",
+            "Om haar gevoelens te ordenen.",
+            "Om iemand te kwetsen."
+          ],
+          "juist": 1,
+          "feedback": "Schrijven helpt haar begrijpen."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-09",
+      "kop": "Eerlijkheid zonder zelfmedelijden",
+      "kernzin": "Ze vertelt rauw maar niet klagerig.",
+      "uitleg": "Fisher beschrijft haar leven met zelfspot en weigert zich als slachtoffer te presenteren. Dat maakt haar toon sterk.",
+      "voorbeeld": "Je vertelt over iets moeilijks zonder jezelf zielig te maken.",
+      "onthoud": "Eerlijk en vol humor.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe is haar toon?",
+          "opties": [
+            "Plechtig en klagerig.",
+            "Opschepperig.",
+            "Eerlijk, scherp en zelfspottend."
+          ],
+          "juist": 2,
+          "feedback": "Ze blijft kwetsbaar zonder zelfmedelijden."
+        }
+      ]
+    },
+    {
+      "id": "the-princess-diarist-10",
+      "kop": "Het verleden heeft een prijs en een waarde",
+      "kernzin": "Terugblikken op zo'n periode bracht haar zowel pijn als troost.",
+      "uitleg": "Fisher vindt dat ze die tijd niet zou willen missen, ook al was het moeilijk. Daardoor geeft het boek geen oordeel maar een evenwichtig beeld.",
+      "voorbeeld": "Je leest dankbaar over een zware periode.",
+      "onthoud": "Ook moeilijke tijden vormen je.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe kijkt ze terug op die periode?",
+          "opties": [
+            "Met een mix van pijn en waardering.",
+            "Alleen met spijt.",
+            "Alleen met trots."
+          ],
+          "juist": 0,
+          "feedback": "Ze blijft genuanceerd."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

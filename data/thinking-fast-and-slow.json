@@ -1,0 +1,228 @@
+{
+  "id": "thinking-fast-and-slow",
+  "titel": "Thinking, Fast and Slow",
+  "auteur": "Daniel Kahneman",
+  "uitgave": {
+    "uitgever": "Farrar, Straus and Giroux",
+    "jaar": 2011
+  },
+  "categorie": "denken",
+  "kleur": "#2f4f7f",
+  "inleiding": "Nobelprijswinnaar Kahneman beschrijft twee denksystemen en tientallen denkfouten. Het boek is gebaseerd op decennia onderzoek; sommige voorbeelden (vooral over priming) houden niet stand bij herhaling.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "thinking-fast-and-slow-01",
+      "kop": "Systeem 1 en systeem 2",
+      "kernzin": "Systeem 1 denkt snel en automatisch, systeem 2 traag en bewust.",
+      "uitleg": "Systeem 1 doet het meeste werk zonder moeite. Systeem 2 stapt in bij moeilijke taken, maar is lui en moe snel.",
+      "voorbeeld": "Je ziet een boos gezicht (systeem 1) of rekent 17 x 24 (systeem 2).",
+      "onthoud": "Snel is niet altijd juist.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet systeem 1?",
+          "opties": [
+            "Snel en automatisch denken.",
+            "Traag en bewust rekenen.",
+            "Plannen op lange termijn."
+          ],
+          "juist": 0,
+          "feedback": "Het werkt zonder moeite."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-02",
+      "kop": "Ons brein is lui",
+      "kernzin": "Systeem 2 doet het minst mogelijke werk, en laat systeem 1 beslissen.",
+      "uitleg": "Daardoor aanvaarden we vaak een snel, plausibel antwoord zonder het te controleren.",
+      "voorbeeld": "Je antwoordt op de balletje-en-knuppelvraag zonder te rekenen.",
+      "onthoud": "Controleer je eerste indruk.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom maken we denkfouten?",
+          "opties": [
+            "Omdat we te veel nadenken.",
+            "Omdat we snel een antwoord aanvaarden.",
+            "Omdat we alles controleren."
+          ],
+          "juist": 1,
+          "feedback": "Traag denken kost energie."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-03",
+      "kop": "Het ankereffect",
+      "kernzin": "Een getal dat je net hebt gehoord, beïnvloedt je schatting.",
+      "uitleg": "Zelfs een willekeurig getal kan je gok sturen. Dat gebeurt in onderhandelingen en prijzen.",
+      "voorbeeld": "Een dure prijs eerst, daarna lijkt het tweede product goedkoop.",
+      "onthoud": "Pas op voor de eerste prijs.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een anker?",
+          "opties": [
+            "Een zware last.",
+            "Een zekerheid.",
+            "Een eerste getal dat je schatting beïnvloedt."
+          ],
+          "juist": 2,
+          "feedback": "Het werkt ook als het willekeurig is."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-04",
+      "kop": "Beschikbaarheidsheuristiek",
+      "kernzin": "Wat gemakkelijk te binnen schiet, lijkt waarschijnlijker.",
+      "uitleg": "Dramatische gebeurtenissen blijven hangen en krijgen te veel gewicht. Zo overschatten we zeldzame risico's.",
+      "voorbeeld": "Na een vliegtuigongeluk zijn mensen banger voor vliegen.",
+      "onthoud": "Zoek cijfers.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de beschikbaarheidsheuristiek?",
+          "opties": [
+            "Je schat iets waarschijnlijker als het je makkelijk te binnen schiet.",
+            "Je rekent altijd na.",
+            "Je kijkt naar statistiek."
+          ],
+          "juist": 0,
+          "feedback": "Opvallendheid bedriegt."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-05",
+      "kop": "Verliesaversie",
+      "kernzin": "Een verlies doet ongeveer twee keer zoveel pijn als een gelijke winst plezier geeft.",
+      "uitleg": "Daardoor nemen we soms slechte beslissingen om verlies te vermijden. Dit zit in de prospect theory van Kahneman en Tversky.",
+      "voorbeeld": "Je houdt een slecht aandeel aan omdat verkopen verlies bevestigt.",
+      "onthoud": "Verlies weegt zwaarder.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt verliesaversie?",
+          "opties": [
+            "Winst en verlies voelen gelijk.",
+            "Verlies voelt erger dan een gelijke winst.",
+            "We zoeken verlies op."
+          ],
+          "juist": 1,
+          "feedback": "Daarom zijn we terughoudend."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-06",
+      "kop": "Overmoed",
+      "kernzin": "We zijn zekerder van ons oordeel dan de feiten rechtvaardigen.",
+      "uitleg": "Een samenhangend verhaal geeft vertrouwen, ook als de gegevens beperkt zijn. Kahneman noemt dit 'wat je ziet is alles wat er is'.",
+      "voorbeeld": "Je beoordeelt iemand na tien minuten gesprek.",
+      "onthoud": "Zeker voelen is geen bewijs.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overmoed?",
+          "opties": [
+            "Te veel twijfelen.",
+            "Nooit beslissen.",
+            "Meer vertrouwen hebben dan het bewijs toelaat."
+          ],
+          "juist": 2,
+          "feedback": "Een verhaal voelt overtuigend."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-07",
+      "kop": "Planningsfout",
+      "kernzin": "We schatten tijd en kosten van eigen plannen te laag in.",
+      "uitleg": "We kijken naar het ideale scenario. Kahneman raadt aan te kijken naar vergelijkbare projecten (de buitenblik).",
+      "voorbeeld": "Je verbouwing duurt weer langer dan gepland.",
+      "onthoud": "Kijk naar eerdere gevallen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt tegen de planningsfout?",
+          "opties": [
+            "Kijken naar vergelijkbare projecten.",
+            "Optimistischer plannen.",
+            "Geen planning maken."
+          ],
+          "juist": 0,
+          "feedback": "De buitenblik helpt."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-08",
+      "kop": "Framing",
+      "kernzin": "De manier waarop iets wordt voorgesteld, verandert je keuze.",
+      "uitleg": "'90% overleeft' klinkt beter dan '10% sterft', hoewel het hetzelfde is. Beschrijf daarom hetzelfde probleem op meerdere manieren.",
+      "voorbeeld": "Een vleeswaar is '90% vetvrij'.",
+      "onthoud": "Herformuleer eens.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is framing?",
+          "opties": [
+            "Een foto in een lijst.",
+            "Dezelfde informatie, anders verwoord, geeft andere keuzes.",
+            "Een rekenfout."
+          ],
+          "juist": 1,
+          "feedback": "Taal stuurt keuzes."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-09",
+      "kop": "Twee zelven: ervarend en herinnerend",
+      "kernzin": "Hoe je iets beleeft, verschilt van hoe je het herinnert.",
+      "uitleg": "Het herinnerende zelf let vooral op het hoogtepunt en het einde. Daardoor beoordelen we ervaringen anders dan hoe ze waren.",
+      "voorbeeld": "Een vakantie met een mooi einde onthoud je als beter.",
+      "onthoud": "Het einde telt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat onthoudt het herinnerende zelf?",
+          "opties": [
+            "Alles evenveel.",
+            "Enkel het begin.",
+            "Vooral het hoogtepunt en het einde."
+          ],
+          "juist": 2,
+          "feedback": "Dat noemen we de piek-eindregel."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-10",
+      "kop": "Wees voorzichtig met intuïtie",
+      "kernzin": "Intuïtie is betrouwbaar als je oefent in een voorspelbare omgeving.",
+      "uitleg": "Een schaker of verpleegkundige ontwikkelt gevoel door veel feedback. In onvoorspelbare gebieden is intuïtie weinig waard.",
+      "voorbeeld": "Je vertrouwt het gevoel van een ervaren brandweerman.",
+      "onthoud": "Vertrouw geoefend gevoel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is intuïtie betrouwbaar?",
+          "opties": [
+            "Bij veel oefening in een stabiele omgeving.",
+            "Altijd.",
+            "Nooit."
+          ],
+          "juist": 0,
+          "feedback": "Het hangt af van de context."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

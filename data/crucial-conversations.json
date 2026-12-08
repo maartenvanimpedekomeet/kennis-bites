@@ -1,0 +1,228 @@
+{
+  "id": "crucial-conversations",
+  "titel": "Crucial Conversations",
+  "auteur": "Kerry Patterson, Joseph Grenny, Ron McMillan en Al Switzler",
+  "uitgave": {
+    "uitgever": "McGraw-Hill",
+    "jaar": 2002
+  },
+  "categorie": "communicatie",
+  "kleur": "#8a3f2f",
+  "inleiding": "Een praktisch boek over gesprekken waarin veel op het spel staat, meningen verschillen en emoties oplopen. Het geeft een stappenplan met concrete technieken.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "crucial-conversations-01",
+      "kop": "Wat is een cruciaal gesprek?",
+      "kernzin": "Een gesprek met veel inzet, uiteenlopende meningen en sterke emoties.",
+      "uitleg": "In zulke gesprekken maken we vaak slechte keuzes: we zwijgen of we vallen aan. Dat kost relaties en resultaten.",
+      "voorbeeld": "Je moet een collega vertellen dat zijn werk niet goed is.",
+      "onthoud": "Het zijn belangrijke gesprekken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kenmerkt een cruciaal gesprek?",
+          "opties": [
+            "Veel inzet, verschillende meningen en emoties.",
+            "Een korte babbel.",
+            "Een vergadering zonder inhoud."
+          ],
+          "juist": 0,
+          "feedback": "Het gaat om hoge inzet."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-02",
+      "kop": "Begin bij jezelf",
+      "kernzin": "Vraag eerst wat je echt wil, voor jezelf, de ander en de relatie.",
+      "uitleg": "Wie zijn doel kent, laat zich minder meeslepen door de spanning. Het boek geeft zo een compas.",
+      "voorbeeld": "Je wil dat je collega het begrijpt, niet dat je wint.",
+      "onthoud": "Weet je echt doel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de eerste stap?",
+          "opties": [
+            "De ander overtuigen.",
+            "Duidelijk maken wat je echt wil.",
+            "Je gelijk halen."
+          ],
+          "juist": 1,
+          "feedback": "Het doel stuurt je gedrag."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-03",
+      "kop": "Let op wanneer het stil of gewelddadig wordt",
+      "kernzin": "Onder stress zwijgen we of vallen we aan.",
+      "uitleg": "Zwijgen is bijvoorbeeld maskeren of vermijden; aanvallen is controleren of beschuldigen. Merk je het, dan kan je bijsturen.",
+      "voorbeeld": "Je merkt dat je stil wordt in een vergadering.",
+      "onthoud": "Herken je reactie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doen mensen onder spanning?",
+          "opties": [
+            "Ze luisteren beter.",
+            "Ze lachen.",
+            "Ze zwijgen of vallen aan."
+          ],
+          "juist": 2,
+          "feedback": "Herkennen is de eerste stap."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-04",
+      "kop": "Zorg voor veiligheid",
+      "kernzin": "Mensen praten open als ze zich veilig voelen.",
+      "uitleg": "Als de ander zich bedreigd voelt, sluit hij zich af. Toon respect en een gedeeld doel.",
+      "voorbeeld": "Je zegt: ik wil dit oplossen, niet iemand aanvallen.",
+      "onthoud": "Veiligheid opent gesprekken.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer praten mensen open?",
+          "opties": [
+            "Als ze zich veilig voelen.",
+            "Als ze bang zijn.",
+            "Als ze moeten."
+          ],
+          "juist": 0,
+          "feedback": "Veiligheid is een voorwaarde."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-05",
+      "kop": "Een gedeeld doel",
+      "kernzin": "Zoek wat jullie allebei willen.",
+      "uitleg": "Ook bij verschil in mening heb je vaak hetzelfde belang. Zeg dat expliciet.",
+      "voorbeeld": "We willen allebei dat het project slaagt.",
+      "onthoud": "Zoek het gemeenschappelijke.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt bij een conflict?",
+          "opties": [
+            "De ander overtuigen.",
+            "Een gemeenschappelijk doel benoemen.",
+            "Zijn mening negeren."
+          ],
+          "juist": 1,
+          "feedback": "Het geeft richting."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-06",
+      "kop": "Contrasteer",
+      "kernzin": "Zeg wat je niet bedoelt, en wat je wel bedoelt.",
+      "uitleg": "Een korte verduidelijking haalt misverstanden uit de lucht. Dat maakt de ander gerust.",
+      "voorbeeld": "Ik wil je niet beschuldigen; ik wil begrijpen wat er gebeurd is.",
+      "onthoud": "Zeg ook wat je niet bedoelt.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is contrasteren?",
+          "opties": [
+            "Een kritiek geven.",
+            "Een grapje maken.",
+            "Zeggen wat je niet wil en wat je wel wil."
+          ],
+          "juist": 2,
+          "feedback": "Helpt tegen misverstanden."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-07",
+      "kop": "Feiten eerst, dan verhaal",
+      "kernzin": "Scheid wat je zag van wat je er over denkt.",
+      "uitleg": "Het boek geeft het pad van feiten, verhaal en gevoel. Begin met de feiten en benoem dan je interpretatie.",
+      "voorbeeld": "Je zegt: je was drie keer te laat. Ik vraag me af of het je lukt.",
+      "onthoud": "Feiten, dan interpretatie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee begin je?",
+          "opties": [
+            "Met feiten.",
+            "Met je mening.",
+            "Met een beschuldiging."
+          ],
+          "juist": 0,
+          "feedback": "Feiten zijn minder beladen."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-08",
+      "kop": "Nodig de ander uit",
+      "kernzin": "Vraag naar het standpunt van de ander en luister echt.",
+      "uitleg": "Het boek raadt aan te vragen, te herhalen en te erkennen. Zo voelt de ander zich gehoord.",
+      "voorbeeld": "Hoe zie jij dit?",
+      "onthoud": "Vraag en luister.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt de ander open te maken?",
+          "opties": [
+            "Gelijk zoeken.",
+            "Echt vragen naar hun standpunt.",
+            "Onderbreken."
+          ],
+          "juist": 1,
+          "feedback": "Uitnodigen werkt."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-09",
+      "kop": "Beslis hoe je beslist",
+      "kernzin": "Spreek af wie beslist: een, samen of via advies.",
+      "uitleg": "Veel gesprekken lopen vast omdat de besluitvorming onduidelijk is. Maak dat vooraf expliciet.",
+      "voorbeeld": "We beslissen samen; jij beslist na ons advies.",
+      "onthoud": "Wie beslist?",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is dit nodig?",
+          "opties": [
+            "Zo wint de luidste.",
+            "Zo vertraag je.",
+            "Zo vermijd je verwarring over wie beslist."
+          ],
+          "juist": 2,
+          "feedback": "Duidelijkheid helpt."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-10",
+      "kop": "Zet woorden om in actie",
+      "kernzin": "Wie doet wat, tegen wanneer? Volg het op.",
+      "uitleg": "Een goed gesprek zonder opvolging verdampt. Noteer afspraken en controleer ze.",
+      "voorbeeld": "We spreken af dat jij vrijdag het rapport stuurt.",
+      "onthoud": "Maak afspraken concreet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je na het gesprek?",
+          "opties": [
+            "Afspraken vastleggen en opvolgen.",
+            "Alles vergeten.",
+            "Opnieuw beginnen."
+          ],
+          "juist": 0,
+          "feedback": "Opvolging maakt het effectief."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

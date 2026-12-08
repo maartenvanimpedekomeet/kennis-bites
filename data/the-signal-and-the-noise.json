@@ -1,0 +1,228 @@
+{
+  "id": "the-signal-and-the-noise",
+  "titel": "The Signal and the Noise",
+  "auteur": "Nate Silver",
+  "uitgave": {
+    "uitgever": "Penguin Press",
+    "jaar": 2012
+  },
+  "categorie": "denken",
+  "kleur": "#4a4a6a",
+  "inleiding": "Statisticus Nate Silver toont waarom voorspellingen vaak mislukken en hoe je beter voorspelt. Hij bespreekt onder meer weer, verkiezingen, aardbevingen en sport.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "the-signal-and-the-noise-01",
+      "kop": "Signaal en ruis",
+      "kernzin": "In veel gegevens zit weinig echt signaal en veel willekeurige ruis.",
+      "uitleg": "Het verschil herkennen is de kern van goed voorspellen. Te veel gegevens maken dit niet gemakkelijker.",
+      "voorbeeld": "Een korte stijging in de koers is meestal ruis.",
+      "onthoud": "Zoek patronen die echt zijn.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is ruis?",
+          "opties": [
+            "Willekeurige schommelingen die niets betekenen.",
+            "De ware boodschap.",
+            "Een soort muziek."
+          ],
+          "juist": 0,
+          "feedback": "Dat is moeilijk te scheiden van signaal."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-02",
+      "kop": "Voorspellingen mislukken vaak",
+      "kernzin": "Experts zitten er vaak naast, vooral bij zeldzame gebeurtenissen.",
+      "uitleg": "Silver bespreekt de financiële crisis en aardbevingen. Experts overschatten hun zekerheid en geven te weinig marge.",
+      "voorbeeld": "Een analist voorspelt een groei die niet komt.",
+      "onthoud": "Wees bescheiden.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zijn voorspellingen soms slecht?",
+          "opties": [
+            "Ze negeren cijfers.",
+            "Experts overschatten hun zekerheid.",
+            "Ze zijn te voorzichtig."
+          ],
+          "juist": 1,
+          "feedback": "Overmoed is een probleem."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-03",
+      "kop": "Denk in kansen",
+      "kernzin": "Zeg niet 'het gebeurt', zeg 'er is 70% kans'.",
+      "uitleg": "Een voorspelling in kansen is eerlijker over onzekerheid. Je kan ze ook achteraf toetsen.",
+      "voorbeeld": "Het weerbericht zegt 30% kans op regen.",
+      "onthoud": "Praat in percentages.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is beter?",
+          "opties": [
+            "Een zeker antwoord.",
+            "Gewoon gokken.",
+            "Een kans geven met een percentage."
+          ],
+          "juist": 2,
+          "feedback": "Onzekerheid hoort erbij."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-04",
+      "kop": "Bayesiaans denken",
+      "kernzin": "Pas je inschatting aan als er nieuwe informatie komt.",
+      "uitleg": "Begin met een eerste kans en pas die stap voor stap aan. Dat is het idee van Bayes: bewijs verschuift je geloof.",
+      "voorbeeld": "Je verhoogt de kans op regen als de lucht betrekt.",
+      "onthoud": "Update je overtuiging.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met nieuw bewijs?",
+          "opties": [
+            "Je past je eerste inschatting aan.",
+            "Je negeert het.",
+            "Je begint opnieuw."
+          ],
+          "juist": 0,
+          "feedback": "Gebruik oud en nieuw."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-05",
+      "kop": "Weersvoorspelling werkt goed",
+      "kernzin": "Meteorologen verbeteren omdat ze veel feedback krijgen.",
+      "uitleg": "Elke dag zien ze of ze goed zaten. Dat dwingt hen tot bescheidenheid en tot bijsturen.",
+      "voorbeeld": "Een weerman vergelijkt zijn voorspelling met de werkelijkheid.",
+      "onthoud": "Feedback maakt beter.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zijn weersvoorspellingen beter geworden?",
+          "opties": [
+            "Door minder gegevens.",
+            "Door snelle feedback en betere modellen.",
+            "Door toeval."
+          ],
+          "juist": 1,
+          "feedback": "Leren vraagt toetsing."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-06",
+      "kop": "Overfitting",
+      "kernzin": "Een model dat alles verklaart, past soms te veel bij ruis.",
+      "uitleg": "Een te complex model voorspelt het verleden perfect en de toekomst slecht. Eenvoud werkt vaak beter.",
+      "voorbeeld": "Je schrijft elke toevalstreffer toe aan een regel.",
+      "onthoud": "Eenvoud voorkomt fouten.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overfitting?",
+          "opties": [
+            "Een te eenvoudig model.",
+            "Een model zonder data.",
+            "Een model dat te veel bij toevallige details past."
+          ],
+          "juist": 2,
+          "feedback": "Eenvoud helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-07",
+      "kop": "Egels en vossen",
+      "kernzin": "Vossen kennen veel dingen en voorspellen beter dan egels met één grote theorie.",
+      "uitleg": "Silver verwijst naar onderzoek van Tetlock. Flexibele denkers die veel bronnen combineren, scoren beter.",
+      "voorbeeld": "Je gebruikt meerdere perspectieven in plaats van één theorie.",
+      "onthoud": "Wees flexibel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie voorspelt beter?",
+          "opties": [
+            "Wie meerdere bronnen en ideeën combineert.",
+            "Wie één grote theorie volgt.",
+            "Wie gokt."
+          ],
+          "juist": 0,
+          "feedback": "Variatie helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-08",
+      "kop": "Je eigen vooroordelen",
+      "kernzin": "Onze overtuigingen kleuren hoe we gegevens lezen.",
+      "uitleg": "Silver zegt dat politieke voorkeur voorspellingen beïnvloedt. Wees eerlijk over je eigen aannames.",
+      "voorbeeld": "Je gelooft vooral peilingen die je bevallen.",
+      "onthoud": "Ken je bias.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat beïnvloedt onze lezing van data?",
+          "opties": [
+            "Alleen het toeval.",
+            "Onze eigen vooroordelen.",
+            "De computer."
+          ],
+          "juist": 1,
+          "feedback": "Eerlijkheid helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-09",
+      "kop": "Het is moeilijk met zeldzame gebeurtenissen",
+      "kernzin": "Zeldzame rampen zijn bijna niet te voorspellen met weinig data.",
+      "uitleg": "Aardbevingen of terreuraanslagen gebeuren te zelden voor betrouwbare patronen. Bereid je voor, maar beloof geen zekerheid.",
+      "voorbeeld": "Je bouwt veilige gebouwen in aardbevingsgebied.",
+      "onthoud": "Bereid voor, voorspel niet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij zeldzame rampen?",
+          "opties": [
+            "Je voorspelt het exacte moment.",
+            "Je negeert ze.",
+            "Je bereidt je voor zonder exacte voorspelling."
+          ],
+          "juist": 2,
+          "feedback": "Weinig gegevens, grote onzekerheid."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-10",
+      "kop": "Bescheiden voorspellen",
+      "kernzin": "De beste voorspellers geven toe wat ze niet weten.",
+      "uitleg": "Silver pleit voor een mix van data, oordeel en nederigheid. Dat leidt tot betere en eerlijkere voorspellingen.",
+      "voorbeeld": "Je geeft een marge naast je schatting.",
+      "onthoud": "Zeg wat je niet weet.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kenmerkt goede voorspellers?",
+          "opties": [
+            "Ze erkennen hun onzekerheid.",
+            "Ze zijn altijd zeker.",
+            "Ze vermijden cijfers."
+          ],
+          "juist": 0,
+          "feedback": "Nederigheid werkt."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

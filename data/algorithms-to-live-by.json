@@ -1,0 +1,228 @@
+{
+  "id": "algorithms-to-live-by",
+  "titel": "Algorithms to Live By",
+  "auteur": "Brian Christian en Tom Griffiths",
+  "uitgave": {
+    "uitgever": "Henry Holt",
+    "jaar": 2016
+  },
+  "categorie": "denken",
+  "kleur": "#3f5f9f",
+  "inleiding": "Een informaticus-schrijver en een cognitief wetenschapper laten zien hoe algoritmes uit de computerwetenschap helpen bij dagelijkse keuzes.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "algorithms-to-live-by-01",
+      "kop": "De 37%-regel",
+      "kernzin": "Bij een reeks kandidaten bekijk je eerst ongeveer 37% zonder te kiezen.",
+      "uitleg": "Dit is de oplossing van het secretaresseprobleem. Je gebruikt die eerste groep om te weten wat goed is en kiest dan de eerste die beter is.",
+      "voorbeeld": "Je bekijkt eerst tien appartementen en kiest dan het eerste dat beter is.",
+      "onthoud": "Verken eerst, kies daarna.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt de 37%-regel?",
+          "opties": [
+            "Verken eerst ongeveer 37% en kies dan de eerste betere optie.",
+            "Kies meteen de eerste.",
+            "Kies altijd de laatste."
+          ],
+          "juist": 0,
+          "feedback": "Het draait om verkennen en benutten."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-02",
+      "kop": "Verkennen of benutten",
+      "kernzin": "Je moet kiezen tussen nieuwe dingen proberen en vasthouden aan wat werkt.",
+      "uitleg": "Een jonge persoon verkent meer; naarmate de tijd korter wordt, benut je meer wat je kent. Dat is het explore/exploit-dilemma.",
+      "voorbeeld": "Je probeert een nieuw restaurant, maar niet elke week.",
+      "onthoud": "Verken vroeg, benut later.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met weinig tijd over?",
+          "opties": [
+            "Je verkent veel.",
+            "Je kiest vaker wat je kent.",
+            "Je kiest willekeurig."
+          ],
+          "juist": 1,
+          "feedback": "De balans verschuift met de tijd."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-03",
+      "kop": "Sorteren is duur",
+      "kernzin": "Sorteer enkel als het zich terugbetaalt.",
+      "uitleg": "Alles perfect ordenen kost veel tijd. Soms is zoeken in een rommelige stapel goedkoper dan eerst ordenen.",
+      "voorbeeld": "Je ordent je mailbox niet, maar zoekt gericht.",
+      "onthoud": "Orde moet nuttig zijn.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is sorteren niet nodig?",
+          "opties": [
+            "Altijd.",
+            "Nooit.",
+            "Als je het weinig zal gebruiken."
+          ],
+          "juist": 2,
+          "feedback": "Weeg kosten en baten."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-04",
+      "kop": "Houd het vaakst gebruikte binnen handbereik",
+      "kernzin": "Leg wat je vaak nodig hebt dicht bij je.",
+      "uitleg": "Computers houden recent gebruikte gegevens snel beschikbaar. Zo kan ook jij je bureau of kast indelen.",
+      "voorbeeld": "Je legt je meest gedragen kleren vooraan.",
+      "onthoud": "Recent en vaak bovenaan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is caching?",
+          "opties": [
+            "Veelgebruikte dingen dicht bij de hand houden.",
+            "Alles opbergen.",
+            "Alles weggooien."
+          ],
+          "juist": 0,
+          "feedback": "Geordend naar gebruik."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-05",
+      "kop": "Plan met prioriteiten",
+      "kernzin": "Kies een planningsregel die past bij je doel.",
+      "uitleg": "Wil je zo veel mogelijk taken afwerken? Begin met de kortste. Wil je de belangrijkste eerst? Gebruik gewicht. Kies dus bewust.",
+      "voorbeeld": "Je begint met korte klusjes om je lijst te verkleinen.",
+      "onthoud": "Weet wat je optimaliseert.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kies je eerst?",
+          "opties": [
+            "De moeilijkste taak.",
+            "Je doel, dan de regel die erbij past.",
+            "Een willekeurige taak."
+          ],
+          "juist": 1,
+          "feedback": "Een doel bepaalt de regel."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-06",
+      "kop": "Bayes: begin met een verwachting",
+      "kernzin": "Gebruik wat je al weet om nieuw bewijs te beoordelen.",
+      "uitleg": "Je prior, je eerste inschatting, bepaalt hoeveel nieuwe gegevens je overtuigen. Pas ze aan naarmate je meer leert.",
+      "voorbeeld": "Je schat in hoe lang iets nog duurt op basis van hoe lang het al bezig is.",
+      "onthoud": "Update je inschatting.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met nieuwe informatie?",
+          "opties": [
+            "Je negeert ze.",
+            "Je vergeet de oude.",
+            "Je past je eerste inschatting aan."
+          ],
+          "juist": 2,
+          "feedback": "Combineer oud en nieuw."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-07",
+      "kop": "Overfitting",
+      "kernzin": "Te veel op details focussen kan je voorspelling slechter maken.",
+      "uitleg": "Een model dat alles perfect verklaart, past soms te precies bij het verleden. Eenvoud is vaak betrouwbaarder.",
+      "voorbeeld": "Je kiest een eenvoudig plan in plaats van een ingewikkeld.",
+      "onthoud": "Hou het eenvoudig.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overfitting?",
+          "opties": [
+            "Te precies passen op het verleden.",
+            "Te weinig gegevens gebruiken.",
+            "Altijd gokken."
+          ],
+          "juist": 0,
+          "feedback": "Eenvoud helpt generaliseren."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-08",
+      "kop": "Ontspan je voorwaarden",
+      "kernzin": "Soms kan je een probleem beter oplossen door een regel los te laten.",
+      "uitleg": "Voor moeilijke problemen is een goed genoeg antwoord vaak bruikbaar. Perfect zoeken kost te veel.",
+      "voorbeeld": "Je kiest een goede route zonder alle opties te vergelijken.",
+      "onthoud": "Goed genoeg kan volstaan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij een zeer moeilijk probleem?",
+          "opties": [
+            "Je geeft op.",
+            "Je zoekt een goede, niet perfecte oplossing.",
+            "Je zoekt tot je gek wordt."
+          ],
+          "juist": 1,
+          "feedback": "Benaderen helpt."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-09",
+      "kop": "Netwerken en wachten",
+      "kernzin": "Als je te lang wacht, loopt alles vast; een beetje willekeur helpt.",
+      "uitleg": "Computers gebruiken willekeur om deadlock te vermijden. Ook jij kan soms een muntje opgooien.",
+      "voorbeeld": "Je kiest willekeurig tussen twee gelijke opties.",
+      "onthoud": "Hak de knoop door.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom helpt willekeur?",
+          "opties": [
+            "Het verhoogt stress.",
+            "Het leidt altijd tot fouten.",
+            "Het doorbreekt een patstelling."
+          ],
+          "juist": 2,
+          "feedback": "Beslissen is beter dan niets."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-10",
+      "kop": "Denken kost ook moeite",
+      "kernzin": "Soms is zoeken naar de beste keuze zelf al te zwaar.",
+      "uitleg": "De auteurs zeggen dat denken zelf kost en tijd vraagt. Een goede strategie houdt rekening met die kosten.",
+      "voorbeeld": "Je beslist sneller bij kleine keuzes.",
+      "onthoud": "Denken heeft een prijs.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de les?",
+          "opties": [
+            "Kies hoe veel moeite een beslissing waard is.",
+            "Optimaliseer alles.",
+            "Beslis nooit."
+          ],
+          "juist": 0,
+          "feedback": "Pas moeite aan het belang."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

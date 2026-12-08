@@ -1,0 +1,228 @@
+{
+  "id": "courage-to-be-disliked",
+  "titel": "The Courage to Be Disliked",
+  "auteur": "Ichiro Kishimi en Fumitake Koga",
+  "uitgave": {
+    "uitgever": "Atria Books",
+    "jaar": 2018
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#4a5a8f",
+  "inleiding": "Een gesprek tussen een filosoof en een jongeman over de psychologie van Alfred Adler. Het boek vertelt dat geluk een keuze is en dat je los mag komen van het oordeel van anderen.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "courage-to-be-disliked-01",
+      "kop": "Je verleden bepaalt je niet",
+      "kernzin": "Volgens Adler verklaart je verleden je gedrag niet; je doel doet dat.",
+      "uitleg": "In plaats van te zoeken naar oorzaken in je kindertijd, kijk je naar het doel van je gedrag. Je kiest wat je met je verleden doet.",
+      "voorbeeld": "Je blijft thuis 'door je verlegenheid', terwijl je eigenlijk afwijzing wil vermijden.",
+      "onthoud": "Vraag waarvoor, niet waarom.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt Adlers visie over het verleden?",
+          "opties": [
+            "Het bepaalt je niet; je doel stuurt je gedrag.",
+            "Het bepaalt alles wat je doet.",
+            "Het doet er niet toe."
+          ],
+          "juist": 0,
+          "feedback": "Het gaat om het doel dat je met je gedrag nastreeft."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-02",
+      "kop": "Alle problemen zijn relatieproblemen",
+      "kernzin": "Volgens Adler komt bijna elke zorg voort uit hoe we met anderen omgaan.",
+      "uitleg": "Zonder andere mensen zouden de meeste zorgen verdwijnen. Daarom is leren omgaan met relaties de kern van geluk.",
+      "voorbeeld": "Je minderwaardigheid ontstaat pas als je jezelf vergelijkt met een collega.",
+      "onthoud": "Zorgen draaien om relaties.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is volgens het boek de bron van de meeste zorgen?",
+          "opties": [
+            "Geldgebrek.",
+            "Ons contact met andere mensen.",
+            "Pech."
+          ],
+          "juist": 1,
+          "feedback": "Relaties zijn volgens Adler de kern van menselijke problemen."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-03",
+      "kop": "Eigen taken en taken van anderen",
+      "kernzin": "Scheid wat van jou is van wat van een ander is.",
+      "uitleg": "Een taak is van jou als de gevolgen vooral bij jou terechtkomen. Je mag anderen helpen, maar je mag hun taken niet overnemen of controleren.",
+      "voorbeeld": "Of je kind studeert, is uiteindelijk zijn taak; jij kan ondersteunen.",
+      "onthoud": "Ieder zijn eigen taak.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Van wie is een taak volgens Adler?",
+          "opties": [
+            "Van wie het het best kan.",
+            "Van de oudste persoon.",
+            "Van degene die de gevolgen draagt."
+          ],
+          "juist": 2,
+          "feedback": "Wie de gevolgen draagt, is verantwoordelijk."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-04",
+      "kop": "Wat anderen van jou denken, is hún taak",
+      "kernzin": "Hoe anderen over jou oordelen, ligt buiten jouw controle.",
+      "uitleg": "Als je altijd probeert aardig gevonden te worden, leef je het leven van een ander. Je kan alleen kiezen wat je zelf doet.",
+      "voorbeeld": "Je zegt je mening ook al zal niet iedereen het ermee eens zijn.",
+      "onthoud": "Jouw oordeel is niet jouw taak.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom moet je je niet laten leiden door het oordeel van anderen?",
+          "opties": [
+            "Omdat je dat niet kan controleren en je anders niet je eigen leven leeft.",
+            "Omdat anderen altijd ongelijk hebben.",
+            "Omdat meningen nooit belangrijk zijn."
+          ],
+          "juist": 0,
+          "feedback": "Je kan alleen sturen wat jij doet."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-05",
+      "kop": "Durf niet geliked te worden",
+      "kernzin": "Vrijheid vraagt dat je het risico neemt dat iemand je niet mag.",
+      "uitleg": "Wie nooit wil botsen, past zich voortdurend aan. Het boek zegt dat vrijheid soms betekent dat iemand je niet mag, en dat dat geen ramp is.",
+      "voorbeeld": "Je weigert vriendelijk een extra klus.",
+      "onthoud": "Vrijheid kost soms sympathie.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'de moed om gehaat te worden'?",
+          "opties": [
+            "Je zoekt ruzie.",
+            "Je neemt het risico dat iemand je niet mag om je eigen keuze te maken.",
+            "Je negeert alle kritiek."
+          ],
+          "juist": 1,
+          "feedback": "Je kiest vrijheid boven goedkeuring."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-06",
+      "kop": "Erkenning zoeken maakt afhankelijk",
+      "kernzin": "Prijzen en straffen houden mensen klein; Adler kiest voor aanmoedigen.",
+      "uitleg": "Wie werkt voor een compliment, geeft de touwtjes uit handen. Adler wil een relatie op gelijke hoogte, met respect en dankbaarheid.",
+      "voorbeeld": "Je zegt 'dank je, dat helpt me' in plaats van 'goed gedaan'.",
+      "onthoud": "Moedig aan, praat niet neerbuigend.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat past beter bij Adlers visie?",
+          "opties": [
+            "Belonen en straffen.",
+            "Kritiek afwijzen.",
+            "Aanmoedigen en dankbaarheid tonen."
+          ],
+          "juist": 2,
+          "feedback": "Gelijkwaardigheid is de basis."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-07",
+      "kop": "Voel je verbonden met de gemeenschap",
+      "kernzin": "Je voelt je thuis door bij te dragen, niet door te scoren.",
+      "uitleg": "Gemeenschapsgevoel betekent dat je jezelf ziet als deel van een groter geheel en wil bijdragen. Dat geeft het gevoel dat je er toe doet.",
+      "voorbeeld": "Je helpt een buur zonder iets terug te verwachten.",
+      "onthoud": "Draag bij.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat geeft volgens het boek het gevoel erbij te horen?",
+          "opties": [
+            "Bijdragen aan anderen.",
+            "Meer verdienen.",
+            "Meer erkenning krijgen."
+          ],
+          "juist": 0,
+          "feedback": "Bijdragen is de weg naar verbondenheid."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-08",
+      "kop": "Leef in het hier en nu",
+      "kernzin": "Het leven bestaat uit momenten: leef ze en wacht niet op later.",
+      "uitleg": "Het boek vergelijkt het leven met een dans: je gaat niet naar een einddoel, je danst gewoon. Elk moment is al compleet.",
+      "voorbeeld": "Je geniet van de wandeling in plaats van enkel aan de aankomst te denken.",
+      "onthoud": "Dans in het nu.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het beeld van het leven in het boek?",
+          "opties": [
+            "Een lange weg naar een einddoel.",
+            "Een reeks momenten, als een dans.",
+            "Een wedstrijd."
+          ],
+          "juist": 1,
+          "feedback": "Het leven zit in het nu."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-09",
+      "kop": "Minderwaardigheid is geen vloek",
+      "kernzin": "Een minderwaardigheidsgevoel kan je ook motiveren om te groeien.",
+      "uitleg": "Het gevoel dat je iets mist, is normaal. Het wordt een probleem als je jezelf vergelijkt met anderen in plaats van met je ideaal.",
+      "voorbeeld": "Je vergelijkt je met jezelf van vorig jaar, niet met een collega.",
+      "onthoud": "Vergelijk met je ideaal.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee vergelijk je jezelf best?",
+          "opties": [
+            "Met de beste in de groep.",
+            "Met mensen die slechter zijn.",
+            "Met jezelf en je ideaal."
+          ],
+          "juist": 2,
+          "feedback": "Groei meet je aan jezelf."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-10",
+      "kop": "Geluk is een keuze",
+      "kernzin": "Wie anders wil leven, kan vandaag beginnen.",
+      "uitleg": "Het boek zegt dat het niet aan het verleden of aan anderen ligt: je kiest je levensstijl. Veranderen vraagt moed, maar kan altijd.",
+      "voorbeeld": "Je besluit vandaag eindelijk eens te spreken in plaats van te zwijgen.",
+      "onthoud": "Je kan vandaag kiezen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de boodschap van het boek over geluk?",
+          "opties": [
+            "Je kan het zelf kiezen door anders te handelen.",
+            "Het is toeval.",
+            "Het hangt van je verleden af."
+          ],
+          "juist": 0,
+          "feedback": "Geluk vraagt vooral moed."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

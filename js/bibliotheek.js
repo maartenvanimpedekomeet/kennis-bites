@@ -2,6 +2,7 @@
 
 import { veilig, laadJson } from "./hulp.js";
 import { tekening } from "./tekeningen.js";
+import { toonCovers } from "./covers.js";
 import { gelezenIn, laatstGelezen, scoreVanBoek, scoreVanIdee, isBoekBewaard, wisselBoekBewaard, isBewaard } from "./opslag.js";
 
 // Welke tab openstaat, blijft zo wanneer je terugkeert van een boek.
@@ -51,7 +52,8 @@ export async function toonBibliotheek(app) {
   }
 
   const kaart = (b) => `
-    <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}">
+    <a class="boek" href="#/boek/${b.id}" style="--kleur:${b.kleur}"
+      data-cover-id="${b.id}" data-titel="${veilig(b.titel)}" data-auteur="${veilig(b.auteur)}">
       ${tekening(b.id)}
       <span class="boek-cat">${veilig(categorieen[b.categorie] ?? b.categorie)}</span>
       <span class="boek-titel">${veilig(b.titel)}</span>
@@ -68,6 +70,7 @@ export async function toonBibliotheek(app) {
   function tekenBezig() {
     const boeken = tab === "lezen" ? beschikbaar.filter(begonnen).sort(recentstEerst) : [];
     bovenaan.innerHTML = boeken.length ? `<h2 class="groep">Mee bezig</h2>${rooster(boeken)}` : "";
+    toonCovers(bovenaan);
   }
 
   // Onder de filters: de rest van de gekozen tab.
@@ -82,6 +85,7 @@ export async function toonBibliotheek(app) {
       ? "Nog geen boek helemaal uitgelezen."
       : "Geen boeken gevonden.";
     houder.innerHTML = kop + (lijst.length ? rooster(lijst) : `<p>${leegTekst}</p>`);
+    toonCovers(houder);
   }
 
   tabs.addEventListener("click", (e) => {
@@ -138,7 +142,8 @@ export async function toonBoek(app, id) {
 
   app.innerHTML = `
     <a class="terug" href="#/">← Bibliotheek</a>
-    <section class="boek-kop" style="--kleur:${boek.kleur}">
+    <section class="boek-kop" style="--kleur:${boek.kleur}"
+      data-cover-id="${boek.id}" data-titel="${veilig(boek.titel)}" data-auteur="${veilig(boek.auteur)}">
       ${tekening(boek.id)}
       <h1>${veilig(boek.titel)}</h1>
       <p>${veilig(boek.auteur)}</p>
@@ -164,10 +169,13 @@ export async function toonBoek(app, id) {
     </ol>
     <details class="bronnen">
       <summary>Bronnen</summary>
-      <p>De ideeën zijn in eigen woorden geschreven op basis van deze pagina's. Ze zijn gecontroleerd tegen die bronnen, niet tegen het boek zelf.</p>
-      <ul>${bronnen}</ul>
+      ${bronnen
+        ? `<p>De ideeën zijn in eigen woorden geschreven op basis van deze pagina's. Ze zijn gecontroleerd tegen die bronnen, niet tegen het boek zelf.</p>
+      <ul>${bronnen}</ul>`
+        : `<p>${veilig(boek.controle ?? "Niet gecontroleerd tegen bronnen.")} Lees het boek zelf voor de volledige uitleg.</p>`}
     </details>`;
 
+  toonCovers(app);
   const bewaarKnop = app.querySelector("#bewaar-boek");
   const tekenKnop = () => {
     const aan = isBoekBewaard(boek.id);

@@ -1,0 +1,228 @@
+{
+  "id": "who-moved-my-cheese",
+  "titel": "Who Moved My Cheese?",
+  "auteur": "Spencer Johnson",
+  "uitgave": {
+    "uitgever": "G.P. Putnam's Sons",
+    "jaar": 1998
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#c28a1a",
+  "inleiding": "Een korte fabel over vier figuren in een doolhof op zoek naar kaas. Het verhaal gaat over hoe je omgaat met verandering op het werk en in je leven.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "who-moved-my-cheese-01",
+      "kop": "De kaas is een beeld",
+      "kernzin": "Kaas staat voor wat je graag wil: werk, relatie, gezondheid of geld.",
+      "uitleg": "Het verhaal gebruikt kaas als symbool. Het doolhof is de plek waar je zoekt. Daardoor kan je het verhaal op vele situaties toepassen.",
+      "voorbeeld": "Je droombaan kan je kaas zijn.",
+      "onthoud": "Kaas staat voor wat jij wil.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat stelt de kaas voor?",
+          "opties": [
+            "Alles wat je graag wil hebben.",
+            "Enkel eten.",
+            "Een echt probleem."
+          ],
+          "juist": 0,
+          "feedback": "Het is een symbool voor wensen."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-02",
+      "kop": "Verandering gebeurt altijd",
+      "kernzin": "De kaas verdwijnt vroeg of laat: verandering is normaal.",
+      "uitleg": "Hem en Haw verwachten dat alles blijft zoals het is. Dat is een vergissing. Wie dat accepteert, ligt wakker van minder dingen.",
+      "voorbeeld": "Je bedrijf verandert van software.",
+      "onthoud": "Verandering komt, altijd.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt er in het doolhof?",
+          "opties": [
+            "De kaas blijft altijd liggen.",
+            "De kaas wordt weggehaald.",
+            "De kaas groeit steeds bij."
+          ],
+          "juist": 1,
+          "feedback": "Verandering is onvermijdelijk."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-03",
+      "kop": "Ruik de kaas regelmatig",
+      "kernzin": "Let op kleine tekenen dat er iets verandert.",
+      "uitleg": "De muizen merken dat de kaas minder wordt en passen zich aan. De mensfiguren zien het te laat, omdat ze niet opletten.",
+      "voorbeeld": "Je ziet dat klanten minder bestellen en vraagt waarom.",
+      "onthoud": "Let op signalen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom ruiken de muizen de kaas regelmatig?",
+          "opties": [
+            "Omdat ze er honger van krijgen.",
+            "Omdat ze de kaas willen verstoppen.",
+            "Om vroeg te merken dat die opraakt."
+          ],
+          "juist": 2,
+          "feedback": "Kleine signalen vertellen je dat verandering komt."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-04",
+      "kop": "Wees snel en eenvoudig",
+      "kernzin": "De muizen Sniff en Scurry handelen meteen en zoeken nieuwe kaas.",
+      "uitleg": "Ze denken niet te veel na. Ze weten wat ze willen en gaan er achteraan. Dat helpt in tijden van onzekerheid.",
+      "voorbeeld": "Je zoekt direct een nieuwe oplossing in plaats van te klagen.",
+      "onthoud": "Handel snel en eenvoudig.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doen Sniff en Scurry als de kaas weg is?",
+          "opties": [
+            "Ze gaan meteen op zoek naar nieuwe kaas.",
+            "Ze wachten op hulp.",
+            "Ze klagen lang."
+          ],
+          "juist": 0,
+          "feedback": "Snel handelen werkt vaak beter."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-05",
+      "kop": "Angst houdt je vast",
+      "kernzin": "Hem blijft zitten omdat hij bang is voor het onbekende.",
+      "uitleg": "Hem vindt zijn oude situatie vertrouwd. Het boek zegt dat angst je langer laat wachten dan nodig is. Een stap zetten maakt het minder eng.",
+      "voorbeeld": "Je blijft in een baan die je niet meer past.",
+      "onthoud": "Angst vergroot het probleem.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom blijft Hem zitten?",
+          "opties": [
+            "Hij vindt het leuk.",
+            "Hij is bang voor het onbekende.",
+            "Hij heeft geen honger."
+          ],
+          "juist": 1,
+          "feedback": "Angst remt acties."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-06",
+      "kop": "Stel je een nieuwe kaas voor",
+      "kernzin": "Stel je voor dat je je nieuwe kaas al vindt: dat geeft moed.",
+      "uitleg": "Haw ziet zich al kaas eten. Dat beeld helpt hem de stap te zetten. Een doel helpt je om vol te houden.",
+      "voorbeeld": "Je stelt je voor dat je in je nieuwe baan werkt.",
+      "onthoud": "Zie je doel voor je.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt Haw om te vertrekken?",
+          "opties": [
+            "Dat iemand hem dwingt.",
+            "Dat de oude kaas terugkomt.",
+            "Zich voorstellen dat hij nieuwe kaas vindt."
+          ],
+          "juist": 2,
+          "feedback": "Een doel voor ogen geeft motivatie."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-07",
+      "kop": "Pas je aan, hoe sneller hoe beter",
+      "kernzin": "Hoe sneller je je aanpast, hoe vroeger je nieuwe kaas vindt.",
+      "uitleg": "Wachten kost tijd en energie. Aanpassen is niet altijd prettig, maar het loont meestal.",
+      "voorbeeld": "Je leert snel een nieuw systeem op het werk.",
+      "onthoud": "Pas je snel aan.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevolg van snel aanpassen?",
+          "opties": [
+            "Je vindt eerder een nieuwe oplossing.",
+            "Je verliest altijd iets.",
+            "Er verandert niets."
+          ],
+          "juist": 0,
+          "feedback": "Snelheid helpt bij verandering."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-08",
+      "kop": "Oude overtuigingen houden je tegen",
+      "kernzin": "Wat vroeger werkte, werkt niet altijd nog.",
+      "uitleg": "Hem denkt dat hij recht heeft op de kaas. Zo'n overtuiging zorgt ervoor dat je niet kijkt naar wat anders kan.",
+      "voorbeeld": "Je zegt: zo deden we dat altijd.",
+      "onthoud": "Controleer je overtuigingen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gevaar van oude overtuigingen?",
+          "opties": [
+            "Ze maken je altijd sterker.",
+            "Je ziet nieuwe kansen niet.",
+            "Ze zijn altijd correct."
+          ],
+          "juist": 1,
+          "feedback": "Overtuigingen kunnen je blokkeren."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-09",
+      "kop": "Beweeg je mee met de kaas",
+      "kernzin": "Wie meebeweegt, wordt niet verrast door elke verandering.",
+      "uitleg": "Het is beter te veranderen met de omstandigheden dan ertegen te vechten. Blijf flexibel en nieuwsgierig.",
+      "voorbeeld": "Je bent nieuwsgierig naar een nieuwe werkwijze.",
+      "onthoud": "Blijf flexibel.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de houding die het boek aanraadt?",
+          "opties": [
+            "Strikt vasthouden aan regels.",
+            "Alles vermijden.",
+            "Flexibel en nieuwsgierig zijn."
+          ],
+          "juist": 2,
+          "feedback": "Flexibiliteit helpt bij verandering."
+        }
+      ]
+    },
+    {
+      "id": "who-moved-my-cheese-10",
+      "kop": "Geniet van de verandering",
+      "kernzin": "Verandering kan ook een kans zijn, als je er ruimte voor maakt.",
+      "uitleg": "Haw schrijft op de muur dat veranderen leuk kan zijn. Wie het positief benadert, vindt vaak betere kaas.",
+      "voorbeeld": "Je ziet een nieuwe functie als een kans om iets te leren.",
+      "onthoud": "Zie kansen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat leert Haw uiteindelijk?",
+          "opties": [
+            "Dat verandering ook een kans kan zijn.",
+            "Dat verandering altijd slecht is.",
+            "Dat je beter blijft zitten."
+          ],
+          "juist": 0,
+          "feedback": "Een positieve houding opent kansen."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}

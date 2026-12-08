@@ -1,0 +1,228 @@
+{
+  "id": "the-mountain-is-you",
+  "titel": "The Mountain Is You",
+  "auteur": "Brianna Wiest",
+  "uitgave": {
+    "uitgever": "Thought Catalog Books",
+    "jaar": 2020
+  },
+  "categorie": "persoonlijke-groei",
+  "kleur": "#3b6a7d",
+  "inleiding": "Over zelfsabotage: waarom we ons eigen succes tegenhouden en hoe je daar iets aan doet. Wiest schrijft toegankelijk en persoonlijk, geen wetenschappelijk handboek.",
+  "bronnen": [],
+  "controle": "Samengevat in eigen woorden uit algemene kennis over het boek; niet gecontroleerd tegen webbronnen.",
+  "ideeen": [
+    {
+      "id": "the-mountain-is-you-01",
+      "kop": "Zelfsabotage heeft een reden",
+      "kernzin": "Wat je tegenhoudt, wil je meestal ergens tegen iets beschermen.",
+      "uitleg": "Volgens Wiest geeft zelfsabotage ons vaak een gevoel van veiligheid of controle. Het gedrag lost iets op, ook al kost het ons veel.",
+      "voorbeeld": "Je stelt een sollicitatie uit omdat afwijzing pijn doet.",
+      "onthoud": "Vraag wat het gedrag je oplevert.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar komt zelfsabotage volgens Wiest vaak vandaan?",
+          "opties": [
+            "Het gedrag beschermt ons tegen iets wat we onaangenaam vinden.",
+            "Uit gebrek aan intelligentie.",
+            "Uit pure luiheid."
+          ],
+          "juist": 0,
+          "feedback": "Het gedrag lost vaak kortetermijnangst of onzekerheid op."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-02",
+      "kop": "De berg ben jij",
+      "kernzin": "Het grootste obstakel zit in jezelf, niet in de wereld buiten jou.",
+      "uitleg": "De titel zegt het: je beklimt niet een berg buiten je, maar je eigen gewoonten, angsten en overtuigingen. Wie dat inziet, kan beginnen veranderen.",
+      "voorbeeld": "Je ergert je aan je baas, maar eigenlijk durf je zelf je mening niet te zeggen.",
+      "onthoud": "Kijk eerst naar jezelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt de titel 'De berg ben jij'?",
+          "opties": [
+            "Je moet een echte berg beklimmen.",
+            "Het grootste obstakel zit in je eigen patronen.",
+            "Anderen zijn altijd de oorzaak van je problemen."
+          ],
+          "juist": 1,
+          "feedback": "Verandering begint bij wat jij kan beïnvloeden."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-03",
+      "kop": "Zelfbewustzijn komt eerst",
+      "kernzin": "Je kan een patroon pas veranderen als je het ziet.",
+      "uitleg": "Wiest vraagt je om te onderzoeken waarom je doet wat je doet. Zonder dat inzicht blijf je dezelfde fout herhalen.",
+      "voorbeeld": "Je merkt dat je altijd ruzie maakt als je moe bent.",
+      "onthoud": "Eerst zien, dan veranderen.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is volgens Wiest de eerste stap naar verandering?",
+          "opties": [
+            "Meteen een nieuw doel stellen.",
+            "Je omgeving veranderen.",
+            "Je eigen patronen leren zien."
+          ],
+          "juist": 2,
+          "feedback": "Zelfinzicht gaat vooraf aan gedragsverandering."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-04",
+      "kop": "Ongemak hoort bij groei",
+      "kernzin": "Je groeit niet zolang je het onaangename blijft vermijden.",
+      "uitleg": "Groei voelt vaak slecht aan, omdat je je oude veilige zone verlaat. Dat gevoel is geen teken dat je fout bezig bent.",
+      "voorbeeld": "Je begint opnieuw te sporten en alles doet pijn.",
+      "onthoud": "Ongemak is een teken van groei, geen alarm.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe moet je ongemak bij verandering zien?",
+          "opties": [
+            "Als een normaal onderdeel van groei.",
+            "Als bewijs dat je moet stoppen.",
+            "Als iets wat je altijd moet vermijden."
+          ],
+          "juist": 0,
+          "feedback": "Wie ongemak vermijdt, blijft dezelfde persoon."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-05",
+      "kop": "Je gevoelens zijn informatie",
+      "kernzin": "Gevoelens vertellen je iets; je hoeft ze niet weg te duwen.",
+      "uitleg": "Wiest stelt dat onderdrukte emoties vaak als gedrag terugkomen. Door ze te benoemen en te voelen, verlies je er minder energie aan.",
+      "voorbeeld": "Je merkt dat je gespannen bent voor een gesprek en zegt dat tegen jezelf.",
+      "onthoud": "Voel het, benoem het.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je volgens het boek best om met een lastige emotie?",
+          "opties": [
+            "Je negeert ze zo lang mogelijk.",
+            "Je erkent ze en onderzoekt wat ze zeggen.",
+            "Je laat ze je beslissingen bepalen."
+          ],
+          "juist": 1,
+          "feedback": "Erkennen werkt beter dan wegduwen."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-06",
+      "kop": "Verander je dagelijkse keuzes",
+      "kernzin": "Grote verandering bestaat uit kleine, herhaalde keuzes.",
+      "uitleg": "Je wordt wie je bent door wat je dagelijks doet, niet door één groot moment. Kleine aanpassingen tellen op.",
+      "voorbeeld": "Je gaat elke dag tien minuten wandelen in plaats van niets te doen.",
+      "onthoud": "Klein en dagelijks wint.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat verandert je leven volgens Wiest het meest?",
+          "opties": [
+            "Eén groot besluit op nieuwjaar.",
+            "Wachten op motivatie.",
+            "Kleine keuzes die je dagelijks herhaalt."
+          ],
+          "juist": 2,
+          "feedback": "Dagelijkse herhaling bouwt je nieuwe identiteit."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-07",
+      "kop": "Laat een oude versie van jezelf los",
+      "kernzin": "Om te groeien moet je soms afscheid nemen van wie je was.",
+      "uitleg": "Gewoontes, vriendschappen of beelden over jezelf kunnen je vasthouden. Loslaten voelt als verlies, maar het geeft ruimte.",
+      "voorbeeld": "Je stopt met de rol van 'altijd de grappenmaker' te spelen.",
+      "onthoud": "Groei vraagt soms afscheid.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is loslaten soms nodig volgens het boek?",
+          "opties": [
+            "Omdat je oude identiteit je nieuwe richting kan blokkeren.",
+            "Omdat je verleden niets waard is.",
+            "Omdat je nooit meer mag terugkijken."
+          ],
+          "juist": 0,
+          "feedback": "Wie vasthoudt aan het oude zelf, groeit moeilijker."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-08",
+      "kop": "Zorg voor je eigen basis",
+      "kernzin": "Slaap, beweging en rust vormen de grond voor al het andere.",
+      "uitleg": "Wiest herinnert eraan dat je geest niet goed werkt als je lichaam uitgeput is. Zelfzorg is geen luxe maar basisonderhoud.",
+      "voorbeeld": "Je gaat vroeger slapen in plaats van nog een uur te scrollen.",
+      "onthoud": "Eerst je basis.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is zelfzorg belangrijk volgens het boek?",
+          "opties": [
+            "Het is vooral een trend.",
+            "Zonder basis lukt veranderen veel moeilijker.",
+            "Het vervangt de noodzaak om iets te doen."
+          ],
+          "juist": 1,
+          "feedback": "Een uitgeput lichaam maakt veranderen zwaarder."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-09",
+      "kop": "Wees niet streng voor jezelf",
+      "kernzin": "Zelfcompassie helpt meer dan jezelf blijven straffen.",
+      "uitleg": "Wie zichzelf hard aanpakt, blijft vaak vastzitten in schaamte. Vriendelijkheid voor jezelf geeft energie om opnieuw te proberen.",
+      "voorbeeld": "Na een slechte dag zeg je: morgen probeer ik opnieuw.",
+      "onthoud": "Wees mild voor jezelf.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt meer bij herstel van een mislukking?",
+          "opties": [
+            "Jezelf streng bekritiseren.",
+            "Alles verbergen.",
+            "Vriendelijk blijven voor jezelf."
+          ],
+          "juist": 2,
+          "feedback": "Schaamte houdt je vast, mildheid geeft ruimte."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-10",
+      "kop": "Wie je wordt, kies je zelf",
+      "kernzin": "Je bent niet vast ingedeeld: je kan een nieuw verhaal over jezelf schrijven.",
+      "uitleg": "Het verhaal dat je over jezelf vertelt, stuurt je gedrag. Door bewust een ander verhaal te kiezen, verander je wat je doet.",
+      "voorbeeld": "Van 'ik ben nu eenmaal onzeker' naar 'ik oefen zelfvertrouwen'.",
+      "onthoud": "Schrijf je eigen verhaal.",
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan je doen met het verhaal over jezelf?",
+          "opties": [
+            "Je kan het bewust herschrijven.",
+            "Het staat vast en verandert nooit.",
+            "Anderen schrijven het voor jou."
+          ],
+          "juist": 0,
+          "feedback": "Een nieuw zelfbeeld leidt tot ander gedrag."
+        }
+      ]
+    }
+  ],
+  "gemaakt": "2026-12-08",
+  "gecontroleerd": true
+}
