@@ -19,9 +19,14 @@
     {
       "id": "youre-not-listening-01",
       "kop": "Luisteren verbindt mensen",
+      "uitleg": "Volgens Murphy begint de behoefte aan verbinding al bij de geboorte. Een baby wil dat iemand reageert op zijn geluidjes en blikken. Dat verlangen verdwijnt nooit. Wie iemand heeft die echt luistert, voelt zich veiliger in de wereld. Zonder zo iemand wordt het snel eenzaam. Luisteren is dus geen beleefdheid, maar een basisbehoefte.",
       "kernzin": "Goed luisteren geeft iemand het gevoel gekend te worden en beschermt tegen eenzaamheid.",
-      "uitleg": "Volgens Murphy begint de behoefte aan verbinding bij de geboorte. Wie iemand heeft die echt luistert, voelt zich veiliger in de wereld. Zonder zo iemand wordt het snel eenzaam.",
-      "voorbeeld": "Je collega vraagt na je zware week echt hoe het ging en luistert tot je klaar bent.",
+      "voorbeelden": [
+        "Je collega vraagt na je zware week echt hoe het ging en luistert tot je klaar bent.",
+        "Een grootvader vertelt zijn verhaal en zijn kleinkind hoort het helemaal uit.",
+        "Een leerling merkt dat zijn titularis echt naar hem luistert en durft meer te vertellen.",
+        "Je belt een vriend die er gewoon is, zonder te oordelen."
+      ],
       "onthoud": "Luisteren geeft houvast.",
       "quiz": [
         {
@@ -40,9 +45,14 @@
     {
       "id": "youre-not-listening-02",
       "kop": "Luisteren is meer dan horen",
+      "uitleg": "Horen is iets anders dan luisteren. Horen doet je oor vanzelf, luisteren vraagt aandacht en moeite. Je let ook op toon, tempo, houding en wat er niet gezegd wordt. Jouw reactie telt eveneens: lokt ze een duidelijke uitleg uit? We leren spreken voor een groep, maar bijna niemand leert luisteren. Daarom is het een vaardigheid die je bewust kan trainen.",
       "kernzin": "Luisteren gaat over wat iemand zegt, hoe die het zegt en wat iemand erbij doet.",
-      "uitleg": "Ook jouw reactie telt: lokt ze een duidelijke uitleg uit? We leren spreken voor een groep, maar bijna niemand leert luisteren.",
-      "voorbeeld": "Een leerling zegt 'het gaat wel', maar zucht en kijkt weg. Dat zegt meer dan de woorden.",
+      "voorbeelden": [
+        "Een leerling zegt 'het gaat wel', maar zucht en kijkt weg. Dat zegt meer dan de woorden.",
+        "Je partner zegt 'niks aan de hand' met een zachte, trage stem.",
+        "Een collega antwoordt kort en kijkt op zijn scherm, dus je vraagt later nog eens door.",
+        "Je merkt dat iemand sneller gaat praten als het over een gevoelig thema gaat."
+      ],
       "onthoud": "Hoor ook de toon en zie ook het gedrag.",
       "quiz": [
         {
@@ -61,9 +71,14 @@
     {
       "id": "youre-not-listening-03",
       "kop": "Shift-reacties en support-reacties",
+      "uitleg": "Socioloog Charles Derber analyseerde meer dan honderd dinergesprekken. Hij zag twee soorten reacties. Een shift-reactie draait de aandacht naar jezelf. Een support-reactie houdt de aandacht bij de ander, bijvoorbeeld met 'Vertel eens meer'. Shift-reacties kwamen het vaakst voor. Over jezelf vertellen is niet fout, het gaat om de balans.",
       "kernzin": "Een shift-reactie leidt de aandacht naar jou. Een support-reactie nodigt de ander uit om verder te vertellen.",
-      "uitleg": "Socioloog Charles Derber analyseerde meer dan honderd dinergesprekken. Shift-reacties kwamen het vaakst voor. Support-reacties zijn open vragen zoals 'Vertel eens meer'. Over jezelf vertellen is niet fout, het gaat om de balans.",
-      "voorbeeld": "Iemand zegt dat zijn hond wegliep. 'Mijn hond is bang van zijn schaduw' is shift. 'Waar vond je hem terug?' is support.",
+      "voorbeelden": [
+        "Iemand zegt dat zijn hond wegliep. 'Mijn hond is bang van zijn schaduw' is shift. 'Waar vond je hem terug?' is support.",
+        "Je collega is moe. 'Ik ben ook zo moe' is shift. 'Wat maakt het zo zwaar?' is support.",
+        "Een vriendin vertelt over haar reis. 'Wij waren daar ook' is shift. 'Wat vond je het mooiste?' is support.",
+        "Je leerling vertelt over zijn weekend en je stelt eerst twee vragen voor je iets deelt."
+      ],
       "onthoud": "Stel eerst een open vraag, dan pas jouw verhaal.",
       "quiz": [
         {
@@ -93,9 +108,14 @@
     {
       "id": "youre-not-listening-04",
       "kop": "Ondervragen werkt niet",
+      "uitleg": "Vragen zoals 'Wat doe je?' en 'Waar woon je?' na elkaar voelen als een ondervraging. Mensen sluiten zich dan af. Een goed gesprek groeit liever uit gemeenschappelijke punten. Luister naar wat de ander zegt en bouw daarop voort. Zo komt een gesprek op gang zonder dat de ander zich getoetst voelt. Vertrouwen eerst, vragen later.",
       "kernzin": "Wie vragen afvuurt, krijgt een verdedigende ander. Zoek liever wat jullie gemeen hebben.",
-      "uitleg": "Vragen zoals 'Wat doe je?' en 'Waar woon je?' na elkaar voelen als een ondervraging. Mensen sluiten zich dan af. Bouw vertrouwen op door te luisteren naar gemeenschappelijke punten.",
-      "voorbeeld": "Op een feestje stel je vijf vragen na elkaar aan een nieuwe buur. Hij kijkt steeds naar de deur.",
+      "voorbeelden": [
+        "Op een feestje stel je vijf vragen na elkaar aan een nieuwe buur. Hij kijkt steeds naar de deur.",
+        "Je hoort dat een collega ook van wandelen houdt en praat daar eerst over.",
+        "Je laat een stilte vallen en laat de ander zelf iets aanbrengen.",
+        "Je vertelt kort iets over jezelf voor je opnieuw een vraag stelt."
+      ],
       "onthoud": "Bouw eerst vertrouwen op, vraag later meer.",
       "quiz": [
         {
@@ -114,9 +134,14 @@
     {
       "id": "youre-not-listening-05",
       "kop": "Aannames zijn oordoppen",
+      "uitleg": "Vrienden en koppels in lange relaties denken elkaar beter te kennen dan ze doen. Meningen, wensen en smaken veranderen. Wie op oude kennis blijft vertrouwen, luistert minder goed en verliest het contact met de persoon van nu. Aannames werken als oordoppen. Blijf daarom nieuwsgierig, ook naar wie je al jaren kent.",
       "kernzin": "Wie denkt al te weten wat de ander zal zeggen, stopt met luisteren.",
-      "uitleg": "Vrienden en koppels in lange relaties denken elkaar beter te kennen dan ze doen. Meningen en wensen veranderen. Wie op oude kennis blijft vertrouwen, verliest het contact met de persoon van nu.",
-      "voorbeeld": "Je bestelt voor je partner weer de pasta, want 'die eet dat altijd'. Maar hij wil nu iets anders.",
+      "voorbeelden": [
+        "Je bestelt voor je partner weer de pasta, want 'die eet dat altijd'. Maar hij wil nu iets anders.",
+        "Je weet 'wat je broer vindt' en vraagt het niet meer.",
+        "Je beslist voor je vriendin dat ze niet meer wil sporten, terwijl ze net weer zin heeft.",
+        "Je stelt eens een vraag die je vorig jaar ook stelde, en krijgt een ander antwoord."
+      ],
       "onthoud": "Blijf nieuwsgierig, ook naar mensen die je goed kent.",
       "quiz": [
         {
@@ -135,9 +160,14 @@
     {
       "id": "youre-not-listening-06",
       "kop": "Waarom vertelt hij dit?",
+      "uitleg": "Murphy vergelijkt een goede luisteraar met een detective. Mensen vertellen zelden iets zonder reden. Soms kennen ze die reden zelf niet. Vraag je daarom af: waarom vertelt deze persoon mij dit? Met open vragen kan je hen helpen die reden te ontdekken. Zo hoor je wat er echt speelt.",
       "kernzin": "Mensen willen dat je begrijpt waarom ze iets vertellen, niet alleen de details.",
-      "uitleg": "Murphy vergelijkt een goede luisteraar met een detective. Mensen vertellen zelden iets zonder reden. Soms kennen ze die reden zelf niet. Met vragen help je hen die te ontdekken.",
-      "voorbeeld": "Een leerling vertelt uitgebreid over een ruzie op de speelplaats. Eigenlijk wil hij weten of jij hem begrijpt.",
+      "voorbeelden": [
+        "Een leerling vertelt uitgebreid over een ruzie op de speelplaats. Eigenlijk wil hij weten of jij hem begrijpt.",
+        "Een collega klaagt over de planning, maar wil vooral dat iemand zijn drukte ziet.",
+        "Je vriend vertelt over zijn oude job en mist eigenlijk zijn collega's.",
+        "Een ouder vraagt naar de toets, maar maakt zich vooral zorgen over zijn kind."
+      ],
       "onthoud": "Vraag jezelf: waarom vertelt deze persoon mij dit?",
       "quiz": [
         {
@@ -156,9 +186,14 @@
     {
       "id": "youre-not-listening-07",
       "kop": "Je gedachten dwalen af",
+      "uitleg": "We denken sneller dan iemand praat. Die vrije ruimte vullen we met eigen gedachten, en we komen daardoor achter in het gesprek terug. Dat is een natuurlijke valkuil. Een goede luisteraar gebruikt die extra denkruimte om de ander beter te volgen. Je vat samen, voelt aan wat er achter zit en bereidt geen antwoord voor. Zo blijf je bij de ander.",
       "kernzin": "Ook slimme mensen luisteren niet vanzelf goed, want hun gedachten dwalen gemakkelijker af.",
-      "uitleg": "We denken sneller dan iemand praat. Die vrije ruimte vullen we met eigen gedachten en we komen achter in het gesprek terug. Een goede luisteraar gebruikt ze om de ander beter te begrijpen.",
-      "voorbeeld": "Terwijl een ouder praat, denk je al aan je antwoord of aan je boodschappenlijst.",
+      "voorbeelden": [
+        "Terwijl een ouder praat, denk je al aan je antwoord of aan je boodschappenlijst.",
+        "Je vat in je hoofd samen wat je collega net zei in plaats van je reactie te plannen.",
+        "Je merkt dat je afdwaalt en brengt je aandacht bewust terug naar de spreker.",
+        "Je laat je antwoord pas ontstaan als de ander helemaal klaar is."
+      ],
       "onthoud": "Gebruik je vrije denkruimte om de ander te volgen.",
       "quiz": [
         {
@@ -177,9 +212,14 @@
     {
       "id": "youre-not-listening-08",
       "kop": "Vraag door bij onduidelijkheid",
+      "uitleg": "Meestal laten we onduidelijke zinnen voorbijgaan en gokken we wat de ander bedoelt. Zo missen we leugens, maar ook waarheden. Murphy raadt aan ervan uit te gaan dat alles wat iemand zegt relevant is. Wat niet klopt of vaag blijft, verdient aandacht. Vraag dan rustig door. Doe dat vriendelijk, niet als een verhoor.",
       "kernzin": "Als je iets niet begrijpt, vraag het dan. Een misverstand is een kans om dichter te komen.",
-      "uitleg": "Meestal laten we onduidelijke zinnen voorbijgaan en gokken we wat de ander bedoelt. Zo missen we leugens en waarheden. Neem aan dat alles relevant is. Wat niet klopt, verdient aandacht.",
-      "voorbeeld": "Iemand zegt 'ik ben niet boos' met een scherpe stem. Je vraagt zacht: 'Ik begrijp het niet helemaal, wat bedoel je?'",
+      "voorbeelden": [
+        "Iemand zegt 'ik ben niet boos' met een scherpe stem. Je vraagt zacht: 'Ik begrijp het niet helemaal, wat bedoel je?'",
+        "Een collega zegt 'dat komt wel goed' met een zucht, en je vraagt wat er nog speelt.",
+        "Een leerling zegt 'het was ok' over zijn weekend en jij vraagt: 'Wat was er ok aan?'",
+        "Je vriend zegt 'laat maar' en jij laat het niet vallen maar vraagt rustig door."
+      ],
       "onthoud": "Vraag door als iets niet klopt.",
       "quiz": [
         {
@@ -198,9 +238,14 @@
     {
       "id": "youre-not-listening-09",
       "kop": "Niemand is saai",
+      "uitleg": "Volgens Murphy ligt het vaak aan de luisteraar als iemand saai lijkt. Je hebt dan nog niet ontdekt wat die persoon bezighoudt. Elke mens heeft iets dat hem energie geeft. Met een goede vraag vind je dat. Zoek het verhaal en je gesprek verandert. Nieuwsgierigheid maakt mensen interessanter.",
       "kernzin": "Met de juiste vragen blijkt bijna iedereen boeiend.",
-      "uitleg": "Volgens Murphy ligt het vaak aan de luisteraar als iemand saai lijkt: die heeft nog niet ontdekt wat de ander bezighoudt.",
-      "voorbeeld": "De stille buur blijkt een kenner van paddenstoelen.",
+      "voorbeelden": [
+        "De stille buur blijkt een kenner van paddenstoelen.",
+        "Een verlegen collega praat enthousiast over zijn duiven zodra je ernaar vraagt.",
+        "Je oom lijkt saai, tot je hem vraagt naar zijn eerste baan.",
+        "Een leerling die nooit spreekt, vertelt moeiteloos over zijn gameclub."
+      ],
       "onthoud": "Zoek het verhaal.",
       "quiz": [
         {
@@ -219,9 +264,14 @@
     {
       "id": "youre-not-listening-10",
       "kop": "Niet meteen oplossen",
+      "uitleg": "Wie meteen diagnoses of raad uitdeelt, snijdt het gesprek af. Vaak wil iemand eerst gehoord worden. Raad die niet gevraagd is, voelt als niet gehoord worden. Open vragen helpen iemand zelf een antwoord te vinden. Dat antwoord voelt bovendien eigener aan. Vraag eerst, raad later.",
       "kernzin": "Zeg niet te snel wat iemand voelt of moet doen.",
-      "uitleg": "Wie diagnoses of raad uitdeelt, snijdt het gesprek af. Open vragen helpen iemand zelf een antwoord te vinden.",
-      "voorbeeld": "In plaats van 'Zoek ander werk' vraag je: 'Wat zou je graag anders zien?'",
+      "voorbeelden": [
+        "In plaats van 'Zoek ander werk' vraag je: 'Wat zou je graag anders zien?'",
+        "Je vriendin zegt dat ze stress heeft. Je vraagt: 'Wat weegt het zwaarst?'",
+        "Een collega vertelt over een conflict en jij vraagt wat hij zelf al geprobeerd heeft.",
+        "Je kind klaagt over een leraar en je vraagt eerst wat er precies gebeurde."
+      ],
       "onthoud": "Vragen voor raden.",
       "quiz": [
         {
@@ -240,9 +290,14 @@
     {
       "id": "youre-not-listening-11",
       "kop": "Plak geen etiket",
+      "uitleg": "Een label zoals beroep, leeftijd of mening nodigt uit tot snelle besluiten. Dan hoor je niet meer wat iemand echt zegt. Elke persoon is meer dan dat vakje. Wie etiketten plakt, mist uitzonderingen en nuances. Probeer iemand te horen alsof je hem voor het eerst ontmoet.",
       "kernzin": "We steken mensen snel in een vakje en horen dan niet meer goed.",
-      "uitleg": "Een label zoals beroep, leeftijd of mening nodigt uit tot besluiten trekken. Elke persoon is meer dan dat.",
-      "voorbeeld": "Je denkt 'typisch puber' en mist dat er echt iets scheelt.",
+      "voorbeelden": [
+        "Je denkt 'typisch puber' en mist dat er echt iets scheelt.",
+        "Je denkt 'die oudere collega snapt dat niet' en onderschat zijn ervaring.",
+        "Je hoort 'politicus' en luistert niet meer naar wat de persoon zegt.",
+        "Je vraagt jezelf af wat je zou horen als je dit label even vergat."
+      ],
       "onthoud": "Mensen zijn meer dan een vakje.",
       "quiz": [
         {
@@ -261,9 +316,14 @@
     {
       "id": "youre-not-listening-12",
       "kop": "Luister ook naar stiltes",
+      "uitleg": "Wie elke stilte meteen opvult, mist wat nog moest komen. Stiltes zijn vaak denktijd. Mensen zoeken hun woorden als het gevoelig wordt. Als jij wacht, geef je ruimte voor het echte verhaal. Dat voelt ongemakkelijk, maar werkt. Laat de stilte even duren.",
       "kernzin": "Pauzes en stiltes kunnen veel vertellen.",
-      "uitleg": "Wie elke stilte meteen vult, mist wat nog moest komen. Geef de ander tijd.",
-      "voorbeeld": "Na 'Het gaat wel...' wacht je even. Dan komt de rest.",
+      "voorbeelden": [
+        "Na 'Het gaat wel...' wacht je even. Dan komt de rest.",
+        "Een leerling zwijgt na je vraag en jij telt in gedachten tot vijf.",
+        "Je vriend stopt halverwege een zin en jij blijft rustig kijken.",
+        "In een gesprek over een moeilijke beslissing laat je ruimte voor tijd om te denken."
+      ],
       "onthoud": "Laat de stilte even.",
       "quiz": [
         {
@@ -282,9 +342,14 @@
     {
       "id": "youre-not-listening-13",
       "kop": "Bewaar wat je toevertrouwd krijgt",
+      "uitleg": "Een betrouwbare luisteraar is zorgvuldig met wat hem toevertrouwd wordt. Als mensen weten dat hun woorden veilig zijn, durven ze meer te zeggen. Het geheim doorvertellen breekt vertrouwen snel. Er is een grens: bij gevaar voor iemand moet je wel hulp inschakelen. Wees daar eerlijk over.",
       "kernzin": "Vertel je iets door, dan stopt de ander met delen.",
-      "uitleg": "Een betrouwbare luisteraar is zorgvuldig met wat gezegd werd. Bij gevaar voor iemand moet je wel hulp inschakelen.",
-      "voorbeeld": "Een collega vertelt over thuis. Dat blijft tussen jullie.",
+      "voorbeelden": [
+        "Een collega vertelt over thuis. Dat blijft tussen jullie.",
+        "Een leerling vertrouwt je iets toe en jij zegt vooraf wat je wel en niet kan beloven.",
+        "Je vriend deelt een zorg en je praat er niet over met anderen.",
+        "Je hoort van zelfverwonding en schakelt toch professionele hulp in."
+      ],
       "onthoud": "Vertrouwen vraagt zwijgen.",
       "quiz": [
         {
@@ -303,9 +368,14 @@
     {
       "id": "youre-not-listening-14",
       "kop": "Kies wanneer je luistert",
+      "uitleg": "Het is eerlijker een gesprek uit te stellen dan half te luisteren. Wie met zijn hoofd elders zit, merkt dat de ander dat voelt. Zeg dat je dit goed wil horen en maak een nieuw moment. Zo toon je respect voor het verhaal. Het uitstel is geen afwijzing.",
       "kernzin": "Aandachtig luisteren kost energie, dus je kan niet altijd.",
-      "uitleg": "Het is eerlijker een gesprek uit te stellen dan half te luisteren.",
-      "voorbeeld": "'Ik wil dit goed horen. Kan het na het eten?'",
+      "voorbeelden": [
+        "'Ik wil dit goed horen. Kan het na het eten?'",
+        "Je legt je gsm weg en zegt: 'Ik ben nu even bezig, over tien minuten heb ik tijd voor je.'",
+        "Je collega komt binnen terwijl je een deadline hebt. Je spreekt een moment af.",
+        "Je kind begint te praten terwijl je kookt. Je zet de pot even uit."
+      ],
       "onthoud": "Liever later dan half.",
       "quiz": [
         {
@@ -324,9 +394,14 @@
     {
       "id": "youre-not-listening-15",
       "kop": "Wacht op het goede moment",
+      "uitleg": "Met sterke emoties hoor je slecht en zeg je dingen waar je spijt van krijgt. Mensen hebben vaker spijt van wat ze zeiden dan van wat ze verzwegen. Neem daarom eerst tijd om te kalmeren. Zodra je rustig bent, luister je beter. Dan komt het gesprek ook echt vooruit. Eerst rust, dan gesprek.",
       "kernzin": "Wacht tot de ander klaar is en jij zelf wat afgekoeld bent.",
-      "uitleg": "Met sterke emoties hoor je slecht en zeg je dingen waar je spijt van krijgt. Mensen hebben vaker spijt van wat ze zeiden dan van wat ze verzwegen.",
-      "voorbeeld": "Na een ruzie ga je eerst wandelen en praat je daarna.",
+      "voorbeelden": [
+        "Na een ruzie ga je eerst wandelen en praat je daarna.",
+        "Je krijgt een boze mail en antwoordt pas de volgende ochtend.",
+        "Je zegt 'ik ben nu te boos, ik kom er om acht uur op terug.'",
+        "Je telt tot tien voor je reageert op een verwijt."
+      ],
       "onthoud": "Eerst rust, dan gesprek.",
       "quiz": [
         {
@@ -345,9 +420,14 @@
     {
       "id": "youre-not-listening-16",
       "kop": "Luisteren voedt je innerlijke stem",
+      "uitleg": "De stem in je hoofd waarmee je overlegt, wordt rijker door verschillende kijken te horen. Wie veel naar anderen luistert, krijgt meer invalshoeken in zijn eigen denken. Die stem kleurt ook hoe je anderen ziet. Wie zich afsluit, hoort steeds hetzelfde. Luisteren is dus ook training voor je eigen denken.",
       "kernzin": "Wat je van anderen hoort, geeft je meer manieren om zelf na te denken.",
-      "uitleg": "De stem in je hoofd waarmee je overlegt, wordt rijker door verschillende kijken te horen. Ze kleurt ook hoe je anderen ziet.",
-      "voorbeeld": "Bij een probleem denk je: 'Wat zou oma hiervan zeggen?'",
+      "voorbeelden": [
+        "Bij een probleem denk je: 'Wat zou oma hiervan zeggen?'",
+        "Je hoort een collega over zijn aanpak en gebruikt een stukje ervan.",
+        "Na een gesprek met een vriend zie je je dilemma anders.",
+        "Je leest en luistert bewust naar iemand die anders denkt dan jij."
+      ],
       "onthoud": "Anderen denken in je mee.",
       "quiz": [
         {
@@ -366,9 +446,14 @@
     {
       "id": "youre-not-listening-17",
       "kop": "Roddel heeft ook een rol",
+      "uitleg": "Murphy verdedigt dat luisteren naar roddel een nuttige functie heeft. Verhalen over wat anderen deden, helpen ons om normen te vormen en te toetsen. Dat is geen vrijbrief om iemand te kwetsen. Het gaat om wat je ervan leert, niet om iemand af te breken. Luister met oordeel, praat niet kwaad.",
       "kernzin": "Via praten over anderen leren we wie te vertrouwen is en wat hoort.",
-      "uitleg": "Murphy verdedigt dat luisteren naar zulke verhalen helpt bij het vormen van normen. Dat is geen vrijbrief om iemand te kwetsen.",
-      "voorbeeld": "Je hoort hoe iemand een belofte brak en denkt na over hoe jij het wil doen.",
+      "voorbeelden": [
+        "Je hoort hoe iemand een belofte brak en denkt na over hoe jij het wil doen.",
+        "Je collega vertelt hoe een manager een fout toegaf. Dat blijft je bij.",
+        "Je hoort over een ruzie in de buurt en beseft hoe je zelf met conflicten wil omgaan.",
+        "Je stopt een roddel die vooral kwetsend is."
+      ],
       "onthoud": "Verhalen tonen normen.",
       "quiz": [
         {
@@ -387,9 +472,14 @@
     {
       "id": "youre-not-listening-18",
       "kop": "Bij wie luister je moeilijk?",
+      "uitleg": "Het is nuttig te onderzoeken bij wie je moeilijk luistert. Het antwoord zegt vaak iets over je eigen aannames, angsten of ergernissen. Misschien raakt iemand een gevoelige snaar. Door dat te weten, kan je er bewuster mee omgaan. Zo word je een betere luisteraar, ook voor lastige mensen.",
       "kernzin": "Ga na wie jij het moeilijkst kan horen en waarom.",
-      "uitleg": "Het antwoord zegt vaak iets over je eigen aannames, angsten of ergernissen.",
-      "voorbeeld": "Je merkt dat je afhaakt bij een collega die altijd klaagt, en vraagt je af waarom.",
+      "voorbeelden": [
+        "Je merkt dat je afhaakt bij een collega die altijd klaagt, en vraagt je af waarom.",
+        "Je ergert je aan iemand die veel praat en ontdekt dat je zelf graag de aandacht hebt.",
+        "Je merkt dat je gespannen wordt bij iemand met veel gezag.",
+        "Je noteert wie je moeilijk vindt en oefent bij die persoon."
+      ],
       "onthoud": "Onderzoek je eigen drempel.",
       "quiz": [
         {
@@ -406,6 +496,7 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-06",
-  "gecontroleerd": true
+  "gemaakt": "2026-12-10",
+  "gecontroleerd": true,
+  "controle": "De uitgebreide uitleg en de extra voorbeelden zijn later aangevuld uit algemene kennis en niet opnieuw tegen deze bronnen gecontroleerd."
 }

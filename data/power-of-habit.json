@@ -20,9 +20,14 @@
     {
       "id": "power-of-habit-01",
       "kop": "De gewoontelus",
+      "uitleg": "Volgens Duhigg bestaat elke gewoonte uit drie delen. Het signaal (cue) zet je brein op automatisch. De handeling (routine) is wat je doet. De beloning vertelt je brein of de lus de moeite waard is om te onthouden. Als dit patroon zich vaak herhaalt, groeit de gewoonte vast. Wie de drie delen herkent, kan ze aanpakken.",
       "kernzin": "Elke gewoonte volgt dezelfde lus: een signaal, een handeling en een beloning.",
-      "uitleg": "Het signaal (cue) zet je brein op automatisch. De handeling (routine) is wat je doet. De beloning vertelt je brein of de lus de moeite waard is om te onthouden.",
-      "voorbeeld": "Je gsm trilt (signaal), je kijkt meteen (handeling) en je voelt even voldoening (beloning).",
+      "voorbeelden": [
+        "Je gsm trilt (signaal), je kijkt meteen (handeling) en je voelt even voldoening (beloning).",
+        "Je loopt langs de bakkerij (signaal), koopt een koek (handeling) en geniet (beloning).",
+        "Je zet je laptop open (signaal), checkt je mail (handeling) en voelt dat je bijblijft (beloning).",
+        "Je komt thuis (signaal), zakt in de zetel (handeling) en voelt rust (beloning)."
+      ],
       "onthoud": "Signaal, handeling, beloning: zo werkt elke gewoonte.",
       "quiz": [
         {
@@ -52,9 +57,14 @@
     {
       "id": "power-of-habit-02",
       "kop": "Het brein spaart energie",
+      "uitleg": "Een oud deel van je brein, de basale ganglia, bewaart gewoontes als vaste blokken. Daardoor kan je tanden poetsen zonder na te denken. Zo spaart je brein energie voor nieuwe problemen. Volgens het boek is tot ongeveer 40% van wat we dagelijks doen gewoonte. Het bekende voorbeeld is dat ratten in een doolhof hun brein steeds minder gebruikten naarmate de weg bekend was.",
       "kernzin": "Je brein maakt van bijna elke routine een gewoonte om energie te sparen.",
-      "uitleg": "Een oud deel van je brein, de basale ganglia, bewaart gewoontes als vaste blokken. Daardoor kan je tanden poetsen zonder na te denken. Volgens het boek is tot ongeveer 40% van wat we dagelijks doen gewoonte.",
-      "voorbeeld": "Ratten in een doolhof gebruikten hun brein steeds minder naarmate de weg gekend was.",
+      "voorbeelden": [
+        "Je rijdt naar je werk en weet bij aankomst niet meer wat je onderweg zag.",
+        "Je poetst je tanden terwijl je aan je dag denkt.",
+        "Je pakt automatisch je sleutels als je de deur uitgaat.",
+        "Je zet 's ochtends zonder nadenken koffie."
+      ],
       "onthoud": "Automatiseren maakt ruimte vrij in je hoofd.",
       "quiz": [
         {
@@ -73,9 +83,14 @@
     {
       "id": "power-of-habit-03",
       "kop": "Gewoontes zonder geheugen",
+      "uitleg": "Eugene Pauly verloor in 1993 door een hersenontsteking zijn kortetermijngeheugen. Hij kon geen plattegrond van zijn huis tekenen, maar liep wel zonder aarzelen naar de badkamer. Gewoontes en geheugen zijn dus aparte systemen. Een gewoonte kan bestaan zonder dat je ze bewust kent. Daarom merk je ze vaak pas als iemand anders ze aanwijst.",
       "kernzin": "Een man zonder kortetermijngeheugen kon toch zijn huis gebruiken, dankzij gewoontes.",
-      "uitleg": "Eugene Pauly verloor in 1993 door een hersenontsteking zijn kortetermijngeheugen. Hij kon geen plattegrond van zijn huis tekenen, maar liep wel zonder aarzelen naar de badkamer. Gewoontes en geheugen zijn dus aparte systemen.",
-      "voorbeeld": "Je weet niet meer hoe je je veters knoopt, maar je doet het gewoon.",
+      "voorbeelden": [
+        "Je weet niet meer hoe je je veters knoopt, maar je doet het gewoon.",
+        "Je kan je pincode intikken maar niet opzeggen.",
+        "Je loopt automatisch naar de verkeerde kamer na een verhuis.",
+        "Je legt je sleutels altijd op dezelfde plek zonder het te onthouden."
+      ],
       "onthoud": "Gewoontes werken zonder dat je nadenkt of onthoudt.",
       "quiz": [
         {
@@ -94,9 +109,14 @@
     {
       "id": "power-of-habit-04",
       "kop": "Verlangen drijft de gewoonte",
+      "uitleg": "Het brein maakt dopamine aan bij het vooruitzicht van een beloning. Dat verlangen jaagt je aan om de gewoonte uit te voeren. Duhigg geeft Pepsodent als voorbeeld: de tandpasta werd een succes toen mensen verlangden naar het frisse, tintelende gevoel. Een gewoonte groeit pas echt als dat verlangen er is. Zonder verlangen blijft ze zwak.",
       "kernzin": "Een gewoonte wordt sterk als je het verlangen naar de beloning al voelt vóór de handeling.",
-      "uitleg": "Het brein maakt dopamine aan bij het vooruitzicht van een beloning. Dat verlangen jaagt je aan. Duhigg geeft Pepsodent als voorbeeld: de tandpasta werd een succes toen mensen verlangden naar het frisse, tintelende gevoel.",
-      "voorbeeld": "Je loopt naar de bakkerij en je maag rommelt al.",
+      "voorbeelden": [
+        "Je loopt naar de bakkerij en je maag rommelt al.",
+        "Je ziet een melding en verlangt al naar het kleine plezier van het bericht.",
+        "Je hoopt na het lopen op het goede gevoel en trekt je schoenen aan.",
+        "Je verlangt naar het frisse gevoel na het tandenpoetsen."
+      ],
       "onthoud": "Verlangen is de motor van een gewoonte.",
       "quiz": [
         {
@@ -115,9 +135,14 @@
     {
       "id": "power-of-habit-05",
       "kop": "De gouden regel van verandering",
+      "uitleg": "Een gewoonte laat zich zelden uitwissen, maar wel ombouwen. Houd het signaal en de beloning gelijk en kies een nieuwe handeling. Wie bij stress rookt voor rust, kan bijvoorbeeld wandelen voor rust. Dat werkt omdat het verlangen hetzelfde blijft. De gouden regel is dus: behoud signaal en beloning, vervang de routine.",
       "kernzin": "Je kan een slechte gewoonte niet wissen. Je kan ze wel vervangen door een andere handeling.",
-      "uitleg": "Houd het signaal en de beloning gelijk en kies een nieuwe handeling. Wie bij stress rookt voor rust, kan bijvoorbeeld wandelen voor rust.",
-      "voorbeeld": "Je pakt bij verveling je gsm voor afleiding. Pak nu een boek voor dezelfde afleiding.",
+      "voorbeelden": [
+        "Je pakt bij verveling je gsm voor afleiding. Pak nu een boek voor dezelfde afleiding.",
+        "Om 15 uur wil je iets zoets en kiest nu fruit in plaats van een koek.",
+        "Na het werk wil je ontspannen en loopt eerst een rondje in plaats van tv te kijken.",
+        "Bij stress ga je een glas water halen in plaats van te snacken."
+      ],
       "onthoud": "Behoud signaal en beloning, vervang de routine.",
       "quiz": [
         {
@@ -136,9 +161,14 @@
     {
       "id": "power-of-habit-06",
       "kop": "Geloof en groep helpen veranderen",
+      "uitleg": "Duhigg toont aan de hand van Alcoholics Anonymous hoe verhalen en steun van anderen het geloof in verandering versterken. Gewoontes veranderen duurzaam als je gelooft dat het kan. Dat geloof groeit vaak in een groep. Wie in een groep werkt, houdt meestal beter vol dan wie alleen werkt. Zoek dus steun als je iets wil veranderen.",
       "kernzin": "Blijvend veranderen lukt beter als je gelooft dat het kan, en groepen helpen daarbij.",
-      "uitleg": "Duhigg toont aan de hand van Alcoholics Anonymous hoe verhalen en steun van anderen het geloof in verandering versterken. Wie in een groep werkt, houdt vaak beter vol dan wie alleen werkt.",
-      "voorbeeld": "Drie collega's stoppen samen met suiker in hun koffie en moedigen elkaar aan.",
+      "voorbeelden": [
+        "Drie collega's stoppen samen met suiker in hun koffie en moedigen elkaar aan.",
+        "Je sluit aan bij een loopgroep in plaats van alleen te trainen.",
+        "Je vertelt je vrienden over je plan en zij vragen er na een week naar.",
+        "Je zoekt een lotgenotengroep voor je probleem."
+      ],
       "onthoud": "Zoek steun, want geloof groeit in een groep.",
       "quiz": [
         {
@@ -157,9 +187,14 @@
     {
       "id": "power-of-habit-07",
       "kop": "Sleutelgewoontes",
+      "uitleg": "Bij het bedrijf Alcoa koos topman Paul O'Neill voor één doel: veiligheid op het werk. Dat veranderde ook andere gewoontes in het bedrijf, zoals communicatie en samenwerking. Volgens het boek steeg de beurswaarde met 27 miljard dollar. Zo werkt een sleutelgewoonte: één verandering trekt andere mee. Kleine overwinningen bouwen vertrouwen op en maken het volgende makkelijker. Begin dus klein en bouw verder.",
       "kernzin": "Eén sleutelgewoonte kan een kettingreactie van andere veranderingen op gang brengen.",
-      "uitleg": "Bij het bedrijf Alcoa koos topman Paul O'Neill voor één doel: veiligheid op het werk. Dat veranderde ook andere gewoontes in het bedrijf. Volgens het boek steeg de beurswaarde met 27 miljard dollar.",
-      "voorbeeld": "Je begint met wandelen na het werk. Daarna eet je misschien gezonder en ga je vroeger slapen.",
+      "voorbeelden": [
+        "Je begint met wandelen na het werk. Daarna eet je misschien gezonder en ga je vroeger slapen.",
+        "Eerst elke dag je boekentas klaarzetten; daarna gaat de ochtend vlotter.",
+        "Je begint met elke avond je bureau op te ruimen en merkt dat je rustiger werkt.",
+        "Je start met tien minuten sporten en voelt dat andere keuzes makkelijker worden."
+      ],
       "onthoud": "Begin met één gewoonte die andere meeneemt.",
       "quiz": [
         {
@@ -172,17 +207,7 @@
           ],
           "juist": 0,
           "feedback": "Zo'n gewoonte werkt als een domino-steen: verandert ze, dan volgen andere veranderingen."
-        }
-      ]
-    },
-    {
-      "id": "power-of-habit-09",
-      "kop": "Kleine overwinningen tellen op",
-      "kernzin": "Een kleine zege geeft vaart voor grotere veranderingen.",
-      "uitleg": "Duhigg koppelt dit aan sleutelgewoontes. Bij het aluminiumbedrijf Alcoa zette de baas eerst in op veiligheid, en dat werkte door op andere dingen.",
-      "voorbeeld": "Eerst elke dag je boekentas klaarzetten; daarna gaat de ochtend vlotter.",
-      "onthoud": "Begin klein, bouw verder.",
-      "quiz": [
+        },
         {
           "type": "meerkeuze",
           "vraag": "Waar zette de topman van Alcoa eerst op in?",
@@ -199,9 +224,14 @@
     {
       "id": "power-of-habit-10",
       "kop": "Wilskracht kan je oefenen",
+      "uitleg": "Wilskracht lijkt op een spier: op een zware dag blijft er minder over. Door geregeld te oefenen, wordt ze volgens het boek sterker. Dat betekent twee dingen. Spaar je wilskracht voor wat belangrijk is. En train ze met kleine, vaste keuzes. Zo wordt zelfbeheersing een gewoonte.",
       "kernzin": "Wilskracht werkt als een spier: ze kan groeien en ook moe worden.",
-      "uitleg": "Op een zware dag blijft er minder over. Door geregeld te oefenen, volgens het boek, wordt ze sterker.",
-      "voorbeeld": "Na een dag vergaderen is het moeilijker om nog te gaan lopen.",
+      "voorbeelden": [
+        "Na een dag vergaderen is het moeilijker om nog te gaan lopen.",
+        "Je plant je lastigste taak 's ochtends, voor je wilskracht op is.",
+        "Je oefent door elke dag iets kleins vol te houden.",
+        "Je bereidt je lunch voor zodat je later geen keuzes hoeft te maken."
+      ],
       "onthoud": "Een spier: trainen en sparen.",
       "quiz": [
         {
@@ -220,9 +250,14 @@
     {
       "id": "power-of-habit-11",
       "kop": "Beslis vooraf wat je doet",
+      "uitleg": "Het personeel van Starbucks oefende vaste stappen voor lastige situaties. Dan hoefde het op het moment zelf niet meer te bedenken wat te doen. Een vooraf gekozen plan houdt je op koers als je moe of boos bent. Zo bescherm je jezelf tegen impulsen. Het werkt als een als-dan-plan.",
       "kernzin": "Kies op voorhand je reactie voor een moeilijk moment.",
-      "uitleg": "Het personeel van Starbucks oefende vaste stappen voor lastige situaties. Dan moet je op het moment zelf niet meer bedenken wat te doen.",
-      "voorbeeld": "'Als een ouder boos belt, adem ik eerst en vraag ik wat er gebeurd is.'",
+      "voorbeelden": [
+        "'Als een ouder boos belt, adem ik eerst en vraag ik wat er gebeurd is.'",
+        "'Als ik moe thuis kom, ga ik eerst vijf minuten wandelen.'",
+        "'Als ik zin heb in een snack, drink ik eerst water.'",
+        "'Als een leerling me uitdaagt, blijf ik rustig en spreek ik later met hem.'"
+      ],
       "onthoud": "Plan het lastige moment.",
       "quiz": [
         {
@@ -241,9 +276,14 @@
     {
       "id": "power-of-habit-12",
       "kop": "Crisis als kans",
+      "uitleg": "Soms verandert een gewoonte pas door een crisis. Duhigg geeft voorbeelden zoals een ziekenhuis dat na ernstige fouten bij operaties zijn werkcultuur aanpakte. Een schok maakt mensen bereid om oude routines los te laten. Je hoeft die crisis niet af te wachten, maar je kan haar wel benutten. Een slecht moment kan een startpunt zijn.",
       "kernzin": "Een crisis kan een organisatie bereid maken om gewoontes te veranderen.",
-      "uitleg": "Duhigg geeft voorbeelden zoals een ziekenhuis dat na ernstige fouten bij operaties zijn werkcultuur aanpakte.",
-      "voorbeeld": "Na een bijna-ongeval op de speelplaats herbekijkt een school haar toezicht.",
+      "voorbeelden": [
+        "Na een bijna-ongeval op de speelplaats herbekijkt een school haar toezicht.",
+        "Na een gezondheidsschrik verandert iemand zijn eetpatroon.",
+        "Na een mislukte toets herziet een leerling zijn manier van studeren.",
+        "Een team vernieuwt zijn werkwijze nadat een project fout liep."
+      ],
       "onthoud": "Na een schok kan veel bewegen.",
       "quiz": [
         {
@@ -262,9 +302,14 @@
     {
       "id": "power-of-habit-13",
       "kop": "Winkels lezen je gewoontes",
+      "uitleg": "Duhigg beschrijft hoe de winkelketen Target uit aankopen probeerde af te leiden wie zwanger was, en kortingsbonnen daarop afstemde. Winkels kennen je gewoontes beter dan je denkt. Je aankopen laten patronen zien. Dat kan nuttig zijn, maar ook storend. Het is goed om te weten dat je kassaticket veel vertelt.",
       "kernzin": "Bedrijven kunnen uit aankoopgegevens je gewoontes en plannen voorspellen.",
-      "uitleg": "Duhigg beschrijft hoe de winkelketen Target uit aankopen probeerde af te leiden wie zwanger was, en kortingsbonnen daarop afstemde.",
-      "voorbeeld": "Je koopt een paar keer kattenvoer en krijgt daarna bonnen voor kattenspeelgoed.",
+      "voorbeelden": [
+        "Je koopt een paar keer kattenvoer en krijgt daarna bonnen voor kattenspeelgoed.",
+        "Je ontvangt na een bestelling voortdurend gelijkaardige aanbiedingen.",
+        "Een webshop toont je producten die bij je vorige aankoop passen.",
+        "Je loyaliteitskaart toont wat je gewoonlijk koopt."
+      ],
       "onthoud": "Je kassaticket vertelt veel.",
       "quiz": [
         {
@@ -283,9 +328,14 @@
     {
       "id": "power-of-habit-14",
       "kop": "Verpak nieuw in vertrouwd",
+      "uitleg": "Mensen houden van wat vertrouwd aanvoelt. Nieuwe dingen worden makkelijker aanvaard als ze lijken op iets bekends. Duhigg vertelt hoe een nieuw liedje op de radio tussen bekende nummers werd gezet, zodat luisteraars het niet meteen weg zapten. Je kan dit gebruiken om iets nieuws te introduceren. Verpak het in iets vertrouwds.",
       "kernzin": "Iets nieuws wordt makkelijker aanvaard tussen bekende dingen.",
-      "uitleg": "Mensen houden van wat vertrouwd aanvoelt. Duhigg vertelt hoe een nieuw liedje op de radio tussen bekende nummers werd gezet.",
-      "voorbeeld": "Je voegt een nieuwe groente toe aan een saus die iedereen al lust.",
+      "voorbeelden": [
+        "Je voegt een nieuwe groente toe aan een saus die iedereen al lust.",
+        "Je introduceert een nieuwe werkwijze met een bekende opbouw.",
+        "Je laat een nieuwe gewoonte aansluiten op een bestaande, zoals water drinken bij de koffie.",
+        "Je speelt een nieuw liedje voor tussen bekende nummers."
+      ],
       "onthoud": "Bekend maakt nieuw zachter.",
       "quiz": [
         {
@@ -304,9 +354,14 @@
     {
       "id": "power-of-habit-15",
       "kop": "Bewegingen groeien via banden",
+      "uitleg": "Bij de busboycot rond Rosa Parks hielpen haar vele banden. Duhigg laat zien dat bewegingen ontstaan door zwakke banden, vriendschap en gewoontes van sociale druk. Een beweging houdt vol als mensen nieuwe gewoontes aannemen en zelf verder doen. Netwerk en groepsdruk spelen daarbij een grote rol. Wie veel contacten heeft, kan veel mensen in beweging brengen.",
       "kernzin": "Sociale bewegingen leunen op vrienden én op losse kennissen.",
-      "uitleg": "Bij de busboycot rond Rosa Parks hielpen haar vele banden. Een beweging houdt vol als mensen nieuwe gewoontes aannemen en zelf verder doen.",
-      "voorbeeld": "Een buurtactie lukt omdat ook kennissen van de sportclub meedoen.",
+      "voorbeelden": [
+        "Een buurtactie lukt omdat ook kennissen van de sportclub meedoen.",
+        "Een ouderavond is vol omdat mensen elkaar meenemen.",
+        "Een school start een project omdat ouders met verschillende kringen helpen.",
+        "Je werft vrijwilligers via vrienden van vrienden."
+      ],
       "onthoud": "Zwakke banden zijn sterk.",
       "quiz": [
         {
@@ -325,9 +380,14 @@
     {
       "id": "power-of-habit-16",
       "kop": "Je blijft verantwoordelijk",
+      "uitleg": "Duhigg vindt dat wie zijn signalen en beloningen kan herkennen, ook de verantwoordelijkheid heeft om eraan te werken. 'Het is een gewoonte' is geen uitvlucht. Weten maakt kiezen mogelijk. Dat vraagt bewuste inspanning, maar het werkt. Je bent geen slachtoffer van je routines.",
       "kernzin": "Gewoontes zijn geen noodlot: ken je ze, dan kan je kiezen.",
-      "uitleg": "Duhigg vindt dat wie zijn signalen en beloningen kan herkennen, ook de verantwoordelijkheid heeft om eraan te werken. Dat vraagt bewuste inspanning.",
-      "voorbeeld": "'Ik snauw altijd als ik honger heb. Nu ik dat weet, eet ik op tijd.'",
+      "voorbeelden": [
+        "'Ik snauw altijd als ik honger heb. Nu ik dat weet, eet ik op tijd.'",
+        "Je merkt dat je altijd laat reageert op mails en plant vaste momenten in.",
+        "Je ziet dat je slechter slaapt na laat scrollen en stopt vroeger.",
+        "Je neemt je gewoonte van snel boos worden serieus en werkt eraan."
+      ],
       "onthoud": "Weten maakt kiezen mogelijk.",
       "quiz": [
         {
@@ -346,9 +406,14 @@
     {
       "id": "power-of-habit-17",
       "kop": "Test welke beloning je zoekt",
+      "uitleg": "Om te weten welke beloning een gewoonte aandrijft, kan je experimenteren. Vervang de beloning telkens door iets anders en noteer wat je daarna denkt of voelt. Na enkele dagen zie je welk verlangen de gewoonte stuurt. Soms wil je geen koek maar een babbel. Weten wat je echt zoekt, maakt het veranderen makkelijker.",
       "kernzin": "Probeer verschillende beloningen uit om te ontdekken wat je echt wil.",
-      "uitleg": "Vervang de beloning telkens door iets anders en noteer wat je daarna denkt of voelt. Zo zie je welk verlangen de gewoonte stuurt.",
-      "voorbeeld": "Om 15 uur neem je een koek. Test: een wandeling, een babbel, een appel. Wat stilt de drang?",
+      "voorbeelden": [
+        "Om 15 uur neem je een koek. Test: een wandeling, een babbel, een appel. Wat stilt de drang?",
+        "Je test drie dagen om na de lunch een korte wandeling te doen in plaats van te snoepen.",
+        "Je schrijft na elke drang vijf minuten later op of die nog aanwezig is.",
+        "Je ontdekt dat je eigenlijk een pauze wilde, geen eten."
+      ],
       "onthoud": "Experimenteer.",
       "quiz": [
         {
@@ -367,9 +432,14 @@
     {
       "id": "power-of-habit-18",
       "kop": "Vijf soorten signalen",
+      "uitleg": "Om het signaal te vinden, noteer je telkens als je de drang voelt vijf dingen: waar je bent, hoe laat het is, hoe je je voelt, wie er bij is en wat je net daarvoor deed. Na een paar dagen zie je een patroon. Dat patroon is je signaal. Pas daarna kan je gericht ingrijpen. Observeren komt voor veranderen.",
       "kernzin": "Een signaal is vaak een plek, tijd, gevoel, persoon of vorige handeling.",
-      "uitleg": "Noteer die vijf dingen telkens je de drang voelt. Na een paar dagen zie je een patroon.",
-      "voorbeeld": "Je merkt dat je altijd scrolt in de zetel, rond 21 uur, als je moe bent.",
+      "voorbeelden": [
+        "Je merkt dat je altijd scrolt in de zetel, rond 21 uur, als je moe bent.",
+        "Je ziet dat je altijd snoept na een vergadering, alleen op kantoor.",
+        "Je ontdekt dat je rookdrang er vooral is als je met collega's koffie drinkt.",
+        "Je noteert twee weken je dips en ziet dat ze altijd na de lunch komen."
+      ],
       "onthoud": "Waar, wanneer, hoe voel ik me, wie, wat ervoor.",
       "quiz": [
         {
@@ -388,9 +458,14 @@
     {
       "id": "power-of-habit-08",
       "kop": "Een goed verhaal, geen harde wetenschap",
+      "uitleg": "Duhigg is journalist, geen wetenschapper. Het boek leest als een reeks verhalen. Recensenten vinden de eerste helft het sterkst. Psycholoog Timothy Wilson vond het boeiend, maar zag niet altijd hoe je de voorbeelden in raad omzet. Zie het model als hulpmiddel, niet als wet. Toets het steeds aan je eigen ervaring.",
       "kernzin": "Het gewoontemodel is nuttig voor jezelf, maar minder bewezen voor bedrijven en samenlevingen.",
-      "uitleg": "Duhigg is journalist, geen wetenschapper. Recensenten vinden de eerste helft van het boek het sterkst. Psycholoog Timothy Wilson vond het boeiend, maar zag niet altijd hoe je de voorbeelden in raad omzet. Zie het model als hulpmiddel, niet als wet.",
-      "voorbeeld": "Je test drie weken een nieuwe routine en kijkt of ze voor jou werkt.",
+      "voorbeelden": [
+        "Je test drie weken een nieuwe routine en kijkt of ze voor jou werkt.",
+        "Je leest een verhaal uit het boek en vraagt je af wat jij ermee kan.",
+        "Je past de gewoonte-lus toe op één gewoonte en kijkt wat er gebeurt.",
+        "Je blijft kritisch bij grote beloftes over verandering."
+      ],
       "onthoud": "Gebruik het model, maar toets het aan je eigen ervaring.",
       "quiz": [
         {
@@ -407,6 +482,7 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-06",
-  "gecontroleerd": true
+  "gemaakt": "2026-12-10",
+  "gecontroleerd": true,
+  "controle": "De uitgebreide uitleg en de extra voorbeelden zijn later aangevuld uit algemene kennis en niet opnieuw tegen deze bronnen gecontroleerd."
 }

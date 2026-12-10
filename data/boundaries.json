@@ -22,9 +22,14 @@
     {
       "id": "boundaries-01",
       "kop": "Een grens toont wat van jou is",
+      "uitleg": "Een grens is een lijn die toont waar jij stopt en een ander begint. Daardoor weet je waarvoor jij verantwoordelijk bent: je eigen gevoelens, houding en gedrag. Zonder die lijn neem je gemakkelijk alles van anderen op je. Of je loopt over de grens van een ander. Grenzen zijn dus een vorm van duidelijkheid, geen vijandigheid. Ze geven jou en anderen houvast in een relatie.",
       "kernzin": "Een grens laat zien waar jij stopt en een ander begint.",
-      "uitleg": "Daardoor weet je waarvoor je verantwoordelijk bent: je eigen gevoelens, houding en gedrag. Zonder die lijn neem je gemakkelijk alles van anderen op je.",
-      "voorbeeld": "Een collega is slechtgezind. Je merkt het, maar zijn humeur is niet jouw taak.",
+      "voorbeelden": [
+        "Een collega is slechtgezind; je merkt het, maar zijn humeur is niet jouw taak.",
+        "Je zegt dat je geen tijd hebt voor een extra klus, zonder je schuldig te voelen.",
+        "Je beseft dat je de stemming van het hele gezin probeert te sturen.",
+        "Je vraagt je af: is dit mijn verantwoordelijkheid of de zijne?"
+      ],
       "onthoud": "Weet wat van jou is.",
       "quiz": [
         {
@@ -43,9 +48,14 @@
     {
       "id": "boundaries-02",
       "kop": "Verantwoordelijk voor, en tegenover",
+      "uitleg": "Je bent verantwoordelijk voor jezelf en tegenover anderen, maar niet voor alles wat anderen doen. Je kan zorgen voor iemand en steun bieden zonder hun keuzes over te nemen. Dat onderscheid voorkomt uitputting en verwijten. Wie alles overneemt, neemt ook hun groei weg. Wie niets doet, laat hen in de steek. De kunst is om te steunen zonder over te nemen.",
       "kernzin": "Je bent verantwoordelijk voor jezelf en tegenover anderen, niet voor alles wat anderen doen.",
-      "uitleg": "Je kan zorgen voor iemand en steun bieden zonder hun keuzes over te nemen. Dat onderscheid voorkomt uitputting en verwijten.",
-      "voorbeeld": "Je helpt een vriend met zijn administratie, maar hij belt zelf de bank.",
+      "voorbeelden": [
+        "Je helpt een vriend met zijn administratie, maar hij belt zelf de bank.",
+        "Je luistert naar een collega met stress, maar je neemt zijn taken niet over.",
+        "Je helpt je kind met huiswerk, maar je maakt het niet in zijn plaats.",
+        "Je biedt een lift aan, maar je regelt niet zijn hele agenda."
+      ],
       "onthoud": "Steunen is niet overnemen.",
       "quiz": [
         {
@@ -64,9 +74,14 @@
     {
       "id": "boundaries-03",
       "kop": "Rugzak en rotsblok",
+      "uitleg": "De auteurs gebruiken een beeld uit de Bijbel. Een rotsblok is een last die iemand niet alleen kan dragen, zoals een zware crisis. Dan help je. De gewone dagelijkse taken zijn ieders eigen rugzak. Wie die twee verwart, raakt overbelast of laat anderen niets leren. Onderscheid dus wat te zwaar is voor één persoon en wat bij het gewone leven hoort.",
       "kernzin": "Een rotsblok draag je samen. Je eigen rugzak draag je zelf.",
-      "uitleg": "Een zware crisis is een last die iemand niet alleen aankan: help dan. De gewone dagelijkse taken zijn ieders eigen rugzak. Wie die twee verwart, raakt overbelast of laat anderen niets leren.",
-      "voorbeeld": "Na een overlijden kook je voor de buur. Zijn gewone was doe je niet blijvend.",
+      "voorbeelden": [
+        "Na een overlijden kook je voor de buur.",
+        "Je doet zijn gewone was niet blijvend.",
+        "Je helpt een collega tijdelijk na een ongeval, maar neemt zijn werk niet permanent over.",
+        "Je steunt een vriend bij een scheiding, maar je betaalt zijn rekeningen niet voor altijd."
+      ],
       "onthoud": "Help bij het rotsblok, niet elke rugzak.",
       "quiz": [
         {
@@ -85,9 +100,14 @@
     {
       "id": "boundaries-04",
       "kop": "Een hek met een poort",
+      "uitleg": "Een grens is geen muur. Ze laat het goede binnen en houdt het schadelijke buiten. Een hek met een poort kan open en dicht. Wie alles buitensluit, mist steun en verbondenheid. Wie niets tegenhoudt, wordt overlopen. Daarom moet je kunnen kiezen wanneer je de poort opent.",
       "kernzin": "Grenzen zijn geen muren: ze laten het goede binnen en houden het schadelijke buiten.",
-      "uitleg": "Een goede grens kan open en dicht. Wie alles buitensluit, mist ook steun en verbondenheid. Wie niets tegenhoudt, wordt overlopen.",
-      "voorbeeld": "Je laat hulp van een collega toe, maar niet zijn kleinerende opmerkingen.",
+      "voorbeelden": [
+        "Je laat hulp van een collega toe, maar niet zijn kleinerende opmerkingen.",
+        "Je deelt iets persoonlijks met een vertrouwd vriend, niet met iedereen.",
+        "Je verwelkomt vriendelijke buren maar dringt geen mensen toe die je storen.",
+        "Je laat kritiek toe als ze respectvol is."
+      ],
       "onthoud": "Open waar het kan, dicht waar het moet.",
       "quiz": [
         {
@@ -106,9 +126,14 @@
     {
       "id": "boundaries-05",
       "kop": "'Nee' is de eerste grens",
+      "uitleg": "Het meest basale woord om een grens te trekken is nee. Wie nooit nee zegt, geeft anderen de regie over zijn tijd en energie. Een rustig en duidelijk nee is genoeg. Je hoeft er geen aanval van te maken en je moet niet altijd uitleggen waarom. Vriendelijk kan en duidelijk ook. Oefen met kleine neen's om te wennen.",
       "kernzin": "Het meest basale woord om een grens te trekken is nee.",
-      "uitleg": "Wie nooit nee zegt, geeft anderen de regie over zijn tijd en energie. Een rustig en duidelijk nee is genoeg: je hoeft er geen aanval van te maken.",
-      "voorbeeld": "'Nee, dit weekend lukt me niet.'",
+      "voorbeelden": [
+        "'Nee, dit weekend lukt me niet.'",
+        "'Nee, dat past niet bij mij.'",
+        "'Nee, ik wil daar liever niet over praten.'",
+        "'Nee, dat kan ik niet doen, maar ik kan je wel dit aanbieden.'"
+      ],
       "onthoud": "Een kort, rustig nee mag.",
       "quiz": [
         {
@@ -127,9 +152,14 @@
     {
       "id": "boundaries-06",
       "kop": "Zeg waar je staat",
+      "uitleg": "Anderen kunnen je grenzen pas respecteren als je ze uitspreekt. Met woorden toon je wat je wil, voelt en niet aanvaardt. Wie zwijgt en verwacht dat de ander het raadt, blijft teleurgesteld. Spreek rustig en concreet. Zeg wat je wel en niet kan doen. Zo voorkom je misverstanden.",
       "kernzin": "Anderen kunnen je grenzen pas respecteren als je ze uitspreekt.",
-      "uitleg": "Met woorden toon je wat je wil, voelt en niet aanvaardt. Wie zwijgt en verwacht dat de ander het raadt, blijft teleurgesteld.",
-      "voorbeeld": "'Ik antwoord na 18 uur niet meer op werkberichten.'",
+      "voorbeelden": [
+        "'Ik antwoord na 18 uur niet meer op werkberichten.'",
+        "'Ik heb tijd nodig om na te denken voor ik antwoord.'",
+        "'Als je zo tegen me praat, stop ik het gesprek.'",
+        "'Ik kom graag, maar ik blijf maar tot tien uur.'"
+      ],
       "onthoud": "Spreek je grens uit.",
       "quiz": [
         {
@@ -148,9 +178,14 @@
     {
       "id": "boundaries-07",
       "kop": "Wat je zaait, oogst je",
+      "uitleg": "De auteurs noemen dit de wet van zaaien en oogsten: gedrag heeft gevolgen. Als jij telkens de gevolgen opvangt, voelt de ander geen reden om te veranderen. Wie die gevolgen wegneemt, ontneemt de ander een les. Dat geldt voor kinderen en volwassenen. Laat gevolgen dus hun werk doen, waar het veilig is. Dat is geen straf, maar respect voor hun verantwoordelijkheid.",
       "kernzin": "Gedrag heeft gevolgen. Wie die steeds wegneemt, ontneemt de ander een les.",
-      "uitleg": "De auteurs noemen dit de wet van zaaien en oogsten: oorzaak en gevolg. Als jij telkens de gevolgen opvangt, voelt de ander geen reden om te veranderen.",
-      "voorbeeld": "Je zoon vergeet zijn turnzak. Je brengt die niet elke keer na.",
+      "voorbeelden": [
+        "Je zoon vergeet zijn turnzak. Je brengt die niet elke keer na.",
+        "Een collega komt steeds te laat; je dekt hem niet telkens.",
+        "Een volwassen huisgenoot vergeet de afwas; je doet hem niet telkens voor hem.",
+        "Een vriend geeft zijn geld uit voor de maand om is; je leent hem niet steeds."
+      ],
       "onthoud": "Laat gevolgen hun werk doen, waar het veilig is.",
       "quiz": [
         {
@@ -169,9 +204,14 @@
     {
       "id": "boundaries-08",
       "kop": "Neem zelf het initiatief",
+      "uitleg": "Wacht niet passief af: een grens stellen vraagt dat jij zelf iets onderneemt. Zeg vooraf en rustig wat je nodig hebt, in plaats van te zwijgen tot je ontploft. Dat is voor beide kanten eerlijker. Het is makkelijker om bij een klein ongemak iets te zeggen dan bij een grote ruzie. Wie handelt voor de emmer overloopt, behoudt de controle. Zo blijft de relatie gezond.",
       "kernzin": "Wacht niet passief af: een grens stellen vraagt dat jij zelf iets onderneemt.",
-      "uitleg": "Zeg vooraf en rustig wat je nodig hebt, in plaats van te zwijgen tot je ontploft. Dat is voor beide kanten eerlijker.",
-      "voorbeeld": "Voor het drukke rapportenmoment spreek je af wie wat doet.",
+      "voorbeelden": [
+        "Voor het drukke rapportenmoment spreek je af wie wat doet.",
+        "Je zegt vooraf dat je op zaterdag niet beschikbaar bent.",
+        "Je bespreekt een probleem met een collega nog vóór het escaleert.",
+        "Je spreekt af hoeveel tijd je aan een vriend kan besteden."
+      ],
       "onthoud": "Handel voor de emmer overloopt.",
       "quiz": [
         {
@@ -190,9 +230,14 @@
     {
       "id": "boundaries-09",
       "kop": "Je macht stopt bij jezelf",
+      "uitleg": "Je hebt zeggenschap over je eigen reacties, niet over wie een ander is. Wie een ander probeert te veranderen, raakt uitgeput. Richt je op wat jij zelf kan doen. Dat is de wet van de macht. Je kan niemand dwingen te veranderen, maar je kan beslissen hoe jij reageert. Daar zit je echte kracht.",
       "kernzin": "Je hebt zeggenschap over je eigen reacties, niet over wie een ander is.",
-      "uitleg": "Wie een ander probeert te veranderen, raakt uitgeput. Richt je op wat jij zelf kan doen.",
-      "voorbeeld": "Je kan een vriend niet dwingen op tijd te komen. Je kan wel beslissen niet langer dan een kwartier te wachten.",
+      "voorbeelden": [
+        "Je kan een vriend niet dwingen op tijd te komen. Je kan wel beslissen niet langer dan een kwartier te wachten.",
+        "Je kan je partner niet veranderen, maar wel je eigen gedrag.",
+        "Je kan een collega niet dwingen vriendelijk te zijn, maar je kan afstand nemen.",
+        "Je past je eigen planning aan in plaats van te klagen."
+      ],
       "onthoud": "Stuur wat van jou is.",
       "quiz": [
         {
@@ -211,9 +256,14 @@
     {
       "id": "boundaries-10",
       "kop": "Respecteer ook hun grenzen",
+      "uitleg": "Wil je dat anderen jouw grens respecteren, respecteer dan die van hen. Dat betekent ook een nee van iemand anders aanvaarden zonder te straffen of te mokken. Wie zelf geen nee verdraagt, kan moeilijk eisen dat anderen de zijne honoreren. Respect werkt in twee richtingen. Vraag dus echt, en laat de ander vrij om te weigeren. Zo ontstaat vertrouwen.",
       "kernzin": "Wil je dat anderen jouw grens respecteren, respecteer dan die van hen.",
-      "uitleg": "Dat betekent ook een 'nee' van iemand anders aanvaarden zonder te straffen of te mokken.",
-      "voorbeeld": "Een collega wil niet ruilen van dienst. Je aanvaardt dat zonder verwijten.",
+      "voorbeelden": [
+        "Een collega wil niet ruilen van dienst; je aanvaardt dat zonder verwijten.",
+        "Je vriend wil dit weekend niet afspreken; je mokt niet.",
+        "Je kind zegt nee tegen een knuffel; je respecteert dat.",
+        "Je vraagt iemand om hulp en aanvaardt een nee zonder ruzie."
+      ],
       "onthoud": "Een nee geldt in twee richtingen.",
       "quiz": [
         {
@@ -232,9 +282,14 @@
     {
       "id": "boundaries-11",
       "kop": "Vrij om nee, dus vrij ja",
+      "uitleg": "Een ja is pas echt als je ook nee had kunnen zeggen. Help je uit angst of om in de gunst te blijven, dan groeit er vaak wrok. De auteurs willen dat geven uit liefde komt, niet uit dwang. Vraag jezelf af waarom je ja zegt. Wie vrij kiest, geeft met plezier. Wie gedwongen geeft, verliest energie.",
       "kernzin": "Een ja is pas echt als je ook nee had kunnen zeggen.",
-      "uitleg": "Help je uit angst of om in de gunst te blijven, dan groeit er vaak wrok. De auteurs willen dat geven uit liefde komt.",
-      "voorbeeld": "Je helpt verhuizen omdat je wil, niet omdat je bang bent dat men boos wordt.",
+      "voorbeelden": [
+        "Je helpt verhuizen omdat je wil, niet omdat je bang bent dat men boos wordt.",
+        "Je zegt ja tegen een uitnodiging omdat je zin hebt.",
+        "Je geeft een gift zonder dat iemand het verwacht.",
+        "Je merkt dat je vooral ja zegt om conflicten te vermijden."
+      ],
       "onthoud": "Geef vrij, niet uit angst.",
       "quiz": [
         {
@@ -253,9 +308,14 @@
     {
       "id": "boundaries-12",
       "kop": "Pijn is niet altijd schade",
+      "uitleg": "Een grens kan iemand teleurstellen zonder die persoon te schaden. Pijn is niet altijd schade. Weeg eerlijk af wat je veroorzaakt. Ongemak hoort soms bij iets dat wel goed is. Een kind dat boos is omdat de tablet uit moet, is even teleurgesteld maar niet beschadigd. Wie dit onderscheid niet maakt, blijft grenzen vermijden.",
       "kernzin": "Een grens kan iemand teleurstellen zonder die persoon te schaden.",
-      "uitleg": "Weeg de pijn die je veroorzaakt eerlijk af. Ongemak hoort soms bij iets dat wel goed is.",
-      "voorbeeld": "Je kind is boos omdat de tablet uit moet. Dat doet even pijn, maar schaadt niet.",
+      "voorbeelden": [
+        "Je kind is boos omdat de tablet uit moet. Dat doet even pijn, maar schaadt niet.",
+        "Een vriend is teleurgesteld dat je niet meegaat; dat is niet erg.",
+        "Een collega vindt het lastig dat je nee zegt; dat is begrijpelijk.",
+        "Je merkt dat je schuldgevoel groter is dan de werkelijke schade."
+      ],
       "onthoud": "Teleurstelling mag.",
       "quiz": [
         {
@@ -274,9 +334,14 @@
     {
       "id": "boundaries-13",
       "kop": "Handel voor de wrok ontploft",
+      "uitleg": "Pak een probleem aan vanuit je waarden voor je uitbarst. Wie lang slikt, reageert later vaak fel. Zeg tijdig en rustig wat je nodig hebt. Dat is proactief omgaan met grenzen. Het voorkomt dat je wrok opbouwt. En het geeft de ander de kans om bij te sturen.",
       "kernzin": "Pak een probleem aan vanuit je waarden voor je uitbarst.",
-      "uitleg": "Wie lang slikt, reageert later vaak fel. Zeg tijdig en rustig wat je nodig hebt.",
-      "voorbeeld": "Na de tweede keer zeg je al dat je 's avonds geen werkberichten leest.",
+      "voorbeelden": [
+        "Na de tweede keer zeg je al dat je 's avonds geen werkberichten leest.",
+        "Je bespreekt een irritatie meteen, niet na maanden.",
+        "Je zegt tijdig dat een taak te veel wordt.",
+        "Je spreekt een patroon aan voor het uit de hand loopt."
+      ],
       "onthoud": "Spreek op tijd.",
       "quiz": [
         {
@@ -295,9 +360,14 @@
     {
       "id": "boundaries-14",
       "kop": "Jaloezie houdt je vast",
+      "uitleg": "Staren naar wat een ander heeft, brengt je niet bij wat jij wil. Jaloezie richt je aandacht buiten je eigen tuin. De auteurs raden aan te kijken naar wat jij zelf kan doen. Dat is de wet van de jaloezie: richt je op je eigen groei in plaats van op wat anderen bezitten. Zo wordt benijden een signaal van wat je graag zelf zou willen.",
       "kernzin": "Staren naar wat een ander heeft, brengt je niet bij wat jij wil.",
-      "uitleg": "Jaloezie richt je aandacht buiten je eigen tuin. Vraag je liever af wat jij zelf kan doen.",
-      "voorbeeld": "Je benijdt iemands conditie. Je plant zelf drie wandelingen per week.",
+      "voorbeelden": [
+        "Je benijdt iemands conditie. Je plant zelf drie wandelingen per week.",
+        "Je ziet een collega promotie maken en vraagt wat jij kan leren.",
+        "Je benijdt een vriend zijn huis; je maakt een eigen spaarplan.",
+        "Je merkt je jaloezie op en vertaalt ze naar een eigen doel."
+      ],
       "onthoud": "Kijk naar je eigen tuin.",
       "quiz": [
         {
@@ -314,6 +384,7 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-07",
-  "gecontroleerd": true
+  "gemaakt": "2026-12-10",
+  "gecontroleerd": true,
+  "controle": "De uitgebreide uitleg en de extra voorbeelden zijn later aangevuld uit algemene kennis en niet opnieuw tegen deze bronnen gecontroleerd."
 }

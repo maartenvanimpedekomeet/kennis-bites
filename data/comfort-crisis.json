@@ -20,9 +20,14 @@
     {
       "id": "comfort-crisis-01",
       "kop": "Te veel comfort maakt ons ziek",
+      "uitleg": "Easter vergelijkt ons leven met dat van onze voorouders. Zij moesten bewegen, af en toe honger verdragen en veel buiten zijn. Dat is vandaag bijna verdwenen. Hij ziet een verband met de stijging van ziektes zoals diabetes, obesitas, angst en depressie. Gemak lost veel problemen op, maar het neemt ook uitdagingen weg die ons gezond hielden. Daarom pleit hij voor een beetje bewust ongemak in het dagelijks leven.",
       "kernzin": "Gemak lost veel problemen op, maar het neemt ook de uitdagingen weg die ons gezond hielden.",
-      "uitleg": "Onze voorouders moesten bewegen, honger verdragen en veel buiten zijn. Dat is bijna verdwenen. Easter ziet daar een verband met de stijging van ziektes zoals diabetes, obesitas, angst en depressie.",
-      "voorbeeld": "Je zit de hele dag, eet altijd binnen handbereik en scrolt als je je verveelt. Niets daarvan voelt moeilijk.",
+      "voorbeelden": [
+        "Je zit de hele dag en neemt altijd de lift.",
+        "Je laat elke avond eten leveren in plaats van te koken.",
+        "Je scrolt zodra je je verveelt.",
+        "Je voelt je futloos, maar alles in je dag is comfortabel georganiseerd."
+      ],
       "onthoud": "Een beetje ongemak hoort bij een gezond leven.",
       "quiz": [
         {
@@ -41,9 +46,14 @@
     {
       "id": "comfort-crisis-02",
       "kop": "Ons lichaam past niet bij nu",
+      "uitleg": "Onze lichamen zijn gebouwd voor een leven van duizenden jaren geleden. Wetenschappers noemen het verschil met nu een evolutionaire mismatch. Dat is een eigenschap die vroeger hielp, maar nu niet meer past. Onze stressreactie hielp bij vechten of vluchten. Bij een toets of presentatie helpt ze niet. Als ze lang aanhoudt, maakt ze ons ziek.",
       "kernzin": "Ons lichaam is gebouwd voor een leven van duizenden jaren geleden, niet voor het moderne leven.",
-      "uitleg": "Wetenschappers noemen dit een evolutionaire mismatch: een eigenschap die vroeger hielp, maar nu niet meer past. Onze stressreactie hielp om te vechten of te vluchten. Bij een toets helpt ze niet. Als ze lang aanhoudt, maakt ze ziek.",
-      "voorbeeld": "Je hart bonkt voor een spreekbeurt, alsof er een leeuw voor je staat.",
+      "voorbeelden": [
+        "Je hart bonkt voor een spreekbeurt, alsof er een leeuw voor je staat.",
+        "Je lichaam wil suiker en vet opslaan, terwijl eten altijd beschikbaar is.",
+        "Je voelt stress bij een volle inbox, maar er is niets om voor te vluchten.",
+        "Je zit de hele dag stil terwijl je lichaam gemaakt is om te bewegen."
+      ],
       "onthoud": "Wat vroeger hielp, kan nu schaden.",
       "quiz": [
         {
@@ -62,9 +72,14 @@
     {
       "id": "comfort-crisis-03",
       "kop": "De stad kost ons rust",
+      "uitleg": "Mensen leefden lang in groepen van ongeveer 150, het getal van Dunbar. In een stad zien we dagelijks veel onbekenden. Ons brein reageert daarop alsof het mogelijk gevaar is. Harde geluiden wijzen in de natuur meestal op dreiging. Daarom spant ons lichaam zich aan, ook als er niets aan de hand is. Dat kost energie, zonder dat we het goed merken.",
       "kernzin": "Drukte en lawaai in de stad stressen ons, omdat ons brein ze als dreiging leest.",
-      "uitleg": "Mensen leefden lang in groepen van ongeveer 150, het getal van Dunbar. In een stad zien we veel onbekenden. Harde geluiden in de natuur wijzen meestal op gevaar. Daarom spant ons lichaam zich aan, ook als er niets aan de hand is.",
-      "voorbeeld": "Na een dag in een drukke winkelstraat ben je moe, ook al deed je weinig.",
+      "voorbeelden": [
+        "Na een dag in een drukke winkelstraat ben je moe, ook al deed je weinig.",
+        "Je voelt je rustiger na een wandeling in een stille straat.",
+        "Je schrikt van een toeter, ook al is er geen gevaar.",
+        "Je merkt dat je beter slaapt na een weekend op het platteland."
+      ],
       "onthoud": "Drukte en lawaai belasten je, ook als je het niet merkt.",
       "quiz": [
         {
@@ -82,10 +97,15 @@
     },
     {
       "id": "comfort-crisis-04",
-      "kop": "Natuur werkt tegen stress",
-      "kernzin": "Al vijftien minuten in de natuur verlaagt gevoelens van angst, somberheid en boosheid.",
-      "uitleg": "Easter geeft een ritme. Elke week minstens drie pauzes van twintig minuten, zelfs in een stadspark. Elke maand vijf uur op het platteland. Elk jaar drie dagen in wilde natuur, zonder gsm-bereik.",
-      "voorbeeld": "Je eet je boterham op een bank in het park, niet aan je bureau.",
+      "kop": "Plan natuur in: 20, 5 en 3",
+      "uitleg": "Al vijftien minuten in de natuur kan gevoelens van angst, somberheid en boosheid verlagen. Easter geeft een eenvoudig ritme. Elke week minstens drie pauzes van twintig minuten, zelfs in een stadspark. Elke maand vijf uur op het platteland. Elk jaar drie dagen in wilde natuur, zonder gsm-bereik. Zo plan je natuur in kleine en grote stukken.",
+      "kernzin": "Drie keer 20 minuten per week, vijf uur per maand en drie dagen per jaar: plan natuur bewust in.",
+      "voorbeelden": [
+        "Je eet je boterham op een bank in het park, niet aan je bureau.",
+        "Je wandelt op maandag, woensdag en vrijdag twintig minuten in het park.",
+        "Je plant elke maand een halve dag in het bos.",
+        "Je boekt jaarlijks drie dagen in een gebied zonder bereik."
+      ],
       "onthoud": "Plan natuur in, in kleine en grote stukken.",
       "quiz": [
         {
@@ -109,15 +129,31 @@
           ],
           "juist": 0,
           "feedback": "Easter stelt één trip per jaar voor. Na enkele dagen kan je brein ontspannen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vaak raadt het schema 20 minuten natuur aan?",
+          "opties": [
+            "Drie keer per week.",
+            "Eén keer per maand.",
+            "Eén keer per jaar."
+          ],
+          "juist": 0,
+          "feedback": "Daarnaast vijf uur per maand en drie dagen per jaar."
         }
       ]
     },
     {
       "id": "comfort-crisis-05",
-      "kop": "Kies een uitdaging die echt moeilijk is",
-      "kernzin": "Een uitdaging met ongeveer 50% kans op slagen maakt je sterker en zelfzekerder.",
-      "uitleg": "Falen is vandaag zelden gevaarlijk, maar ons brein is nog altijd bang ervoor. Kies iets moeilijks, maar niet levensgevaarlijk, op jouw niveau. Deel het niet op sociale media, want dan gaat het over aandacht.",
-      "voorbeeld": "Je schrijft je in voor een tocht van 30 km, terwijl je nu hooguit 15 km stapt.",
+      "kop": "Kies een echt moeilijke uitdaging, voor jezelf",
+      "uitleg": "Easter vertelt over een uitdaging die je misogi noemt: iets dat zo moeilijk is dat je maar ongeveer 50% kans hebt om te slagen. Falen is vandaag zelden gevaarlijk, maar ons brein is er nog altijd bang voor. Door iets moeilijks te doen, ontdek je dat je meer aankan dan je dacht. Kies een uitdaging die voor jou zwaar is, niet voor iemand anders, en zonder levensgevaar. Deel het niet op sociale media, want dan gaat het over aandacht. De uitdaging is er voor jou.",
+      "kernzin": "Een veilige uitdaging met ongeveer 50% slaagkans maakt je sterker, en je doet ze voor jezelf, niet voor likes.",
+      "voorbeelden": [
+        "Je schrijft je in voor een tocht van 30 km, terwijl je nu hooguit 15 km stapt.",
+        "Je wandelt voor het eerst 25 kilometer en zet er niets van online.",
+        "Je kiest een uitdaging waarvan je niet zeker bent dat je ze haalt.",
+        "Je vraagt een ervaren vriend mee voor de veiligheid, maar niet voor het publiek."
+      ],
       "onthoud": "Zoek een uitdaging waarbij slagen niet zeker is.",
       "quiz": [
         {
@@ -141,27 +177,43 @@
           ],
           "juist": 0,
           "feedback": "Delen verschuift de aandacht naar likes. De uitdaging zelf telt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Easter aan bij je uitdaging?",
+          "opties": [
+            "Ze niet op sociale media zetten.",
+            "Zo veel mogelijk volgers uitnodigen.",
+            "Het gevaarlijkste kiezen."
+          ],
+          "juist": 0,
+          "feedback": "Zo blijft het eerlijk tegenover jezelf."
         }
       ]
     },
     {
       "id": "comfort-crisis-06",
-      "kop": "Beweeg zoals je voorouders",
-      "kernzin": "Mensen zijn gebouwd om ver te stappen, te lopen en zware spullen te dragen.",
-      "uitleg": "De Hadza in Tanzania leven zoals vroege jagers-verzamelaars en bewegen veel meer dan de meeste Amerikanen. Easter raadt rucken aan: met een zware rugzak ver stappen. Zo train je kracht en uithouding tegelijk.",
-      "voorbeeld": "Je vult een rugzak met flessen water en stapt een uur door het bos.",
+      "kop": "Beweeg zoals je voorouders: stappen met gewicht",
+      "uitleg": "Mensen zijn gebouwd om ver te stappen, te lopen en zware spullen te dragen. De Hadza in Tanzania leven zoals vroege jagers-verzamelaars en bewegen veel meer dan de meeste Amerikanen. Easter raadt rucken aan: met een zware rugzak ver stappen. Zo train je kracht en uithouding tegelijk. Begin licht en bouw rustig op, zeker bij rug- of gewrichtsklachten.",
+      "kernzin": "Stappen met een belaste rugzak (rucken) is natuurlijke training, als je rustig opbouwt.",
+      "voorbeelden": [
+        "Je vult een rugzak met flessen water en stapt een uur door het bos.",
+        "Je wandelt een half uur met een paar flessen water in je rugzak.",
+        "Je draagt je boodschappen te voet naar huis in plaats van met de auto.",
+        "Je verhoogt het gewicht in je rugzak elke week een beetje."
+      ],
       "onthoud": "Stappen en dragen is natuurlijke training.",
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is rucken?",
           "opties": [
-            "Gewichten heffen in een fitnesszaal.",
-            "Met een zware rugzak ver stappen.",
-            "Heel snel sprinten."
+            "Wandelen met een belaste rugzak.",
+            "Sprinten zonder gewicht.",
+            "Zittend gewichten heffen."
           ],
-          "juist": 1,
-          "feedback": "Rucken is stappen met een belaste rugzak. Dat past bij wat ons lichaam van nature doet."
+          "juist": 0,
+          "feedback": "Eenvoudig en dicht bij hoe mensen altijd bewogen."
         },
         {
           "type": "meerkeuze",
@@ -179,9 +231,14 @@
     {
       "id": "comfort-crisis-07",
       "kop": "Leer honger verdragen",
+      "uitleg": "Vroeger aten mensen één of twee keer per dag en verdroegen ze soms honger. Nu zijn we omringd door eten dat sterk prikkelt. Easter raadt aan echte honger van trek te onderscheiden. Trek komt vaak door verveling, gewoonte of stress, niet door een leeg lichaam. Af en toe lichtjes vasten of uitstellen helpt om dat verschil te voelen. Het gaat om bewustzijn, niet om jezelf te straffen.",
       "kernzin": "Niet elk hongergevoel hoeft meteen gestild te worden. Eet pas bij echte honger.",
-      "uitleg": "Vroeger aten mensen één of twee keer per dag en verdroegen ze honger. Nu zijn we omringd door eten dat sterk prikkelt. Easter raadt aan om echte honger van trek te onderscheiden en af en toe te vasten.",
-      "voorbeeld": "Je pakt een koekje omdat het er ligt, niet omdat je honger hebt.",
+      "voorbeelden": [
+        "Je pakt een koekje omdat het er ligt, niet omdat je honger hebt.",
+        "Je drinkt eerst een glas water voor je iets eet.",
+        "Je wacht tien minuten en kijkt of de trek nog blijft.",
+        "Je eet pas als je maag echt leeg voelt."
+      ],
       "onthoud": "Vraag je af: heb ik honger of heb ik trek?",
       "quiz": [
         {
@@ -200,9 +257,14 @@
     {
       "id": "comfort-crisis-08",
       "kop": "Durf je te vervelen",
+      "uitleg": "Onze gsm vult elke lege minuut. Easter zegt dat het goed is om je gedachten ook naar lastige plekken te laten gaan. Wie zich verveelt en alleen is met zijn gedachten, komt dichter bij zichzelf. Dat helpt voor creativiteit en geluk. Een goed begin is naar bomen kijken in plaats van naar een scherm. Een lege minuut hoeft niet gevuld te worden.",
       "kernzin": "Wie zich laat vervelen en alleen is met zijn gedachten, komt dichter bij zichzelf.",
-      "uitleg": "Onze gsm vult elke lege minuut. Easter zegt dat het goed is om je gedachten ook naar lastige plekken te laten gaan. Dat helpt voor creativiteit en geluk. Een goed begin is naar bomen kijken in plaats van naar een scherm.",
-      "voorbeeld": "Je wacht op de bus en laat je gsm in je zak.",
+      "voorbeelden": [
+        "Je wacht op de bus en laat je gsm in je zak.",
+        "Je kijkt uit het raam tijdens een treinrit.",
+        "Je laat je gedachten dwalen tijdens het afwassen.",
+        "Je wacht in de wachtrij zonder te scrollen."
+      ],
       "onthoud": "Een lege minuut hoeft niet gevuld te worden.",
       "quiz": [
         {
@@ -219,53 +281,16 @@
       ]
     },
     {
-      "id": "comfort-crisis-09",
-      "kop": "Draag iets zwaars mee",
-      "kernzin": "Easter raadt rucken aan: stappen met een belaste rugzak.",
-      "uitleg": "Onze voorouders droegen vaak spullen en voedsel over lange afstanden. Begin licht en bouw rustig op, zeker bij rug- of gewrichtsklachten.",
-      "voorbeeld": "Je wandelt een half uur met een paar flessen water in je rugzak.",
-      "onthoud": "Stappen met gewicht.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat is rucken?",
-          "opties": [
-            "Wandelen met een belaste rugzak.",
-            "Sprinten zonder gewicht.",
-            "Zittend gewichten heffen."
-          ],
-          "juist": 0,
-          "feedback": "Eenvoudig en dicht bij hoe mensen altijd bewogen."
-        }
-      ]
-    },
-    {
-      "id": "comfort-crisis-10",
-      "kop": "Plan je natuur: 20, 5, 3",
-      "kernzin": "Drie keer 20 minuten per week, vijf uur per maand, drie dagen per jaar.",
-      "uitleg": "Wekelijks korte natuurpauzes, maandelijks wat langer in landelijke natuur en jaarlijks drie dagen in ruige natuur met weinig of geen gsm-bereik.",
-      "voorbeeld": "Maandag, woensdag en vrijdag een parkwandeling van 20 minuten.",
-      "onthoud": "Zet natuur in je agenda.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Hoe vaak raadt het schema 20 minuten natuur aan?",
-          "opties": [
-            "Drie keer per week.",
-            "Eén keer per maand.",
-            "Eén keer per jaar."
-          ],
-          "juist": 0,
-          "feedback": "Daarnaast vijf uur per maand en drie dagen per jaar."
-        }
-      ]
-    },
-    {
       "id": "comfort-crisis-11",
       "kop": "Zoek de stilte op",
+      "uitleg": "Echte stilte is zeldzaam geworden. Easter ziet alleen zijn in de natuur als een kans om tot rust te komen. Zonder muziek, melding of gesprek zakt de drukte in je hoofd. Dat voelt eerst vreemd en soms ongemakkelijk. Na een tijd wordt het rustgevend. Stilte is een vaardigheid die je kan oefenen.",
       "kernzin": "Alleen in de natuur kan de drukte in je hoofd zakken.",
-      "uitleg": "Echte stilte is zeldzaam geworden. Easter ziet alleen zijn in de natuur als een kans om tot rust te komen.",
-      "voorbeeld": "Je gaat vroeg op een bank in het bos zitten zonder oortjes.",
+      "voorbeelden": [
+        "Je gaat vroeg op een bank in het bos zitten zonder oortjes.",
+        "Je wandelt een kwartier zonder muziek of podcast.",
+        "Je zit bij zonsondergang zonder je telefoon.",
+        "Je zet een uur alle geluid uit thuis."
+      ],
       "onthoud": "Stilte is een oefening.",
       "quiz": [
         {
@@ -284,9 +309,14 @@
     {
       "id": "comfort-crisis-12",
       "kop": "Mislukken is minder erg",
+      "uitleg": "Vroeger kon een mislukking levensgevaarlijk zijn. Daarom is ons brein erg bang voor falen. Vandaag zijn de gevolgen meestal veel kleiner, al voelt het niet zo. Die angst houdt ons vaak tegen om iets nieuws te proberen. Door het toch te doen, leer je dat het meevalt. Zo wordt de grens van wat je durft, langzaam groter.",
       "kernzin": "Onze angst om te falen is vaak groter dan het echte gevaar.",
-      "uitleg": "Vroeger kon een mislukking levensgevaarlijk zijn. Vandaag zijn de gevolgen meestal veel kleiner, al voelt het niet zo.",
-      "voorbeeld": "Je durft niet naar een danles uit schrik te klungelen, terwijl er weinig kan gebeuren.",
+      "voorbeelden": [
+        "Je durft niet naar een danles uit schrik te klungelen, terwijl er weinig kan gebeuren.",
+        "Je meldt je niet aan voor een toneelgroep uit angst voor een fout.",
+        "Je stelt een sollicitatie uit uit schrik voor een nee.",
+        "Je probeert toch iets nieuws en merkt dat niemand het erg vindt."
+      ],
       "onthoud": "Het voelt groter dan het is.",
       "quiz": [
         {
@@ -303,32 +333,16 @@
       ]
     },
     {
-      "id": "comfort-crisis-13",
-      "kop": "Doe het niet voor likes",
-      "kernzin": "Kies een zware uitdaging op jouw maat, zonder dodelijk risico, en pronk er niet mee.",
-      "uitleg": "De uitdaging is er voor jou. Wat voor iemand anders makkelijk is, kan voor jou precies zwaar genoeg zijn.",
-      "voorbeeld": "Je wandelt voor het eerst 25 kilometer en zet er niets van online.",
-      "onthoud": "Voor jezelf, veilig, niet voor publiek.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat raadt Easter aan bij je uitdaging?",
-          "opties": [
-            "Ze niet op sociale media zetten.",
-            "Zo veel mogelijk volgers uitnodigen.",
-            "Het gevaarlijkste kiezen."
-          ],
-          "juist": 0,
-          "feedback": "Zo blijft het eerlijk tegenover jezelf."
-        }
-      ]
-    },
-    {
       "id": "comfort-crisis-14",
       "kop": "Denk eens aan je einde",
+      "uitleg": "Aan de dood denken klinkt zwaar, maar Easter ziet er een nut in. Wie doet alsof alles eeuwig duurt, stelt belangrijke dingen uit. Bewust nadenken over je einde kan helpen kiezen wat telt. Het kan je ook dankbaarder maken voor wat je nu hebt. Word je er angstig of somber van, praat er dan met iemand over. Het gaat niet om morbide denken, maar om prioriteiten stellen.",
       "kernzin": "Aan de dood denken kan je helpen kiezen wat telt en dankbaarder maken.",
-      "uitleg": "Wie doet alsof alles eeuwig duurt, stelt belangrijke dingen uit. Word je er angstig of somber van, praat er dan met iemand over.",
-      "voorbeeld": "Je belt vandaag je grootvader in plaats van 'ooit eens'.",
+      "voorbeelden": [
+        "Je belt vandaag je grootvader in plaats van 'ooit eens'.",
+        "Je plant die reis waar je al jaren over praat.",
+        "Je zegt tegen iemand wat je voor hem voelt.",
+        "Je laat een ruzie los omdat de tijd beperkt is."
+      ],
       "onthoud": "Het is eindig, dus kies.",
       "quiz": [
         {
@@ -347,9 +361,14 @@
     {
       "id": "comfort-crisis-15",
       "kop": "Stress is geen honger",
+      "uitleg": "Onder stress grijpen we vaak naar eten voor een snel goed gevoel. Easter zegt dat je dan eerst moet voelen wat je echt nodig hebt. Vraag je af of je maag leeg is of je hoofd vol. Beweging is een van de alternatieven die hij noemt. Een korte wandeling kan de spanning verminderen zonder dat je iets hoeft te eten. Zo doorbreek je de koppeling tussen stress en snacken.",
       "kernzin": "Onder stress grijpen we vaak naar eten voor een snel goed gevoel.",
-      "uitleg": "Vraag je af of je maag leeg is of je hoofd vol. Beweging is dan een van de alternatieven die Easter noemt.",
-      "voorbeeld": "Na een lastig telefoontje wandel je vijf minuten voor je de koekjesdoos opent.",
+      "voorbeelden": [
+        "Na een lastig telefoontje wandel je vijf minuten voor je de koekjesdoos opent.",
+        "Je merkt dat je snackt vlak voor een deadline.",
+        "Je doet enkele rekoefeningen in plaats van te eten.",
+        "Je schrijft op wat je werkelijk voelt voor je naar de keuken gaat."
+      ],
       "onthoud": "Eerst voelen wat je nodig hebt.",
       "quiz": [
         {
@@ -366,6 +385,7 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-06",
-  "gecontroleerd": true
+  "gemaakt": "2026-12-10",
+  "gecontroleerd": true,
+  "controle": "De uitgebreide uitleg en de extra voorbeelden zijn later aangevuld uit algemene kennis en niet opnieuw tegen deze bronnen gecontroleerd."
 }

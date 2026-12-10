@@ -170,7 +170,7 @@ export async function toonBoek(app, id) {
     <details class="bronnen">
       <summary>Bronnen</summary>
       ${bronnen
-        ? `<p>De ideeën zijn in eigen woorden geschreven op basis van deze pagina's. Ze zijn gecontroleerd tegen die bronnen, niet tegen het boek zelf.</p>
+        ? `<p>De ideeën zijn in eigen woorden geschreven op basis van deze pagina's. Ze zijn gecontroleerd tegen die bronnen, niet tegen het boek zelf.${boek.controle ? " " + veilig(boek.controle) : ""}</p>
       <ul>${bronnen}</ul>`
         : `<p>${veilig(boek.controle ?? "Niet gecontroleerd tegen bronnen.")} Lees het boek zelf voor de volledige uitleg.</p>`}
     </details>`;

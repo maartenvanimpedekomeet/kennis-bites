@@ -19,9 +19,14 @@
     {
       "id": "how-to-win-friends-01",
       "kop": "Kritiek maakt mensen defensief",
+      "uitleg": "Carnegie raadt aan om te bedenken waarom iemand zo handelt voor je oordeelt. Bijna niemand denkt dat hij zelf fout zit. Wie zich aangevallen voelt, zoekt redenen om gelijk te hebben. Kritiek maakt mensen dus defensief en verandert zelden iets. Eerst begrijpen, dan pas iets zeggen.",
       "kernzin": "Wie veroordeelt of klaagt, krijgt vooral verdediging terug. Probeer eerst te begrijpen.",
-      "uitleg": "Carnegie raadt aan om te bedenken waarom iemand zo handelt voor je oordeelt. Wie zich aangevallen voelt, zoekt redenen om gelijk te hebben.",
-      "voorbeeld": "Een collega is te laat. Je vraagt wat er gebeurde in plaats van te sakkeren.",
+      "voorbeelden": [
+        "Een collega is te laat. Je vraagt wat er gebeurde in plaats van te sakkeren.",
+        "Een leerling vergat zijn werk. Je vraagt eerst wat er speelde.",
+        "Je partner vergat een afspraak en je vraagt rustig wat er gebeurd is.",
+        "Je beseft dat je kind niet opzettelijk dwars doet."
+      ],
       "onthoud": "Eerst begrijpen, dan pas iets zeggen.",
       "quiz": [
         {
@@ -40,9 +45,14 @@
     {
       "id": "how-to-win-friends-02",
       "kop": "Waardeer oprecht",
+      "uitleg": "Mensen willen zich belangrijk voelen, en dat is een diepe behoefte. Carnegie vraagt om te zoeken wat iemand werkelijk goed doet en dat te zeggen. Lege lof wordt doorzien. Het moet dus oprecht zijn, geen trucje. Je kan ook iemand belangrijk laten voelen door zijn raad te vragen. Zo erken je zijn kennis en toon je respect.",
       "kernzin": "Gemeende waardering werkt. Vleierij is niet hetzelfde.",
-      "uitleg": "Mensen willen zich belangrijk voelen. Carnegie vraagt om te zoeken wat iemand werkelijk goed doet en dat te zeggen. Lege lof wordt doorzien.",
-      "voorbeeld": "'Bedankt dat je de zaal klaarzette, dat scheelde me veel werk.'",
+      "voorbeelden": [
+        "'Bedankt dat je de zaal klaarzette, dat scheelde me veel werk.'",
+        "Je vraagt de conciërge om raad omdat die de school het best kent.",
+        "Je zegt tegen een collega dat zijn uitleg je echt hielp.",
+        "Je vraagt een oudere buur hoe hij zijn tuin onderhoudt."
+      ],
       "onthoud": "Zeg wat je echt waardeert.",
       "quiz": [
         {
@@ -55,15 +65,31 @@
           ],
           "juist": 0,
           "feedback": "Het verschil zit in de oprechtheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke voorwaarde stelt Carnegie bij iemand belangrijk laten voelen?",
+          "opties": [
+            "Het moet oprecht zijn.",
+            "Het moet vaak en overdreven zijn.",
+            "Je moet er iets voor terugvragen."
+          ],
+          "juist": 0,
+          "feedback": "Zonder oprechtheid wordt het vleierij."
         }
       ]
     },
     {
       "id": "how-to-win-friends-03",
       "kop": "Vertrek van wat de ander wil",
+      "uitleg": "Mensen denken vooral aan hun eigen wensen. Over wat jij nodig hebt praten helpt weinig als de ander niet ziet wat erin zit. Vertrek daarom van wat de ander wil. Toon hoe jouw vraag ook voor hem iets oplevert. Dat maakt meewerken aantrekkelijk.",
       "kernzin": "Wil je iemand in beweging krijgen, toon dan wat het voor die persoon betekent.",
-      "uitleg": "Mensen denken vooral aan hun eigen wensen. Over wat jij nodig hebt praten helpt weinig als de ander niet ziet wat erin zit.",
-      "voorbeeld": "Niet: 'Ik wil dat het stil is.' Wel: 'Als het stil is, ben je sneller klaar en kan je buiten spelen.'",
+      "voorbeelden": [
+        "Niet: 'Ik wil dat het stil is.' Wel: 'Als het stil is, ben je sneller klaar en kan je buiten spelen.'",
+        "Je zegt tegen je buurman dat een rustige straat ook zijn kinderen veiliger maakt.",
+        "Je vraagt een collega te helpen en toont dat hij zo ook tijd wint.",
+        "Je legt uit hoe een nieuwe regel de ouders zelf tijd bespaart."
+      ],
       "onthoud": "Verbind jouw vraag met hun belang.",
       "quiz": [
         {
@@ -82,9 +108,14 @@
     {
       "id": "how-to-win-friends-09",
       "kop": "Wees echt geïnteresseerd",
+      "uitleg": "Carnegie draait het om: richt je aandacht op de ander in plaats van indruk te maken. Wie echt geïnteresseerd is, maakt sneller vrienden dan wie zichzelf aanprijst. De interesse moet wel gemeend zijn. Mensen voelen dat aan. Eerst interesse geven, dan komt de band vanzelf.",
       "kernzin": "Je maakt sneller vrienden door interesse te tonen dan door interessant te willen zijn.",
-      "uitleg": "Carnegie draait het om: richt je aandacht op de ander in plaats van indruk te maken. De interesse moet wel gemeend zijn.",
-      "voorbeeld": "Je vraagt een collega hoe de verbouwing loopt en luistert echt naar het antwoord.",
+      "voorbeelden": [
+        "Je vraagt een collega hoe de verbouwing loopt en luistert echt naar het antwoord.",
+        "Je onthoudt dat een leerling een wedstrijd had en vraagt hoe het ging.",
+        "Je stuurt een vriend een berichtje voor zijn examen.",
+        "Je vraagt je buurman hoe zijn knie herstelt."
+      ],
       "onthoud": "Eerst interesse geven.",
       "quiz": [
         {
@@ -103,9 +134,14 @@
     {
       "id": "how-to-win-friends-10",
       "kop": "Glimlach",
+      "uitleg": "Carnegie raadt aan je oprecht blij te tonen. Volgens hem volgen gevoelens vaak ook op wat je doet. Een glimlach maakt je zelf vrolijker en maakt de ander gemakkelijker. Het kost niets en het werkt aanstekelijk. Toon dus dat je blij bent iemand te zien.",
       "kernzin": "Een glimlach laat zien dat je blij bent iemand te ontmoeten.",
-      "uitleg": "Carnegie raadt aan je oprecht blij te tonen. Volgens hem volgen gevoelens vaak ook op wat je doet.",
-      "voorbeeld": "Je begroet de buschauffeur met een glimlach in plaats van naar je gsm te kijken.",
+      "voorbeelden": [
+        "Je begroet de buschauffeur met een glimlach in plaats van naar je gsm te kijken.",
+        "Je begint je lessen met een glimlach.",
+        "Je lacht naar de kassierster en krijgt een warm antwoord.",
+        "Je glimlacht tijdens een telefoongesprek en je stem klinkt vriendelijker."
+      ],
       "onthoud": "Toon dat je blij bent.",
       "quiz": [
         {
@@ -124,9 +160,14 @@
     {
       "id": "how-to-win-friends-04",
       "kop": "Een naam doet ertoe",
+      "uitleg": "Voor iedereen is zijn eigen naam het mooiste woord. Een naam gebruiken toont dat je iemand als persoon ziet. Overdrijf niet en gebruik hem niet in elke zin. Lukt onthouden moeilijk, vraag het dan gerust nog eens. Dat is beter dan een verkeerde naam.",
       "kernzin": "Onthoud iemands naam en gebruik die: voor de meeste mensen is dat belangrijk.",
-      "uitleg": "Een naam gebruiken toont dat je iemand als persoon ziet. Overdrijf niet. Lukt onthouden moeilijk, vraag het dan gerust nog eens.",
-      "voorbeeld": "'Goeiemorgen, Samira' in plaats van enkel 'Hallo'.",
+      "voorbeelden": [
+        "'Goeiemorgen, Samira' in plaats van enkel 'Hallo'.",
+        "Je herhaalt de naam van een nieuwe collega bij het kennismaken.",
+        "Je schrijft de namen van nieuwe leerlingen op.",
+        "Je vraagt: 'Hoe spreek je je naam ook alweer uit?'"
+      ],
       "onthoud": "Gebruik iemands naam met aandacht.",
       "quiz": [
         {
@@ -145,9 +186,14 @@
     {
       "id": "how-to-win-friends-11",
       "kop": "Wees een goede luisteraar",
+      "uitleg": "Wie goed luistert, geeft de ander ruimte. Dat voelt als waardering, ook al zeg je zelf weinig. Mensen onthouden wie naar hen luisterde. Het vraagt geduld en geen onderbrekingen. Laat de ander uitspreken.",
       "kernzin": "Moedig anderen aan om over zichzelf te vertellen en val niet in de rede.",
-      "uitleg": "Wie goed luistert, geeft de ander ruimte. Dat voelt als waardering, ook al zeg je zelf weinig.",
-      "voorbeeld": "Je laat iemand het hele reisverhaal afmaken voor je zelf iets vertelt.",
+      "voorbeelden": [
+        "Je laat iemand het hele reisverhaal afmaken voor je zelf iets vertelt.",
+        "Je knikt en stelt een vraag in plaats van te onderbreken.",
+        "Je legt je gsm weg tijdens een gesprek.",
+        "Je vat samen wat je hoorde voor je antwoordt."
+      ],
       "onthoud": "Laat de ander uitspreken.",
       "quiz": [
         {
@@ -166,9 +212,14 @@
     {
       "id": "how-to-win-friends-12",
       "kop": "Praat over wat de ander boeit",
+      "uitleg": "Zoek op voorhand of tijdens het gesprek wat iemand bezighoudt en begin daar. Dat opent meer dan je eigen stokpaardje. Mensen voelen zich gezien als je hun interesses kent. Het maakt de band warm. Begin bij hun interesse.",
       "kernzin": "Je wint aandacht door te spreken over wat de ander belangrijk vindt.",
-      "uitleg": "Zoek op voorhand of tijdens het gesprek wat iemand bezighoudt en begin daar. Dat opent meer dan je eigen stokpaardje.",
-      "voorbeeld": "Je oom is gek op duiven, dus je vraagt eerst hoe het met zijn duiven gaat.",
+      "voorbeelden": [
+        "Je oom is gek op duiven, dus je vraagt eerst hoe het met zijn duiven gaat.",
+        "Je weet dat een leerling gamet en vraagt naar zijn favoriete spel.",
+        "Je zoekt vooraf op waar een klant mee bezig is.",
+        "Je vraagt je collega naar zijn marathon."
+      ],
       "onthoud": "Begin bij hun interesse.",
       "quiz": [
         {
@@ -185,32 +236,16 @@
       ]
     },
     {
-      "id": "how-to-win-friends-13",
-      "kop": "Laat iemand zich belangrijk voelen",
-      "kernzin": "Toon met woorden en daden dat iemand ertoe doet, en meen het.",
-      "uitleg": "Mensen willen graag erkend worden. Carnegie benadrukt dat dit oprecht moet zijn, geen trucje.",
-      "voorbeeld": "Je vraagt de conciërge om raad omdat die de school het best kent.",
-      "onthoud": "Erken oprecht.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Welke voorwaarde stelt Carnegie bij iemand belangrijk laten voelen?",
-          "opties": [
-            "Het moet oprecht zijn.",
-            "Het moet vaak en overdreven zijn.",
-            "Je moet er iets voor terugvragen."
-          ],
-          "juist": 0,
-          "feedback": "Zonder oprechtheid wordt het vleierij."
-        }
-      ]
-    },
-    {
       "id": "how-to-win-friends-05",
       "kop": "Een ruzie win je niet",
+      "uitleg": "Wie een ruzie wint, wint zelden iets. Wie verliest, voelt zich gekrenkt en verandert zelden van mening. Hou je kalm, luister eerst, zoek waar je het eens bent en geef eigen fouten toe. Zo houd je de band intact. Kalm blijven overtuigt meer dan doordrukken.",
       "kernzin": "De beste manier om een discussie te winnen is ze niet laten ontsporen.",
-      "uitleg": "Wie verliest, voelt zich gekrenkt en verandert zelden van mening. Hou je kalm, luister eerst, zoek waar je het eens bent en geef eigen fouten toe.",
-      "voorbeeld": "'Op dat punt heb je gelijk. Mag ik uitleggen waar ik anders kijk?'",
+      "voorbeelden": [
+        "'Op dat punt heb je gelijk. Mag ik uitleggen waar ik anders kijk?'",
+        "Je zegt: 'Laten we eerst zien waar we het eens over zijn.'",
+        "Je geeft een foutje toe voor je je standpunt uitlegt.",
+        "Je stopt een discussie als je merkt dat het alleen nog om winnen gaat."
+      ],
       "onthoud": "Kalm blijven overtuigt meer dan doordrukken.",
       "quiz": [
         {
@@ -229,9 +264,14 @@
     {
       "id": "how-to-win-friends-06",
       "kop": "Zeg niet 'je hebt het fout'",
+      "uitleg": "Iemand rechtstreeks fout noemen raakt het zelfbeeld. Wie zich aangevallen voelt, gaat zich verdedigen. Stel liever een vraag of zeg dat jij het anders begreep en samen wil nakijken. Zo blijft het gesprek open. Een verschil van mening kan dan zonder gezichtsverlies.",
       "kernzin": "Toon respect voor iemands mening, ook als je die niet deelt.",
-      "uitleg": "Iemand rechtstreeks fout noemen raakt het zelfbeeld. Stel liever een vraag of zeg dat jij het anders begreep en samen wil nakijken.",
-      "voorbeeld": "'Ik had een ander cijfer in gedachten. Zullen we het opzoeken?'",
+      "voorbeelden": [
+        "'Ik had een ander cijfer in gedachten. Zullen we het opzoeken?'",
+        "'Ik begreep het anders. Kan je me zeggen hoe jij het ziet?'",
+        "'Misschien vergis ik me, maar ik las dit zo.'",
+        "Je laat een collega zijn berekening laten tonen in plaats van haar af te keuren."
+      ],
       "onthoud": "Verschil van mening zonder gezichtsverlies.",
       "quiz": [
         {
@@ -250,9 +290,14 @@
     {
       "id": "how-to-win-friends-14",
       "kop": "Geef je fout snel toe",
+      "uitleg": "Als jij jezelf eerst bekritiseert, reageert de ander vaak milder en vergevingsgezinder. Een fout toegeven neemt de wind uit de zeilen. Doe het snel en oprecht. Dat toont ook moed. Zo houd je het gesprek constructief.",
       "kernzin": "Heb je het fout, geef dat dan vlug en duidelijk toe.",
-      "uitleg": "Als jij jezelf eerst bekritiseert, reageert de ander vaak milder en vergevingsgezinder.",
-      "voorbeeld": "Je zegt meteen: 'Dat verslag was ik vergeten, dat is mijn fout.'",
+      "voorbeelden": [
+        "Je zegt meteen: 'Dat verslag was ik vergeten, dat is mijn fout.'",
+        "Je meldt een fout in je planning voor iemand anders het merkt.",
+        "Je zegt: 'Ik ging te snel, sorry.'",
+        "Je erkent dat je gisteren te kortaf was."
+      ],
       "onthoud": "Zelf eerst toegeven.",
       "quiz": [
         {
@@ -271,9 +316,14 @@
     {
       "id": "how-to-win-friends-15",
       "kop": "Begin vriendelijk",
+      "uitleg": "Eenvoudige beleefdheid zoals 'alsjeblieft', 'mag ik' en 'sorry' maakt de ander bereid om mee te denken. Een vriendelijke start zet de toon. Wie meteen scherp begint, krijgt weerstand. Dat geldt ook bij een klacht. Begin dus eerst vriendelijk.",
       "kernzin": "Open een gesprek hoffelijk, ook als je een klacht hebt.",
-      "uitleg": "Eenvoudige beleefdheid zoals 'alsjeblieft', 'mag ik' en 'sorry' maakt de ander bereid om mee te denken.",
-      "voorbeeld": "Je begint bij de winkel met 'Kan u me helpen?' in plaats van meteen te klagen.",
+      "voorbeelden": [
+        "Je begint bij de winkel met 'Kan u me helpen?' in plaats van meteen te klagen.",
+        "Je begint een mail met 'Bedankt voor je hulp tot nu toe.'",
+        "Je zegt aan de balie: 'Mag ik even storen?'",
+        "Je begint een kritisch gesprek met een zachte, vriendelijke opening."
+      ],
       "onthoud": "Eerst vriendelijk.",
       "quiz": [
         {
@@ -292,9 +342,14 @@
     {
       "id": "how-to-win-friends-16",
       "kop": "Zoek eerst een 'ja'",
+      "uitleg": "Wie al een paar keer 'ja' gezegd heeft, blijft makkelijker meedenken. Begin dus niet met het twistpunt. Begin met iets waar je het over eens bent. Zo bouw je momentum op. Eerst het gemeenschappelijke.",
       "kernzin": "Start met punten waarover jullie het eens zijn.",
-      "uitleg": "Wie al een paar keer 'ja' gezegd heeft, blijft makkelijker meedenken. Begin dus niet met het twistpunt.",
-      "voorbeeld": "'We willen allebei dat het feest goed verloopt, toch?' en pas dan over de taakverdeling.",
+      "voorbeelden": [
+        "'We willen allebei dat het feest goed verloopt, toch?' en pas dan over de taakverdeling.",
+        "'We vinden allebei dat de kinderen veilig moeten zijn, toch?'",
+        "Je start een onderhandeling met punten waar iedereen akkoord is.",
+        "Je vraagt eerst: 'Zijn we het eens over het doel?'"
+      ],
       "onthoud": "Eerst het gemeenschappelijke.",
       "quiz": [
         {
@@ -313,9 +368,14 @@
     {
       "id": "how-to-win-friends-17",
       "kop": "Laat de ander veel praten",
+      "uitleg": "Luister geduldig en laat iemand uitleggen. Je leert meer en de ander voelt zich gehoord. Wie veel praat, geeft ook informatie die je kan gebruiken. Onderbreek niet. Minder praten, meer horen.",
       "kernzin": "Praat zelf minder; de ander kent het eigen probleem het best.",
-      "uitleg": "Luister geduldig en laat iemand uitleggen. Je leert meer en de ander voelt zich gehoord.",
-      "voorbeeld": "Een boze ouder mag eerst alles vertellen voor je iets uitlegt.",
+      "voorbeelden": [
+        "Een boze ouder mag eerst alles vertellen voor je iets uitlegt.",
+        "Je laat een klant zijn klacht volledig uitspreken.",
+        "Je vraagt een collega zijn plan te schetsen zonder commentaar.",
+        "Je telt tot drie voor je antwoordt."
+      ],
       "onthoud": "Minder praten, meer horen.",
       "quiz": [
         {
@@ -334,9 +394,14 @@
     {
       "id": "how-to-win-friends-18",
       "kop": "Laat het idee van hen worden",
+      "uitleg": "Stel voor en vraag mee te denken in plaats van je mening op te dringen. Dan voelt het resultaat ook als dat van de ander. Mensen steunen wat ze zelf bedacht hebben. Laat dus ruimte voor hun inbreng. Voorstellen werkt beter dan opdringen.",
       "kernzin": "Mensen geloven meer in ideeën die ze zelf ontdekken.",
-      "uitleg": "Stel voor en vraag mee te denken in plaats van je mening op te dringen. Dan voelt het resultaat ook als dat van de ander.",
-      "voorbeeld": "'Hoe zou jij de klas herschikken?' in plaats van zelf een plan op te leggen.",
+      "voorbeelden": [
+        "'Hoe zou jij de klas herschikken?' in plaats van zelf een plan op te leggen.",
+        "Je laat je team bepalen hoe ze het project aanpakken.",
+        "Je vraagt je partner naar zijn voorstel voor het weekend.",
+        "Je zet je idee zachtjes in zodat de ander het uitbouwt."
+      ],
       "onthoud": "Voorstellen, niet opdringen.",
       "quiz": [
         {
@@ -355,9 +420,14 @@
     {
       "id": "how-to-win-friends-19",
       "kop": "Kijk door hun ogen en leef mee",
+      "uitleg": "Vraag je af waarom iemand zo denkt. Veel mensen snakken naar begrip. Wie dat geeft, vindt meer open oren. Zo kom je dichter bij een oplossing. Eerst begrijpen, dan overtuigen.",
       "kernzin": "Probeer eerlijk het standpunt van de ander te begrijpen en toon begrip voor hun wensen.",
-      "uitleg": "Vraag je af waarom iemand zo denkt. Veel mensen snakken naar begrip; wie dat geeft, vindt meer open oren.",
-      "voorbeeld": "'Als ik in jouw plaats was, zou ik dat ook vervelend vinden.'",
+      "voorbeelden": [
+        "'Als ik in jouw plaats was, zou ik dat ook vervelend vinden.'",
+        "Je zegt tegen een ouder: 'Ik snap dat u zich zorgen maakt.'",
+        "Je stelt je het standpunt van een collega voor.",
+        "Je vraagt: 'Hoe ziet het er voor jou uit?'"
+      ],
       "onthoud": "Eerst begrijpen, dan overtuigen.",
       "quiz": [
         {
@@ -376,9 +446,14 @@
     {
       "id": "how-to-win-friends-20",
       "kop": "Spreek het beste in mensen aan",
+      "uitleg": "Carnegie merkt dat mensen vaak een mooi klinkend motief willen. Door daarop in te spelen, geef je de ander een goede reden om mee te werken. Het gaat om oprechte waarden, niet om vleierij. Mensen willen graag zo zijn als jij ze ziet. Doe een beroep op hun waarden.",
       "kernzin": "Verwijs naar de waarden waar iemand graag voor staat.",
-      "uitleg": "Carnegie merkt dat mensen vaak een mooi klinkend motief willen. Door daarop in te spelen, geef je de ander een goede reden.",
-      "voorbeeld": "'Jij vindt eerlijkheid belangrijk, kunnen we dit samen rechtzetten?'",
+      "voorbeelden": [
+        "'Jij vindt eerlijkheid belangrijk, kunnen we dit samen rechtzetten?'",
+        "'Je zorgt altijd goed voor je team, zullen we dit samen oplossen?'",
+        "'Ik reken op jou omdat je betrouwbaar bent.'",
+        "'Je bent rechtvaardig, dus je zal dit ook eerlijk bekijken.'"
+      ],
       "onthoud": "Doe een beroep op hun waarden.",
       "quiz": [
         {
@@ -397,9 +472,14 @@
     {
       "id": "how-to-win-friends-21",
       "kop": "Maak je idee levendig",
+      "uitleg": "Een voorbeeld, een voorwerp of een beeld maakt iets duidelijk en blijft beter hangen. Alleen zeggen is minder krachtig dan laten zien. Zorg dat je idee levendig wordt voorgesteld. Dat maakt je boodschap sterker. Laat zien, niet alleen zeggen.",
       "kernzin": "Toon je idee op een boeiende manier, niet enkel met droge feiten.",
-      "uitleg": "Een voorbeeld, een voorwerp of een beeld maakt iets duidelijk en blijft beter hangen.",
-      "voorbeeld": "Je legt alle niet-afgehaalde jassen op een tafel om het probleem te tonen.",
+      "voorbeelden": [
+        "Je legt alle niet-afgehaalde jassen op een tafel om het probleem te tonen.",
+        "Je toont een grafiek in plaats van een lange uitleg.",
+        "Je laat een leerling een klein experiment doen.",
+        "Je gebruikt een foto om een probleem te illustreren."
+      ],
       "onthoud": "Laat zien, niet alleen zeggen.",
       "quiz": [
         {
@@ -418,9 +498,14 @@
     {
       "id": "how-to-win-friends-22",
       "kop": "Daag uit",
+      "uitleg": "Boeiend werk met een duidelijke lat prikkelt de wil om te tonen wat je kan. Mensen willen graag winnen of zich meten. Een uitdaging geeft energie. Zorg wel dat ze haalbaar blijft. Daag uit, dwing niet.",
       "kernzin": "Een uitdaging kan mensen motiveren om goed werk te leveren.",
-      "uitleg": "Boeiend werk met een duidelijke lat prikkelt de wil om te tonen wat je kan.",
-      "voorbeeld": "'Denk je dat het lukt om de kast vandaag helemaal op orde te krijgen?'",
+      "voorbeelden": [
+        "'Denk je dat het lukt om de kast vandaag helemaal op orde te krijgen?'",
+        "Je zet een klein wedstrijdje op tussen twee teams.",
+        "Je vraagt een leerling een moeilijke opgave te proberen.",
+        "Je daagt jezelf uit om elke dag iets nieuws te leren."
+      ],
       "onthoud": "Een uitdaging geeft energie.",
       "quiz": [
         {
@@ -439,9 +524,14 @@
     {
       "id": "how-to-win-friends-07",
       "kop": "Begin met waardering, dan de fout",
+      "uitleg": "Begin met waardering, daarna de fout. Je wijst voorzichtig op wat beter kan en laat zien dat het te herstellen is. Zo houdt iemand moed om het aan te pakken. Wie eerst iets goeds hoort, luistert beter naar kritiek. Eerst het goede, dan de haalbare stap.",
       "kernzin": "Wie feedback geeft, begint het best met iets wat goed ging.",
-      "uitleg": "Daarna wijs je voorzichtig op wat beter kan en laat je zien dat het te herstellen is. Zo houdt iemand moed om het aan te pakken.",
-      "voorbeeld": "'Je opbouw is sterk. Als je het slot korter maakt, komt het nog beter over.'",
+      "voorbeelden": [
+        "'Je opbouw is sterk. Als je het slot korter maakt, komt het nog beter over.'",
+        "'Je werk is duidelijk. Een extra controle zou het perfect maken.'",
+        "'Je enthousiasme is mooi. Nog wat structuur en het klopt helemaal.'",
+        "'Je plan is creatief. Laten we samen de planning bekijken.'"
+      ],
       "onthoud": "Eerst het goede, dan de haalbare stap.",
       "quiz": [
         {
@@ -460,9 +550,14 @@
     {
       "id": "how-to-win-friends-23",
       "kop": "Wijs fouten indirect aan",
+      "uitleg": "Een tip van Carnegie: verbind lof en verbeterpunt met 'en' in plaats van 'maar'. Met 'maar' klinkt de lof niet meer gemeend. Het woord wist wat voorafging. 'En' houdt beide waar. Zo hoort de ander zowel de waardering als de suggestie.",
       "kernzin": "Breng een fout voorzichtig ter sprake in plaats van er frontaal op in te gaan.",
-      "uitleg": "Een tip van Carnegie: verbind lof en verbeterpunt met 'en' in plaats van 'maar', anders klinkt de lof niet meer gemeend.",
-      "voorbeeld": "'Mooie tekst, en met kortere zinnen wordt ze nog sterker.'",
+      "voorbeelden": [
+        "'Mooie tekst, en met kortere zinnen wordt ze nog sterker.'",
+        "'Je doet het goed, en met nog wat oefening wordt het perfect.'",
+        "'Je hebt hard gewerkt, en ik zie nog ruimte voor één kleine verbetering.'",
+        "'Dat is een goed begin, en we kunnen het nog scherper maken.'"
+      ],
       "onthoud": "Zeg 'en', niet 'maar'.",
       "quiz": [
         {
@@ -481,9 +576,14 @@
     {
       "id": "how-to-win-friends-24",
       "kop": "Noem eerst je eigen fouten",
+      "uitleg": "Wie zich zelf niet perfect voordoet, maakt het makkelijker om kritiek te horen en te veranderen. Noem eerst je eigen fouten voor je iemand anders corrigeert. Dat verlaagt de drempel en toont menselijkheid. Het wordt een gesprek tussen gelijken. Eerst jezelf, dan de ander.",
       "kernzin": "Geef toe dat jij ook fouten maakt voor je iemand corrigeert.",
-      "uitleg": "Wie zich zelf niet perfect voordoet, maakt het makkelijker om kritiek te horen en te veranderen.",
-      "voorbeeld": "'Ik vergat in het begin ook vaak de agenda. Probeer hem nu eerst te nemen.'",
+      "voorbeelden": [
+        "'Ik vergat in het begin ook vaak de agenda. Probeer hem nu eerst te nemen.'",
+        "'Ik maakte dezelfde fout toen ik begon.'",
+        "'Ik had het ook niet meteen door. Zullen we samen kijken?'",
+        "'Ik ben ook niet altijd op tijd, maar dit is belangrijk.'"
+      ],
       "onthoud": "Eerst jezelf, dan de ander.",
       "quiz": [
         {
@@ -502,9 +602,14 @@
     {
       "id": "how-to-win-friends-08",
       "kop": "Vraag in plaats van te bevelen",
+      "uitleg": "Wie mag meedenken, voelt zich gerespecteerd en neemt de taak makkelijker op. Een bevel wekt weerstand. Een vraag nodigt uit. Laat ook ruimte zodat iemand zijn gezicht niet verliest. Vraag in plaats van te bevelen.",
       "kernzin": "Een vraag geeft meer ruimte en medewerking dan een bevel.",
-      "uitleg": "Wie mag meedenken, voelt zich gerespecteerd en neemt de taak makkelijker op. Laat ook ruimte zodat iemand zijn gezicht niet verliest.",
-      "voorbeeld": "'Hoe zouden we dit tegen vrijdag kunnen rondkrijgen?'",
+      "voorbeelden": [
+        "'Hoe zouden we dit tegen vrijdag kunnen rondkrijgen?'",
+        "'Wat denk je dat we eerst moeten doen?'",
+        "'Zou het lukken om dit vandaag nog te bekijken?'",
+        "'Wat heb je daarvoor nodig?'"
+      ],
       "onthoud": "Vraag mee te denken.",
       "quiz": [
         {
@@ -523,9 +628,14 @@
     {
       "id": "how-to-win-friends-25",
       "kop": "Spaar iemands gezicht",
+      "uitleg": "Iemand voor schut zetten raakt de trots. Dan gaat de aandacht naar verdediging en niet naar verbeteren. Corrigeer daarom niet publiek. Doe het onder vier ogen. Zo blijft de waardigheid van de ander intact en kan hij echt luisteren.",
       "kernzin": "Bekritiseer niemand voor anderen; doe het later en onder vier ogen.",
-      "uitleg": "Iemand voor schut zetten raakt de trots. Dan gaat de aandacht naar verdediging en niet naar verbeteren.",
-      "voorbeeld": "Je wacht tot na de vergadering om over de fout te praten.",
+      "voorbeelden": [
+        "Je wacht tot na de vergadering om over de fout te praten.",
+        "Je spreekt een leerling na de les aan in plaats van voor de klas.",
+        "Je corrigeert een collega via een privébericht.",
+        "Je bespreekt een probleem met je kind op een rustig moment, niet bij bezoek."
+      ],
       "onthoud": "Corrigeer in privé.",
       "quiz": [
         {
@@ -544,9 +654,14 @@
     {
       "id": "how-to-win-friends-26",
       "kop": "Prijs elke vooruitgang",
+      "uitleg": "Nadruk op wat beter gaat, versterkt goed gedrag. Wacht niet tot alles perfect is. Kleine stappen tellen. Wie vooruitgang opmerkt, motiveert de ander om door te gaan. Prijs elke vooruitgang.",
       "kernzin": "Benoem ook kleine verbeteringen.",
-      "uitleg": "Nadruk op wat beter gaat, versterkt goed gedrag. Wacht niet tot alles perfect is.",
-      "voorbeeld": "'Je was vandaag al twee keer op tijd klaar, knap.'",
+      "voorbeelden": [
+        "'Je was vandaag al twee keer op tijd klaar, knap.'",
+        "'Je spelling wordt beter, vooral bij dit woord.'",
+        "'Dit is al veel beter dan vorige week.'",
+        "'Je deed vandaag het eerste deel zelfstandig.'"
+      ],
       "onthoud": "Kleine stappen tellen.",
       "quiz": [
         {
@@ -565,9 +680,14 @@
     {
       "id": "how-to-win-friends-27",
       "kop": "Geef iemand een naam waar te maken",
+      "uitleg": "Doe alsof een goede eigenschap al bij de persoon hoort. Veel mensen willen dat beeld graag waarmaken. Een goede reputatie geeft iets om naar te leven. Dat werkt best als je het meent en het haalbaar is. Verwacht het beste.",
       "kernzin": "Spreek iemand aan op de goede eigenschap die je wil zien groeien.",
-      "uitleg": "Doe alsof die eigenschap al bij de persoon hoort. Veel mensen willen dat beeld graag waarmaken.",
-      "voorbeeld": "'Jij bent iemand die goed voor materiaal zorgt, wil je de ballen mee opruimen?'",
+      "voorbeelden": [
+        "'Jij bent iemand die goed voor materiaal zorgt, wil je de ballen mee opruimen?'",
+        "'Jij bent betrouwbaar, dus ik reken op je.'",
+        "'Jij hebt een oog voor detail, kan je dit nakijken?'",
+        "'Je bent altijd zo behulpzaam, wil je deze nieuwe leerling wegwijs maken?'"
+      ],
       "onthoud": "Verwacht het beste.",
       "quiz": [
         {
@@ -586,9 +706,14 @@
     {
       "id": "how-to-win-friends-28",
       "kop": "Moedig aan, maak het haalbaar",
+      "uitleg": "Benadruk wat al goed gaat en maak het probleem niet groter dan het is. Dan durft iemand opnieuw proberen. Een fout lijkt dan een stap, geen mislukking. Moed groeit bij wie vertrouwen voelt. Maak verbeteren haalbaar.",
       "kernzin": "Laat een fout klein en makkelijk te verbeteren lijken.",
-      "uitleg": "Benadruk wat al goed gaat en maak het probleem niet groter dan het is. Dan durft iemand opnieuw proberen.",
-      "voorbeeld": "'Je zit er bijna, enkel deze stap nog even oefenen.'",
+      "voorbeelden": [
+        "'Je zit er bijna, enkel deze stap nog even oefenen.'",
+        "'Dit is niet moeilijk, je moet er alleen wat routine in krijgen.'",
+        "'Je hebt het basisidee, nu nog de details.'",
+        "'Je was dichtbij, dus probeer het nog eens.'"
+      ],
       "onthoud": "Maak verbeteren haalbaar.",
       "quiz": [
         {
@@ -607,9 +732,14 @@
     {
       "id": "how-to-win-friends-29",
       "kop": "Maak meedoen aantrekkelijk",
+      "uitleg": "Weet wat je wil, bedenk wat de ander wil en beloof niets wat je niet kan waarmaken. Zorg dat meedoen ook voor de ander aantrekkelijk is. Mensen werken graag mee als ze er iets uit halen. Dat kan erkenning, leren of plezier zijn. Maak meedoen aantrekkelijk.",
       "kernzin": "Zorg dat de ander graag doet wat je voorstelt.",
-      "uitleg": "Weet wat je wil, bedenk wat de ander wil en beloof niets wat je niet kan waarmaken.",
-      "voorbeeld": "Je geeft wie graag organiseert de leiding over het uitstapje.",
+      "voorbeelden": [
+        "Je geeft wie graag organiseert de leiding over het uitstapje.",
+        "Je laat een creatieve leerling het poster ontwerpen.",
+        "Je geeft een collega de kans om iets nieuws te leren.",
+        "Je belooft enkel wat je kan waarmaken."
+      ],
       "onthoud": "Sluit aan bij hun wens.",
       "quiz": [
         {
@@ -626,6 +756,7 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-07",
-  "gecontroleerd": true
+  "gemaakt": "2026-12-10",
+  "gecontroleerd": true,
+  "controle": "De uitgebreide uitleg en de extra voorbeelden zijn later aangevuld uit algemene kennis en niet opnieuw tegen deze bronnen gecontroleerd."
 }
