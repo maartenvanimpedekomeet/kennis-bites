@@ -15,10 +15,14 @@
     {
       "id": "crucial-conversations-01",
       "kop": "Wat is een cruciaal gesprek?",
-      "kernzin": "Een gesprek met veel inzet, uiteenlopende meningen en sterke emoties.",
-      "uitleg": "In zulke gesprekken maken we vaak slechte keuzes: we zwijgen of we vallen aan. Dat kost relaties en resultaten.",
-      "voorbeeld": "Je moet een collega vertellen dat zijn werk niet goed is.",
-      "onthoud": "Het zijn belangrijke gesprekken.",
+      "uitleg": "Een cruciaal gesprek heeft drie kenmerken. De inzet is hoog, de meningen verschillen en emoties lopen op. Zulke gesprekken gaan over geld, relaties, werk of gezondheid. Het probleem is dat we net dan het slechtst reageren. We zwijgen of vallen aan. Volgens de auteurs bepaalt hoe je zulke gesprekken voert, hoe goed je carrière, relaties en gezondheid zijn. Het boek geeft een duidelijke aanpak.",
+      "kernzin": "In gesprekken met hoge inzet maken we vaak de slechtste keuzes.",
+      "voorbeelden": [
+        "Je moet een collega vertellen dat zijn werk niet goed is.",
+        "Je moet een familielid aanspreken op een afspraak.",
+        "Je moet een grens aangeven aan een vriend.",
+        "Je moet een pijnlijk onderwerp met je partner bespreken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "crucial-conversations-02",
       "kop": "Begin bij jezelf",
-      "kernzin": "Vraag eerst wat je echt wil, voor jezelf, de ander en de relatie.",
-      "uitleg": "Wie zijn doel kent, laat zich minder meeslepen door de spanning. Het boek geeft zo een compas.",
-      "voorbeeld": "Je wil dat je collega het begrijpt, niet dat je wint.",
-      "onthoud": "Weet je echt doel.",
+      "uitleg": "De eerste vaardigheid is 'begin met het hart'. Vraag je af wat je echt wil, voor jezelf, voor de ander en voor de relatie. Wie zijn doel kent, laat zich minder meeslepen door de spanning. Het is makkelijk om te verdwalen in winnen of gelijk krijgen. Een goede vraag is: wat wil ik eigenlijk? En: hoe zou ik dat doen als ik dat echt wou? Dat geeft een kompas.",
+      "kernzin": "Weet wat je echt wilt voor je het gesprek begint.",
+      "voorbeelden": [
+        "Je wil dat je collega het begrijpt, niet dat je wint.",
+        "Je wil een goede relatie behouden na het gesprek.",
+        "Je vraagt je af wat jij echt nodig hebt.",
+        "Je merkt dat je wil gelijk halen en corrigeert."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -57,10 +65,14 @@
     {
       "id": "crucial-conversations-03",
       "kop": "Let op wanneer het stil of gewelddadig wordt",
-      "kernzin": "Onder stress zwijgen we of vallen we aan.",
-      "uitleg": "Zwijgen is bijvoorbeeld maskeren of vermijden; aanvallen is controleren of beschuldigen. Merk je het, dan kan je bijsturen.",
-      "voorbeeld": "Je merkt dat je stil wordt in een vergadering.",
-      "onthoud": "Herken je reactie.",
+      "uitleg": "Onder stress doen we twee dingen: we zwijgen of we gaan aanvallen. De auteurs noemen dit stilte en geweld. Stilte betekent verbergen, vermijden of terugtrekken. Geweld betekent controleren, bestempelen of aanvallen. Beide doen de gedeelde betekenis dalen. Leer je eigen patroon herkennen. Merk je het, dan kan je bijsturen.",
+      "kernzin": "Herken of je onder druk zwijgt of aanvalt.",
+      "voorbeelden": [
+        "Je merkt dat je stil wordt in een vergadering.",
+        "Je merkt dat je sarcastisch wordt.",
+        "Je trekt je terug uit een gesprek.",
+        "Je zegt: ik merk dat ik te fel word."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,11 +89,15 @@
     },
     {
       "id": "crucial-conversations-04",
-      "kop": "Zorg voor veiligheid",
-      "kernzin": "Mensen praten open als ze zich veilig voelen.",
-      "uitleg": "Als de ander zich bedreigd voelt, sluit hij zich af. Toon respect en een gedeeld doel.",
-      "voorbeeld": "Je zegt: ik wil dit oplossen, niet iemand aanvallen.",
-      "onthoud": "Veiligheid opent gesprekken.",
+      "kop": "Maak het veilig",
+      "uitleg": "Mensen praten open als ze zich veilig voelen. Voelen ze zich bedreigd, dan sluiten ze zich af. Veiligheid heeft twee ingrediënten: een gedeeld doel en wederzijds respect. Toon dat je het goed meent met de ander. Als het misgaat, herstel dan met een oprechte verontschuldiging. Zo blijft het gesprek open. Zonder veiligheid kom je niet tot de kern.",
+      "kernzin": "Veiligheid is de voorwaarde voor open gesprekken.",
+      "voorbeelden": [
+        "Je zegt: ik wil dit oplossen, niet iemand aanvallen.",
+        "Je biedt je excuses aan voor een scherpe opmerking.",
+        "Je toont respect voor zijn standpunt.",
+        "Je benoemt dat je hetzelfde wil bereiken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,11 +114,15 @@
     },
     {
       "id": "crucial-conversations-05",
-      "kop": "Een gedeeld doel",
-      "kernzin": "Zoek wat jullie allebei willen.",
-      "uitleg": "Ook bij verschil in mening heb je vaak hetzelfde belang. Zeg dat expliciet.",
-      "voorbeeld": "We willen allebei dat het project slaagt.",
-      "onthoud": "Zoek het gemeenschappelijke.",
+      "kop": "Zoek een gedeeld doel",
+      "uitleg": "Ook bij verschillende meningen heb je vaak hetzelfde belang. De auteurs raden aan dat expliciet te zeggen. Dat geeft de ander vertrouwen. Gebruik de CRIB-aanpak: zet je in voor een gedeeld doel, herken wat de ander echt wil, bedenk een gezamenlijk doel en zoek nieuwe oplossingen. Zo verandert tegenstelling in samenwerking. Je zoekt niet wie wint, maar wat werkt.",
+      "kernzin": "Zeg wat jullie samen willen bereiken.",
+      "voorbeelden": [
+        "We willen allebei dat het project slaagt.",
+        "We willen allebei dat de klant tevreden is.",
+        "Je vraagt: wat wil jij eigenlijk bereiken?",
+        "Je zoekt een derde oplossing die voor beide werkt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -120,10 +140,14 @@
     {
       "id": "crucial-conversations-06",
       "kop": "Contrasteer",
-      "kernzin": "Zeg wat je niet bedoelt, en wat je wel bedoelt.",
-      "uitleg": "Een korte verduidelijking haalt misverstanden uit de lucht. Dat maakt de ander gerust.",
-      "voorbeeld": "Ik wil je niet beschuldigen; ik wil begrijpen wat er gebeurd is.",
-      "onthoud": "Zeg ook wat je niet bedoelt.",
+      "uitleg": "Contrasteren betekent dat je zegt wat je niet bedoelt, en dan wat je wel bedoelt. Het haalt een mogelijk misverstand weg voor het ontstaat. Bijvoorbeeld: ik wil je niet beschuldigen, ik wil begrijpen wat er gebeurd is. De ander voelt zich minder bedreigd. Zo behoud je veiligheid, ook in een moeilijk gesprek. Het is een eenvoudige zin met veel effect.",
+      "kernzin": "Zeg ook wat je níet bedoelt, om misverstanden te voorkomen.",
+      "voorbeelden": [
+        "Ik wil je niet beschuldigen; ik wil begrijpen wat er gebeurd is.",
+        "Ik zeg dit niet om je te kwetsen; ik wil dat we samen beter worden.",
+        "Het gaat niet om jou, het gaat om het proces.",
+        "Ik val je niet aan, ik zoek een oplossing."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -140,89 +164,155 @@
     },
     {
       "id": "crucial-conversations-07",
-      "kop": "Feiten eerst, dan verhaal",
-      "kernzin": "Scheid wat je zag van wat je er over denkt.",
-      "uitleg": "Het boek geeft het pad van feiten, verhaal en gevoel. Begin met de feiten en benoem dan je interpretatie.",
-      "voorbeeld": "Je zegt: je was drie keer te laat. Ik vraag me af of het je lukt.",
-      "onthoud": "Feiten, dan interpretatie.",
+      "kop": "Zie je verhaal als een verhaal",
+      "uitleg": "De auteurs leggen uit hoe je reageert. Je ziet of hoort iets, je vertelt jezelf een verhaal erover, je voelt een emotie en je handelt. Het verhaal in het midden is je interpretatie, geen feit. Vaak maken we onszelf slachtoffer en de ander schurk. Vraag je af of er ook een ander verhaal mogelijk is. Zo kan je emotie veranderen. Daarna kan je rustiger reageren.",
+      "kernzin": "Je interpretatie is een verhaal, geen feit.",
+      "voorbeelden": [
+        "Je ziet een collega niet groeten en denkt dat hij je negeert.",
+        "Je vraagt je af of hij iets anders aan zijn hoofd had.",
+        "Je herkent dat je jezelf als slachtoffer ziet.",
+        "Je zoekt een tweede verklaring."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Waarmee begin je?",
+          "vraag": "Wat is het 'verhaal' dat je jezelf vertelt?",
           "opties": [
-            "Met feiten.",
-            "Met je mening.",
-            "Met een beschuldiging."
+            "Je interpretatie van wat je zag of hoorde.",
+            "Een feit.",
+            "Een leugen."
           ],
           "juist": 0,
-          "feedback": "Feiten zijn minder beladen."
+          "feedback": "Zie dat het een interpretatie is."
         }
       ]
     },
     {
       "id": "crucial-conversations-08",
+      "kop": "Feiten, dan verhaal, dan vraag",
+      "uitleg": "Voor het uitspreken van een moeilijk punt geven de auteurs een volgorde. Begin met de feiten, het minst beladen deel. Vertel dan je verhaal, dus wat je erbij denkt. Vraag daarna naar het verhaal van de ander. Spreek voorzichtig en nodig uit tot tegenspraak. Zo vermijd je dat je een mening als een feit brengt. De ander kan reageren zonder zich aangevallen te voelen.",
+      "kernzin": "Feiten eerst, dan je interpretatie, dan een uitnodiging.",
+      "voorbeelden": [
+        "Je zegt: je was drie keer te laat. Ik vraag me af of je het te druk hebt.",
+        "Je zegt: de cijfers dalen. Ik denk dat het aan de planning ligt. Wat zie jij?",
+        "Je noemt eerst wat je zag, niet wat je denkt.",
+        "Je vraagt expliciet om een andere kijk."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee begin je?",
+          "opties": [
+            "Met je mening.",
+            "Met feiten.",
+            "Met een beschuldiging."
+          ],
+          "juist": 1,
+          "feedback": "Feiten zijn minder beladen."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-09",
       "kop": "Nodig de ander uit",
+      "uitleg": "Als iemand zwijgt of aanvalt, kan je hem uitnodigen zijn kant te vertellen. De auteurs noemen vier technieken. Vraag, spiegel wat je merkt, parafraseer en help hem op weg. Je toont oprechte interesse. Je hoeft het niet eens te zijn, maar je wil begrijpen. Zo voelt de ander zich gehoord en verdedigt hij zich minder. Dat opent vaak de echte oorzaak.",
       "kernzin": "Vraag naar het standpunt van de ander en luister echt.",
-      "uitleg": "Het boek raadt aan te vragen, te herhalen en te erkennen. Zo voelt de ander zich gehoord.",
-      "voorbeeld": "Hoe zie jij dit?",
-      "onthoud": "Vraag en luister.",
+      "voorbeelden": [
+        "Hoe zie jij dit?",
+        "Je zegt: ik merk dat je stil wordt, wat speelt er?",
+        "Je herhaalt in je eigen woorden wat hij zei.",
+        "Je zegt: ik denk dat je misschien ... voelt, klopt dat?"
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt de ander open te maken?",
           "opties": [
             "Gelijk zoeken.",
-            "Echt vragen naar hun standpunt.",
-            "Onderbreken."
+            "Onderbreken.",
+            "Echt vragen naar hun standpunt."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Uitnodigen werkt."
         }
       ]
     },
     {
-      "id": "crucial-conversations-09",
+      "id": "crucial-conversations-10",
+      "kop": "Vermijd de keuze tussen twee kwaden",
+      "uitleg": "Mensen denken soms dat ze moeten kiezen tussen eerlijk zijn en vriendelijk blijven, of tussen zwijgen en aanvallen. Dat noemen de auteurs de keuze van de dwaas. Er is vaak een derde weg: beide. Stel jezelf de vraag: hoe kan ik eerlijk zijn én respect tonen? Je zoekt een zin waarin beide kloppen. Dat vraagt oefening, maar het opent mogelijkheden.",
+      "kernzin": "Zoek een 'én'-oplossing in plaats van een 'of'-keuze.",
+      "voorbeelden": [
+        "Je zegt eerlijk wat je denkt en toont respect.",
+        "Je geeft kritiek en erkent wat goed liep.",
+        "Je zegt nee en biedt een alternatief.",
+        "Je vraagt: hoe kan ik dit zeggen zonder haar te kwetsen?"
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een derde weg?",
+          "opties": [
+            "Eerlijk zijn én respect tonen.",
+            "Enkel eerlijk zijn.",
+            "Enkel zwijgen."
+          ],
+          "juist": 0,
+          "feedback": "Zoek een 'én'-oplossing."
+        }
+      ]
+    },
+    {
+      "id": "crucial-conversations-11",
       "kop": "Beslis hoe je beslist",
-      "kernzin": "Spreek af wie beslist: een, samen of via advies.",
-      "uitleg": "Veel gesprekken lopen vast omdat de besluitvorming onduidelijk is. Maak dat vooraf expliciet.",
-      "voorbeeld": "We beslissen samen; jij beslist na ons advies.",
-      "onthoud": "Wie beslist?",
+      "uitleg": "Veel gesprekken lopen vast omdat niemand weet wie beslist. De auteurs noemen vier manieren: een persoon beslist, een persoon beslist na advies, een groep stemt, of iedereen beslist samen. Spreek vooraf af welke methode je gebruikt. Zo weten mensen wat er van hen verwacht wordt. Het vermijdt frustratie nadien. Een slecht besluitproces kost veel energie.",
+      "kernzin": "Maak duidelijk wie beslist en hoe.",
+      "voorbeelden": [
+        "Je zegt: ik beslis na jullie advies.",
+        "Je stemt bij een gelijkwaardige keuze.",
+        "Je legt vooraf de besluitmethode vast.",
+        "Je vraagt wie de eindbeslissing heeft."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Waarom is dit nodig?",
           "opties": [
             "Zo wint de luidste.",
-            "Zo vertraag je.",
-            "Zo vermijd je verwarring over wie beslist."
+            "Zo vermijd je verwarring over wie beslist.",
+            "Zo vertraag je."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Duidelijkheid helpt."
         }
       ]
     },
     {
-      "id": "crucial-conversations-10",
+      "id": "crucial-conversations-12",
       "kop": "Zet woorden om in actie",
-      "kernzin": "Wie doet wat, tegen wanneer? Volg het op.",
-      "uitleg": "Een goed gesprek zonder opvolging verdampt. Noteer afspraken en controleer ze.",
-      "voorbeeld": "We spreken af dat jij vrijdag het rapport stuurt.",
-      "onthoud": "Maak afspraken concreet.",
+      "uitleg": "Een goed gesprek heeft pas waarde als er iets mee gebeurt. Bepaal wie wat doet, tegen wanneer, en hoe je dat opvolgt. Schrijf het op en controleer. Zonder afspraken vergeet men of begrijpt men verschillend. Maak vervolgafspraken. Zo wordt de dialoog resultaat. Anders blijft het bij mooie woorden.",
+      "kernzin": "Spreek af wie wat doet, tegen wanneer.",
+      "voorbeelden": [
+        "We spreken af dat jij vrijdag het rapport stuurt.",
+        "Je noteert de afspraken na het overleg.",
+        "Je plant een korte check na een week.",
+        "Je vraagt: wanneer kijken we of dit werkt?"
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat doe je na het gesprek?",
           "opties": [
-            "Afspraken vastleggen en opvolgen.",
             "Alles vergeten.",
-            "Opnieuw beginnen."
+            "Opnieuw beginnen.",
+            "Afspraken vastleggen en opvolgen."
           ],
-          "juist": 0,
+          "juist": 2,
           "feedback": "Opvolging maakt het effectief."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

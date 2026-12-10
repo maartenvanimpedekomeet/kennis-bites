@@ -14,11 +14,15 @@
   "ideeen": [
     {
       "id": "thinking-fast-and-slow-01",
-      "kop": "Systeem 1 en systeem 2",
-      "kernzin": "Systeem 1 denkt snel en automatisch, systeem 2 traag en bewust.",
-      "uitleg": "Systeem 1 doet het meeste werk zonder moeite. Systeem 2 stapt in bij moeilijke taken, maar is lui en moe snel.",
-      "voorbeeld": "Je ziet een boos gezicht (systeem 1) of rekent 17 x 24 (systeem 2).",
-      "onthoud": "Snel is niet altijd juist.",
+      "kop": "Twee systemen in je hoofd",
+      "uitleg": "Kahneman beschrijft twee manieren van denken. Systeem 1 werkt snel, automatisch en zonder moeite. Het herkent gezichten, leest emoties en geeft eerste indrukken. Systeem 2 is traag, bewust en vraagt inspanning. Het rekent, plant en controleert. Samen vormen ze ons denken. Het meeste dagelijks gedrag komt van systeem 1. Dat is efficiënt, maar het maakt ook systematische fouten.",
+      "kernzin": "Snel denken is handig, maar kan zich vergissen.",
+      "voorbeelden": [
+        "Je ziet een boos gezicht en weet het meteen.",
+        "Je rekent 17 x 24 en moet hard nadenken.",
+        "Je rijdt een bekende weg zonder erbij na te denken.",
+        "Je kiest een restaurant op gevoel."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -35,11 +39,15 @@
     },
     {
       "id": "thinking-fast-and-slow-02",
-      "kop": "Ons brein is lui",
-      "kernzin": "Systeem 2 doet het minst mogelijke werk, en laat systeem 1 beslissen.",
-      "uitleg": "Daardoor aanvaarden we vaak een snel, plausibel antwoord zonder het te controleren.",
-      "voorbeeld": "Je antwoordt op de balletje-en-knuppelvraag zonder te rekenen.",
-      "onthoud": "Controleer je eerste indruk.",
+      "kop": "Systeem 2 is lui",
+      "uitleg": "Bewust nadenken kost energie, en ons brein spaart die. Systeem 2 doet vaak het minste wat nodig is. Daardoor accepteren we snel een plausibel antwoord van systeem 1. Een bekend voorbeeld: een balletje en een knuppel kosten samen 1,10 euro. De knuppel kost 1 euro meer dan het balletje. Velen zeggen meteen 10 cent, maar het juiste antwoord is 5 cent. Het fout antwoord voelt juist omdat we niet controleren.",
+      "kernzin": "Ons brein neemt de makkelijke weg tenzij we bewust controleren.",
+      "voorbeelden": [
+        "Je antwoordt op de balletje-en-knuppelvraag zonder te rekenen.",
+        "Je geeft een snel oordeel over een kandidaat.",
+        "Je accepteert een eerste verklaring zonder te controleren.",
+        "Je neemt even tijd om een resultaat na te rekenen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,116 +64,365 @@
     },
     {
       "id": "thinking-fast-and-slow-03",
+      "kop": "Vloeiend lijkt waar",
+      "uitleg": "Als iets gemakkelijk te lezen of te begrijpen is, geloven we het sneller. Kahneman noemt dat cognitief gemak. Een herhaalde uitspraak voelt vertrouwd en daarom waar. Ook een duidelijk lettertype of rijm maakt iets overtuigender. Dat kan misleiden. Controleer dus of iets klopt, niet enkel of het prettig klinkt. Vraag naar bewijs.",
+      "kernzin": "Wat vlot en vertrouwd aanvoelt, lijkt eerder waar.",
+      "voorbeelden": [
+        "Je gelooft een slogan omdat je hem vaak hoorde.",
+        "Een tekst in duidelijke letters lijkt betrouwbaarder.",
+        "Een rijmpje blijft beter hangen dan een feit.",
+        "Je zoekt een tweede bron voor een claim."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is cognitief gemak?",
+          "opties": [
+            "Iets is moeilijk om te lezen.",
+            "Iets is bewezen.",
+            "Iets voelt vertrouwd en daardoor eerder waar."
+          ],
+          "juist": 2,
+          "feedback": "Controleer ook wat vertrouwd klinkt."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-04",
+      "kop": "Wat je ziet is alles wat er is",
+      "uitleg": "Kahneman noemt dit WYSIATI. Ons brein bouwt een verhaal op basis van de informatie die er is, ook als die beperkt is. We denken niet aan wat we niet weten. Daardoor voelen conclusies zekerder dan ze zijn. Een eerste indruk van iemand lijkt compleet. De kwaliteit van het verhaal telt voor ons, niet de hoeveelheid bewijs. Vraag jezelf: wat weet ik niet?",
+      "kernzin": "We oordelen over wat we zien en vergeten wat we niet weten.",
+      "voorbeelden": [
+        "Je beoordeelt iemand na tien minuten gesprek.",
+        "Je trekt een conclusie uit één nieuwsbericht.",
+        "Je beslist op basis van een paar reviews.",
+        "Je vraagt: welke info ontbreekt me?"
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overmoed door WYSIATI?",
+          "opties": [
+            "Meer vertrouwen hebben dan het bewijs toelaat.",
+            "Te veel twijfelen.",
+            "Nooit beslissen."
+          ],
+          "juist": 0,
+          "feedback": "Een verhaal voelt overtuigend."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-05",
       "kop": "Het ankereffect",
-      "kernzin": "Een getal dat je net hebt gehoord, beïnvloedt je schatting.",
-      "uitleg": "Zelfs een willekeurig getal kan je gok sturen. Dat gebeurt in onderhandelingen en prijzen.",
-      "voorbeeld": "Een dure prijs eerst, daarna lijkt het tweede product goedkoop.",
-      "onthoud": "Pas op voor de eerste prijs.",
+      "uitleg": "Een getal dat je net gehoord hebt, beïnvloedt je schatting. Kahneman en Tversky toonden dit aan met een rad dat op een willekeurig getal stopte. Mensen schatten daarna het aantal Afrikaanse landen in de VN hoger of lager, afhankelijk van dat getal. Zo werkt ook de eerste prijs bij een onderhandeling. We passen het getal te weinig aan. Wees bewust van de eerste prijs die je hoort.",
+      "kernzin": "Een eerste getal beïnvloedt je schatting, ook als het willekeurig is.",
+      "voorbeelden": [
+        "Een dure prijs eerst, daarna lijkt het tweede product goedkoop.",
+        "Een winkel toont een doorgestreepte oude prijs.",
+        "Je noemt zelf het eerste bedrag bij een onderhandeling.",
+        "Je zoekt eerst zelf een inschatting vooraf."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is een anker?",
           "opties": [
             "Een zware last.",
-            "Een zekerheid.",
-            "Een eerste getal dat je schatting beïnvloedt."
+            "Een eerste getal dat je schatting beïnvloedt.",
+            "Een zekerheid."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Het werkt ook als het willekeurig is."
         }
       ]
     },
     {
-      "id": "thinking-fast-and-slow-04",
+      "id": "thinking-fast-and-slow-06",
       "kop": "Beschikbaarheidsheuristiek",
-      "kernzin": "Wat gemakkelijk te binnen schiet, lijkt waarschijnlijker.",
-      "uitleg": "Dramatische gebeurtenissen blijven hangen en krijgen te veel gewicht. Zo overschatten we zeldzame risico's.",
-      "voorbeeld": "Na een vliegtuigongeluk zijn mensen banger voor vliegen.",
-      "onthoud": "Zoek cijfers.",
+      "uitleg": "We schatten hoe vaak iets voorkomt aan de hand van hoe makkelijk voorbeelden te binnen schieten. Dramatische en recente gebeurtenissen blijven hangen. Zo overschatten we zeldzame, spectaculaire risico's. Na een vliegtuigongeluk worden mensen angstiger voor vliegen. Tegelijk onderschatten we alledaagse gevaren. Cijfers geven een beter beeld dan onze indruk. Let op wat de media je laten zien.",
+      "kernzin": "Wat makkelijk te binnen schiet, lijkt waarschijnlijker.",
+      "voorbeelden": [
+        "Na een vliegtuigongeluk zijn mensen banger voor vliegen.",
+        "Je denkt dat misdaad toeneemt door nieuwsberichten.",
+        "Je overschat haaienaanvallen.",
+        "Je zoekt statistieken in plaats van op je gevoel te vertrouwen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is de beschikbaarheidsheuristiek?",
           "opties": [
-            "Je schat iets waarschijnlijker als het je makkelijk te binnen schiet.",
             "Je rekent altijd na.",
-            "Je kijkt naar statistiek."
+            "Je kijkt naar statistiek.",
+            "Je schat iets waarschijnlijker als het je makkelijk te binnen schiet."
           ],
-          "juist": 0,
+          "juist": 2,
           "feedback": "Opvallendheid bedriegt."
         }
       ]
     },
     {
-      "id": "thinking-fast-and-slow-05",
-      "kop": "Verliesaversie",
-      "kernzin": "Een verlies doet ongeveer twee keer zoveel pijn als een gelijke winst plezier geeft.",
-      "uitleg": "Daardoor nemen we soms slechte beslissingen om verlies te vermijden. Dit zit in de prospect theory van Kahneman en Tversky.",
-      "voorbeeld": "Je houdt een slecht aandeel aan omdat verkopen verlies bevestigt.",
-      "onthoud": "Verlies weegt zwaarder.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat zegt verliesaversie?",
-          "opties": [
-            "Winst en verlies voelen gelijk.",
-            "Verlies voelt erger dan een gelijke winst.",
-            "We zoeken verlies op."
-          ],
-          "juist": 1,
-          "feedback": "Daarom zijn we terughoudend."
-        }
-      ]
-    },
-    {
-      "id": "thinking-fast-and-slow-06",
-      "kop": "Overmoed",
-      "kernzin": "We zijn zekerder van ons oordeel dan de feiten rechtvaardigen.",
-      "uitleg": "Een samenhangend verhaal geeft vertrouwen, ook als de gegevens beperkt zijn. Kahneman noemt dit 'wat je ziet is alles wat er is'.",
-      "voorbeeld": "Je beoordeelt iemand na tien minuten gesprek.",
-      "onthoud": "Zeker voelen is geen bewijs.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat is overmoed?",
-          "opties": [
-            "Te veel twijfelen.",
-            "Nooit beslissen.",
-            "Meer vertrouwen hebben dan het bewijs toelaat."
-          ],
-          "juist": 2,
-          "feedback": "Een verhaal voelt overtuigend."
-        }
-      ]
-    },
-    {
       "id": "thinking-fast-and-slow-07",
-      "kop": "Planningsfout",
-      "kernzin": "We schatten tijd en kosten van eigen plannen te laag in.",
-      "uitleg": "We kijken naar het ideale scenario. Kahneman raadt aan te kijken naar vergelijkbare projecten (de buitenblik).",
-      "voorbeeld": "Je verbouwing duurt weer langer dan gepland.",
-      "onthoud": "Kijk naar eerdere gevallen.",
+      "kop": "Representativiteit en het Linda-probleem",
+      "uitleg": "Mensen beoordelen kansen op basis van hoe goed iets in een stereotype past. In het Linda-probleem beschrijft Kahneman een intelligente, activistische vrouw. De meeste mensen vinden het waarschijnlijker dat ze bankbediende én feministe is dan enkel bankbediende. Dat kan niet kloppen, want een combinatie is nooit waarschijnlijker dan één onderdeel. Dit heet de conjunctiefout. Een goed verhaal voelt waarschijnlijker dan een kaal feit.",
+      "kernzin": "Een detailrijk verhaal lijkt waarschijnlijker dan een eenvoudig feit.",
+      "voorbeelden": [
+        "Je denkt dat iemand met een bril en boek eerder bibliothecaris is dan verkoper.",
+        "Je vindt 'een brand door kortsluiting en slechte isolatie' waarschijnlijker dan 'een brand'.",
+        "Je let niet op hoe veel verkopers er zijn.",
+        "Je vraagt: past dit in een stereotype of klopt het?"
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat helpt tegen de planningsfout?",
+          "vraag": "Wat toont het Linda-probleem?",
           "opties": [
-            "Kijken naar vergelijkbare projecten.",
-            "Optimistischer plannen.",
-            "Geen planning maken."
+            "Een combinatie lijkt waarschijnlijker dan één onderdeel.",
+            "Linda is bankbediende.",
+            "Stereotypes kloppen altijd."
           ],
           "juist": 0,
-          "feedback": "De buitenblik helpt."
+          "feedback": "Detail verhoogt de geloofwaardigheid, niet de kans."
         }
       ]
     },
     {
       "id": "thinking-fast-and-slow-08",
+      "kop": "Basisfrequenties negeren",
+      "uitleg": "Wie een kans inschat, moet starten bij hoe vaak iets in het algemeen voorkomt. Kahneman toont dat mensen die basisfrequentie vergeten als er een levendig verhaal is. Een zeldzame ziekte blijft zeldzaam, ook na een positieve test van 90 procent. Begin dus met de statistiek en pas aan met bijkomende informatie. Dat is een kern van Bayesiaans denken. Het voelt onnatuurlijk maar werkt beter.",
+      "kernzin": "Begin altijd met hoe vaak iets in het algemeen voorkomt.",
+      "voorbeelden": [
+        "Een positieve test voor een zeldzame ziekte is vaak een vals alarm.",
+        "Je denkt dat een 'rustige' man bibliothecaris is, terwijl er veel meer verkopers zijn.",
+        "Een start-up lijkt kansrijk, maar de meeste mislukken.",
+        "Je zoekt eerst de algemene cijfers."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee begin je bij een kans?",
+          "opties": [
+            "Met een eerste indruk.",
+            "Met hoe vaak iets in het algemeen voorkomt.",
+            "Met een anekdote."
+          ],
+          "juist": 1,
+          "feedback": "Pas daarna bijsturen."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-09",
+      "kop": "Regressie naar het gemiddelde",
+      "uitleg": "Uitzonderlijke prestaties worden meestal gevolgd door minder uitzonderlijke. Dat komt door toeval, niet door oorzaken. Kahneman vertelt over vliegtuiginstructeurs die dachten dat kritiek hielp en lof schaadde. In werkelijkheid verbeterden slechte pogingen vanzelf. We zoeken graag een oorzaak voor wat toeval is. Weet dat extreme uitkomsten vaak terugvallen. Zo trek je minder valse conclusies.",
+      "kernzin": "Na een uitschieter volgt meestal iets gewoners, zonder dat er een oorzaak is.",
+      "voorbeelden": [
+        "Een sporter met een recordseizoen doet het daarna gewoner.",
+        "Na een slechte dag lijkt het te verbeteren zonder ingreep.",
+        "Een straf lijkt te werken omdat het resultaat vanzelf beter werd.",
+        "Je wacht af voor je een oorzaak aanwijst."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is regressie naar het gemiddelde?",
+          "opties": [
+            "Alles wordt slechter.",
+            "Alles blijft gelijk.",
+            "Extreme resultaten worden vaak gevolgd door normalere."
+          ],
+          "juist": 2,
+          "feedback": "Toeval zorgt voor schommelingen."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-10",
+      "kop": "Het verhaal achteraf",
+      "uitleg": "We maken van het verleden graag een logisch verhaal. Kahneman noemt het narratieve denkfout. Succes wordt achteraf toegeschreven aan visie en talent, en falen aan fouten. In werkelijkheid speelt toeval een grote rol. Achteraf lijkt alles voorspelbaar. Daardoor leren we minder dan we denken. Wees voorzichtig met succesverhalen van bedrijven en managers.",
+      "kernzin": "Succesverhalen onderschatten de rol van toeval.",
+      "voorbeelden": [
+        "Een bedrijf wordt achteraf een visionair genoemd.",
+        "Een belegger krijgt eer voor een gelukkige reeks.",
+        "Je denkt na een crisis: dit was duidelijk.",
+        "Je vraagt wat toeval deed in een succesverhaal."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevaar van succesverhalen?",
+          "opties": [
+            "Ze onderschatten toeval en geven een vals gevoel van voorspelbaarheid.",
+            "Ze zijn altijd waar.",
+            "Ze motiveren nooit."
+          ],
+          "juist": 0,
+          "feedback": "Achteraf lijkt alles logisch."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-11",
+      "kop": "De illusie van validiteit",
+      "uitleg": "Kahneman beschrijft hoe hij als legerpsycholoog soldaten beoordeelde. Hij en zijn collega's voelden zich zeker van hun voorspellingen. Achteraf bleek hun nauwkeurigheid zwak. Het gevoel van zekerheid zegt niets over de juistheid. Dat geldt ook voor professionele experts in vele domeinen. Een consistent verhaal geeft vertrouwen, geen bewijs. Meet daarom je voorspellingen na.",
+      "kernzin": "Zeker voelen betekent niet dat je gelijk hebt.",
+      "voorbeelden": [
+        "Een interviewer is zeker over zijn oordeel maar zit er vaak naast.",
+        "Een analist voelt zich zeker over zijn voorspelling.",
+        "Je schrijft je voorspelling op en vergelijkt later.",
+        "Je vraagt een tweede beoordelaar zonder je mening te vertellen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat toont de illusie van validiteit?",
+          "opties": [
+            "Experts zitten altijd juist.",
+            "Zekerheid is geen bewijs van juistheid.",
+            "Twijfel is zwakte."
+          ],
+          "juist": 1,
+          "feedback": "Meet je voorspellingen."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-12",
+      "kop": "Algoritmes verslaan vaak experts",
+      "uitleg": "Paul Meehl toonde dat eenvoudige formules vaak beter voorspellen dan experts. Kahneman bevestigt dat. Experts hebben veel ruis in hun oordeel. Een formule is consequent. Ze kan niet moe zijn of beïnvloed worden door stemming. Gebruik dus checklists of scores voor beslissingen zoals aannemen. Combineer dat met menselijk oordeel waar het kan. Zo daalt de ruis.",
+      "kernzin": "Eenvoudige regels voorspellen vaak beter dan intuïtief oordeel.",
+      "voorbeelden": [
+        "Je gebruikt een scorekaart bij sollicitaties.",
+        "Je stelt vooraf criteria op voor een keuze.",
+        "Je volgt een checklist bij een medische ingreep.",
+        "Je beoordeelt kandidaten in dezelfde volgorde met dezelfde vragen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom werken formules vaak beter?",
+          "opties": [
+            "Ze zijn creatiever.",
+            "Ze zijn menselijker.",
+            "Ze zijn consequent en hebben geen ruis."
+          ],
+          "juist": 2,
+          "feedback": "Intuïtie is vaak inconsistent."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-13",
+      "kop": "Wanneer is intuïtie betrouwbaar?",
+      "uitleg": "Intuïtie kan betrouwbaar zijn als je lang oefent in een stabiele omgeving met snelle feedback. Een schaker of een brandweerman leert patronen herkennen. Kahneman en Gary Klein bespreken dit samen. In onvoorspelbare omgevingen, zoals beurzen of politiek, werkt intuïtie niet. Vraag je af of de omgeving regelmatig genoeg is en of je feedback kreeg. Dan weet je hoeveel je op je gevoel mag vertrouwen.",
+      "kernzin": "Vertrouw intuïtie enkel in regelmatige omgevingen met veel oefening.",
+      "voorbeelden": [
+        "Een ervaren verpleegkundige voelt dat een patiënt verslechtert.",
+        "Een schaker ziet een sterke zet.",
+        "Een beginneling vertrouwt op zijn gevoel in een onbekende sector.",
+        "Je vraagt of je veel feedback kreeg in dit domein."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is intuïtie betrouwbaar?",
+          "opties": [
+            "Bij veel oefening in een stabiele omgeving.",
+            "Altijd.",
+            "Nooit."
+          ],
+          "juist": 0,
+          "feedback": "Het hangt af van de context."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-14",
+      "kop": "De planningsfout en de buitenblik",
+      "uitleg": "We schatten tijd en kosten van eigen projecten te laag in. We kijken naar het ideale scenario en vergeten vertragingen. Kahneman noemt dit de planning fallacy. Hij raadt aan de buitenblik te gebruiken: kijk hoe vergelijkbare projecten in het verleden verliepen. Gebruik die cijfers als vertrekpunt. Pas het daarna aan aan jouw specifieke situatie. Zo plan je realistischer.",
+      "kernzin": "Kijk naar vergelijkbare projecten in plaats van enkel naar je eigen plan.",
+      "voorbeelden": [
+        "Je verbouwing duurt weer langer dan gepland.",
+        "Een softwareproject loopt maanden uit.",
+        "Je vraagt hoe lang vergelijkbare projecten duurden.",
+        "Je voegt standaard 30 procent extra tijd toe."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt tegen de planningsfout?",
+          "opties": [
+            "Optimistischer plannen.",
+            "Kijken naar vergelijkbare projecten.",
+            "Geen planning maken."
+          ],
+          "juist": 1,
+          "feedback": "De buitenblik helpt."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-15",
+      "kop": "Premortem",
+      "uitleg": "Een premortem is een techniek die Gary Klein voorstelde en Kahneman waardeert. Voor je een plan start, stel je je voor dat het over een jaar mislukt is. Elk teamlid schrijft op waarom. Zo komen risico's boven die anders niemand durft uit te spreken. Het verlaagt groepsdruk en overmoed. Het geeft ruimte aan twijfel. Je past het plan daarna aan.",
+      "kernzin": "Stel je voor dat je plan mislukt is en zoek waarom.",
+      "voorbeelden": [
+        "Je team schrijft op waarom een lancering zou mislukken.",
+        "Je bespreekt risico's voor je een verbouwing start.",
+        "Je vraagt een kritisch collega mee te denken.",
+        "Je past je planning aan na de risicolijst."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je bij een premortem?",
+          "opties": [
+            "Je viert vooraf succes.",
+            "Je stopt het plan.",
+            "Je stelt je voor dat het plan mislukt is en zoekt de oorzaken."
+          ],
+          "juist": 2,
+          "feedback": "Zo komen risico's vroeg boven."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-16",
+      "kop": "Verliesaversie en prospect theory",
+      "uitleg": "In de prospect theory zeggen Kahneman en Tversky dat we uitkomsten beoordelen ten opzichte van een referentiepunt. Verlies weegt zwaarder dan winst. Ongeveer twee keer zwaarder, zegt het boek. Daardoor houden we vast aan wat we hebben en nemen we weinig risico bij winst. Bij zekere verliezen zijn mensen juist risicozoekend. Dat verklaart veel financiële beslissingen. Bewust zijn helpt rationeler te kiezen.",
+      "kernzin": "Een verlies weegt zwaarder dan een gelijke winst.",
+      "voorbeelden": [
+        "Je houdt een slecht aandeel aan om verlies niet te bevestigen.",
+        "Je weigert een eerlijke gok met gelijke kansen.",
+        "Je vindt een korting minder belangrijk dan een toeslag.",
+        "Je beslist alsof je het ding nog niet bezat."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt verliesaversie?",
+          "opties": [
+            "Verlies voelt erger dan een gelijke winst.",
+            "Winst en verlies voelen gelijk.",
+            "We zoeken verlies op."
+          ],
+          "juist": 0,
+          "feedback": "Daarom zijn we terughoudend."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-17",
       "kop": "Framing",
-      "kernzin": "De manier waarop iets wordt voorgesteld, verandert je keuze.",
-      "uitleg": "'90% overleeft' klinkt beter dan '10% sterft', hoewel het hetzelfde is. Beschrijf daarom hetzelfde probleem op meerdere manieren.",
-      "voorbeeld": "Een vleeswaar is '90% vetvrij'.",
-      "onthoud": "Herformuleer eens.",
+      "uitleg": "De manier waarop een keuze wordt voorgesteld, verandert onze keuze. In het bekende voorbeeld moeten mensen kiezen tussen twee programma's tegen een ziekte die 600 mensen bedreigt. Als het gaat om 'levens redden' kiezen ze zeker. Gaat het over 'mensen die sterven', dan kiezen ze de gok. Het gaat om dezelfde cijfers. Dit toont dat onze voorkeur niet altijd rationeel is. Herformuleer een probleem op meerdere manieren.",
+      "kernzin": "Dezelfde informatie, anders verwoord, geeft andere keuzes.",
+      "voorbeelden": [
+        "'90% overleeft' klinkt beter dan '10% sterft'.",
+        "Een vleeswaar is '90% vetvrij'.",
+        "Een korting klinkt beter dan een toeslag.",
+        "Je herformuleert een keuze voor je beslist."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -181,48 +438,106 @@
       ]
     },
     {
-      "id": "thinking-fast-and-slow-09",
-      "kop": "Twee zelven: ervarend en herinnerend",
-      "kernzin": "Hoe je iets beleeft, verschilt van hoe je het herinnert.",
-      "uitleg": "Het herinnerende zelf let vooral op het hoogtepunt en het einde. Daardoor beoordelen we ervaringen anders dan hoe ze waren.",
-      "voorbeeld": "Een vakantie met een mooi einde onthoud je als beter.",
-      "onthoud": "Het einde telt.",
+      "id": "thinking-fast-and-slow-18",
+      "kop": "Sunk costs en het bezitseffect",
+      "uitleg": "Mensen waarderen wat ze bezitten meer dan wat ze niet hebben. Dat is het bezitseffect. Ze blijven ook investeren in iets slechts omdat ze al veel hebben ingezet. Dat is de sunk-costfout. Beide komen voort uit verliesaversie. Kahneman raadt aan beslissingen te bekijken alsof je nieuw begint. Vraag: zou ik dit nu nog kiezen? Dat maakt je nuchterder.",
+      "kernzin": "Beslis alsof je opnieuw begint, zonder wat je al investeerde.",
+      "voorbeelden": [
+        "Je kijkt een slechte film uit omdat je betaald hebt.",
+        "Je vraagt te veel voor je gebruikte fiets.",
+        "Je blijft in een project omdat het al veel kostte.",
+        "Je vraagt: zou ik dit nu starten?"
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je om met sunk costs?",
+          "opties": [
+            "Alles opgeven.",
+            "Meer investeren.",
+            "Kijk enkel naar toekomstige kosten en baten."
+          ],
+          "juist": 2,
+          "feedback": "Vergeet wat je al uitgaf."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-19",
+      "kop": "Twee zelven",
+      "uitleg": "Kahneman onderscheidt het ervarende zelf en het herinnerende zelf. Het ervarende zelf leeft het moment. Het herinnerende zelf vertelt achteraf het verhaal en maakt de beslissingen. Het herinnerende zelf onthoudt vooral de piek en het einde, en negeert de duur. Dat is de piek-eindregel. Zo kan een pijnlijke ingreep die mild eindigt, beter herinnerd worden. Het heeft gevolgen voor keuzes in geluk.",
+      "kernzin": "We beoordelen ervaringen vooral op hoogtepunt en einde.",
+      "voorbeelden": [
+        "Een vakantie met een mooi einde onthoud je als beter.",
+        "Een pijnlijke behandeling met een zachte afloop voelt minder erg.",
+        "Je beoordeelt een concert op de laatste nummers.",
+        "Je zorgt dat een gesprek positief eindigt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat onthoudt het herinnerende zelf?",
           "opties": [
+            "Vooral het hoogtepunt en het einde.",
             "Alles evenveel.",
-            "Enkel het begin.",
-            "Vooral het hoogtepunt en het einde."
+            "Enkel het begin."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Dat noemen we de piek-eindregel."
         }
       ]
     },
     {
-      "id": "thinking-fast-and-slow-10",
-      "kop": "Wees voorzichtig met intuïtie",
-      "kernzin": "Intuïtie is betrouwbaar als je oefent in een voorspelbare omgeving.",
-      "uitleg": "Een schaker of verpleegkundige ontwikkelt gevoel door veel feedback. In onvoorspelbare gebieden is intuïtie weinig waard.",
-      "voorbeeld": "Je vertrouwt het gevoel van een ervaren brandweerman.",
-      "onthoud": "Vertrouw geoefend gevoel.",
+      "id": "thinking-fast-and-slow-20",
+      "kop": "De focusillusie",
+      "uitleg": "Kahneman zegt: niets in het leven is zo belangrijk als je denkt terwijl je eraan denkt. Dat is de focusillusie. Wie nadenkt over het effect van een salaris of een verhuis, overschat het effect op zijn geluk. Na een tijd wennen we eraan. De aandacht gaat naar iets anders. Dat helpt om grote beslissingen te relativeren. Je geluk hangt van meerdere dingen af.",
+      "kernzin": "Je overschat hoeveel één ding je geluk bepaalt.",
+      "voorbeelden": [
+        "Je denkt dat een betere auto je jaren gelukkiger maakt.",
+        "Je denkt dat een verhuizing je leven zal veranderen.",
+        "Je overschat het effect van een promotie.",
+        "Je kijkt naar het totaalplaatje van je leven."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wanneer is intuïtie betrouwbaar?",
+          "vraag": "Wat is de focusillusie?",
           "opties": [
-            "Bij veel oefening in een stabiele omgeving.",
-            "Altijd.",
-            "Nooit."
+            "Je ziet niets meer.",
+            "Je overschat het belang van iets terwijl je eraan denkt.",
+            "Je focust te weinig."
           ],
-          "juist": 0,
-          "feedback": "Het hangt af van de context."
+          "juist": 1,
+          "feedback": "Aandacht vergroot het belang."
+        }
+      ]
+    },
+    {
+      "id": "thinking-fast-and-slow-21",
+      "kop": "Wees bescheiden over je kennis",
+      "uitleg": "Het hoofdidee van Kahneman is bescheidenheid. We kunnen onze fouten niet gemakkelijk zien, maar we kunnen ze voorkomen door bewuste gewoontes. Bespreek beslissingen met anderen. Gebruik checklists en cijfers. Neem tijd bij belangrijke keuzes. Je kan leren de signalen van valkuilen te herkennen. Het gaat niet om perfectie maar om betere beslissingen.",
+      "kernzin": "Vertraag bij belangrijke beslissingen en gebruik checklists en anderen.",
+      "voorbeelden": [
+        "Je bespreekt een belangrijke keuze met een kritisch vriend.",
+        "Je neemt een nacht bedenktijd.",
+        "Je gebruikt een checklist voor een aankoop.",
+        "Je schrijft eerst je argumenten voor en tegen op."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt tegen denkfouten?",
+          "opties": [
+            "Altijd op je gevoel vertrouwen.",
+            "Nooit beslissen.",
+            "Vertragen, cijfers gebruiken en anderen vragen."
+          ],
+          "juist": 2,
+          "feedback": "Kleine gewoontes helpen."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

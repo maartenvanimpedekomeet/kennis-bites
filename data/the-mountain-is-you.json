@@ -15,52 +15,64 @@
     {
       "id": "the-mountain-is-you-01",
       "kop": "Zelfsabotage heeft een reden",
-      "kernzin": "Wat je tegenhoudt, wil je meestal ergens tegen iets beschermen.",
-      "uitleg": "Volgens Wiest geeft zelfsabotage ons vaak een gevoel van veiligheid of controle. Het gedrag lost iets op, ook al kost het ons veel.",
-      "voorbeeld": "Je stelt een sollicitatie uit omdat afwijzing pijn doet.",
-      "onthoud": "Vraag wat het gedrag je oplevert.",
+      "uitleg": "Wiest start met een vaststelling: je werkt jezelf soms tegen, ook al wil je iets graag. Ze zegt dat dit gedrag zelden zomaar gebeurt. Meestal beschermt het je tegen een gevoel dat je liever niet voelt, zoals angst, schaamte of onzekerheid. Het gedrag geeft je op korte termijn rust of controle. Op lange termijn houdt het je vast. Daarom is de eerste vraag niet 'wat is er mis met mij', maar 'wat probeer ik te vermijden'. Zodra je dat ziet, kan je kiezen wat je ermee doet.",
+      "kernzin": "Zelfsabotage beschermt je tegen een onaangenaam gevoel.",
+      "voorbeelden": [
+        "Je stelt een sollicitatie uit omdat afwijzing pijn zou doen.",
+        "Je begint ruzie vlak voor een belangrijke stap in een relatie.",
+        "Je maakt een project nooit af, zodat het nooit beoordeeld kan worden.",
+        "Je blijft drukker bezig dan nodig, zodat je niet moet stilstaan bij wat je voelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Waar komt zelfsabotage volgens Wiest vaak vandaan?",
+          "vraag": "Wat zit er volgens Wiest vaak achter zelfsabotage?",
           "opties": [
-            "Het gedrag beschermt ons tegen iets wat we onaangenaam vinden.",
-            "Uit gebrek aan intelligentie.",
-            "Uit pure luiheid."
+            "Een poging om een onaangenaam gevoel te vermijden.",
+            "Gebrek aan intelligentie.",
+            "Pech die je niet kan veranderen."
           ],
           "juist": 0,
-          "feedback": "Het gedrag lost vaak kortetermijnangst of onzekerheid op."
+          "feedback": "Het gedrag lost op korte termijn iets op, daarom houd je het vol."
         }
       ]
     },
     {
       "id": "the-mountain-is-you-02",
       "kop": "De berg ben jij",
-      "kernzin": "Het grootste obstakel zit in jezelf, niet in de wereld buiten jou.",
-      "uitleg": "De titel zegt het: je beklimt niet een berg buiten je, maar je eigen gewoonten, angsten en overtuigingen. Wie dat inziet, kan beginnen veranderen.",
-      "voorbeeld": "Je ergert je aan je baas, maar eigenlijk durf je zelf je mening niet te zeggen.",
-      "onthoud": "Kijk eerst naar jezelf.",
+      "uitleg": "De titel van het boek is een beeld. Je kijkt vaak naar buiten voor de reden waarom iets niet lukt: je baas, je omgeving of je verleden. Wiest zegt dat de echte berg in jezelf zit. Dat zijn je gewoontes, je overtuigingen en je angsten. Dat klinkt streng, maar het is ook goed nieuws. Wat in jou zit, kan je zelf veranderen. Wie dat inziet, krijgt meer macht over zijn eigen leven.",
+      "kernzin": "Het grootste obstakel zit in je eigen patronen, en dus kan jij het veranderen.",
+      "voorbeelden": [
+        "Je ergert je dagelijks aan een collega, maar durft zelf nooit je grens aan te geven.",
+        "Je zegt dat je geen tijd hebt om te sporten, maar je zit elke avond urenlang op je telefoon.",
+        "Je wil een nieuwe job, maar je solliciteert niet uit angst om te falen.",
+        "Je klaagt over je financiën, maar kijkt nooit naar je uitgaven."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat bedoelt de titel 'De berg ben jij'?",
+          "vraag": "Wat bedoelt de titel 'The Mountain Is You'?",
           "opties": [
             "Je moet een echte berg beklimmen.",
             "Het grootste obstakel zit in je eigen patronen.",
             "Anderen zijn altijd de oorzaak van je problemen."
           ],
           "juist": 1,
-          "feedback": "Verandering begint bij wat jij kan beïnvloeden."
+          "feedback": "Wat in jou zit, kan je zelf veranderen."
         }
       ]
     },
     {
       "id": "the-mountain-is-you-03",
       "kop": "Zelfbewustzijn komt eerst",
+      "uitleg": "Veranderen begint met opmerken. Wie een patroon niet ziet, kan het ook niet doorbreken. Wiest raadt aan om met nieuwsgierigheid naar je eigen gedrag te kijken, zonder jezelf meteen te veroordelen. Vraag je af wat je voelde vlak voor je reageerde. Schrijven helpt veel mensen om dat helder te krijgen. Na verloop van tijd zie je terugkerende thema's. Daar kan je dan iets mee doen.",
       "kernzin": "Je kan een patroon pas veranderen als je het ziet.",
-      "uitleg": "Wiest vraagt je om te onderzoeken waarom je doet wat je doet. Zonder dat inzicht blijf je dezelfde fout herhalen.",
-      "voorbeeld": "Je merkt dat je altijd ruzie maakt als je moe bent.",
-      "onthoud": "Eerst zien, dan veranderen.",
+      "voorbeelden": [
+        "Je noteert na elke ruzie wat je net daarvoor voelde.",
+        "Je merkt dat je altijd chips eet als je een moeilijk gesprek moet voeren.",
+        "Je ontdekt dat je vooral boos wordt als je moe bent.",
+        "Je vraagt een goede vriend welk patroon hij bij jou ziet."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,39 +90,47 @@
     {
       "id": "the-mountain-is-you-04",
       "kop": "Ongemak hoort bij groei",
-      "kernzin": "Je groeit niet zolang je het onaangename blijft vermijden.",
-      "uitleg": "Groei voelt vaak slecht aan, omdat je je oude veilige zone verlaat. Dat gevoel is geen teken dat je fout bezig bent.",
-      "voorbeeld": "Je begint opnieuw te sporten en alles doet pijn.",
-      "onthoud": "Ongemak is een teken van groei, geen alarm.",
+      "uitleg": "Groei voelt zelden goed. Je verlaat iets wat vertrouwd is en stapt in iets onbekends. Dat geeft spanning, twijfel en soms verdriet. Wiest zegt dat dit geen teken is dat je iets fout doet. Het is vaak juist het bewijs dat je ergens naartoe gaat. Wie elk ongemak vermijdt, blijft precies dezelfde persoon. Daarom oefen je best om dat gevoel even te dragen zonder weg te vluchten.",
+      "kernzin": "Ongemak is een normaal onderdeel van groei, geen alarm.",
+      "voorbeelden": [
+        "Je begint opnieuw te sporten en alles doet de eerste weken pijn.",
+        "Je verandert van job en voelt je eerst een beginner.",
+        "Je zegt voor het eerst nee tegen een vriend en voelt je schuldig.",
+        "Je gaat alleen naar een evenement en voelt je ongemakkelijk."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Hoe moet je ongemak bij verandering zien?",
+          "vraag": "Hoe ga je om met ongemak bij verandering?",
           "opties": [
-            "Als een normaal onderdeel van groei.",
-            "Als bewijs dat je moet stoppen.",
-            "Als iets wat je altijd moet vermijden."
+            "Je ziet het als een normaal onderdeel van groei.",
+            "Je stopt zodra het niet prettig voelt.",
+            "Je zoekt snel afleiding."
           ],
           "juist": 0,
-          "feedback": "Wie ongemak vermijdt, blijft dezelfde persoon."
+          "feedback": "Wie ongemak vermijdt, blijft hetzelfde doen."
         }
       ]
     },
     {
       "id": "the-mountain-is-you-05",
       "kop": "Je gevoelens zijn informatie",
+      "uitleg": "Veel mensen proberen vervelende gevoelens weg te duwen. Wiest zegt dat dit zelden werkt. Onderdrukte gevoelens komen vaak terug als gedrag: prikkelbaarheid, uitstellen of dwangmatig bezig zijn. Een gevoel vertelt je iets over wat je nodig hebt of wat niet klopt. Als je het benoemt en toelaat, verliest het kracht. Je hoeft er niet meteen naar te handelen. Eerst voelen en begrijpen is genoeg.",
       "kernzin": "Gevoelens vertellen je iets; je hoeft ze niet weg te duwen.",
-      "uitleg": "Wiest stelt dat onderdrukte emoties vaak als gedrag terugkomen. Door ze te benoemen en te voelen, verlies je er minder energie aan.",
-      "voorbeeld": "Je merkt dat je gespannen bent voor een gesprek en zegt dat tegen jezelf.",
-      "onthoud": "Voel het, benoem het.",
+      "voorbeelden": [
+        "Je merkt dat je gespannen bent voor een gesprek en zegt dat hardop tegen jezelf.",
+        "Je voelt verdriet na een afscheid en laat jezelf even huilen.",
+        "Je bent boos en gaat eerst wandelen voor je antwoordt.",
+        "Je schrijft op waarom je je rot voelt, in plaats van te scrollen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Hoe ga je volgens het boek best om met een lastige emotie?",
+          "vraag": "Hoe ga je volgens het boek best om met een lastig gevoel?",
           "opties": [
-            "Je negeert ze zo lang mogelijk.",
-            "Je erkent ze en onderzoekt wat ze zeggen.",
-            "Je laat ze je beslissingen bepalen."
+            "Je negeert het zo lang mogelijk.",
+            "Je erkent het en onderzoekt wat het zegt.",
+            "Je laat het je beslissingen bepalen."
           ],
           "juist": 1,
           "feedback": "Erkennen werkt beter dan wegduwen."
@@ -119,95 +139,190 @@
     },
     {
       "id": "the-mountain-is-you-06",
-      "kop": "Verander je dagelijkse keuzes",
-      "kernzin": "Grote verandering bestaat uit kleine, herhaalde keuzes.",
-      "uitleg": "Je wordt wie je bent door wat je dagelijks doet, niet door één groot moment. Kleine aanpassingen tellen op.",
-      "voorbeeld": "Je gaat elke dag tien minuten wandelen in plaats van niets te doen.",
-      "onthoud": "Klein en dagelijks wint.",
+      "kop": "Je kan niet rond je pijn heen",
+      "uitleg": "Wiest zegt dat je moeilijke gevoelens uiteindelijk moet doorleven. Wie ze blijft ontwijken, houdt ze eigenlijk bij zich. Het ontwijken kan vele vormen hebben: eten, werken, scrollen of drinken. Het geeft even verlichting maar lost niets op. Door pijn echt te voelen, kan ze verwerkt worden. Dat is niet prettig, maar het is wel een uitweg. Ze raadt aan jezelf daarbij vriendelijk te behandelen.",
+      "kernzin": "Wat je ontwijkt, blijft bij je; doorleven brengt verwerking.",
+      "voorbeelden": [
+        "Je zet na een verlies je rouw weg door extra uren te werken.",
+        "Je drinkt elke avond een glas om een zorg niet te voelen.",
+        "Je neemt tijd om te huilen na een teleurstelling in plaats van door te gaan alsof er niets is.",
+        "Je praat met een vriend over wat je dwarszit."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt er met gevoelens die je blijft ontwijken?",
+          "opties": [
+            "Ze verdwijnen vanzelf.",
+            "Ze worden zwakker.",
+            "Ze blijven bij je en komen vaak op een andere manier terug."
+          ],
+          "juist": 2,
+          "feedback": "Doorleven is de weg naar verwerking."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-07",
+      "kop": "Zorg voor je basis",
+      "uitleg": "Je kan geen goede keuzes maken als je uitgeput bent. Wiest wijst op de basis: slaap, beweging, rustige momenten en degelijke voeding. Dat klinkt eenvoudig, maar het is de grond onder alle andere veranderingen. Wie slecht slaapt, wordt sneller prikkelbaar en geeft sneller op. Zelfzorg is dus geen luxe. Het is onderhoud, zoals een auto die je laat nakijken. Kies eerst iets kleins en haalbaars.",
+      "kernzin": "Slaap, beweging en rust vormen de grond voor al het andere.",
+      "voorbeelden": [
+        "Je gaat vroeger slapen in plaats van nog een uur te scrollen.",
+        "Je wandelt elke dag tien minuten, ook als het regent.",
+        "Je plant elke week één avond zonder afspraken.",
+        "Je eet een echte maaltijd in plaats van snel iets tussendoor."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is zelfzorg belangrijk bij verandering?",
+          "opties": [
+            "Zonder basis lukt veranderen veel moeilijker.",
+            "Het is vooral een trend.",
+            "Het vervangt de noodzaak om iets te doen."
+          ],
+          "juist": 0,
+          "feedback": "Een uitgeput lichaam maakt veranderen zwaarder."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-08",
+      "kop": "Pas je gewoontes aan",
+      "uitleg": "Wiest zegt dat grote verandering uit kleine, herhaalde keuzes bestaat. Je wordt wie je bent door wat je dagelijks doet. Niet één groot moment verandert je leven, maar honderd kleine beslissingen. Kies daarom iets heel klein en herhaal het elke dag. Laat het gemakkelijker worden door je omgeving aan te passen. Na een tijd voelt het niet meer als een inspanning. Zo bouw je geleidelijk een nieuwe versie van jezelf.",
+      "kernzin": "Kleine dagelijkse keuzes bouwen een nieuwe identiteit.",
+      "voorbeelden": [
+        "Je legt je sportkleren klaar de avond voordien.",
+        "Je schrijft elke ochtend drie zinnen in een dagboek.",
+        "Je zet je telefoon om negen uur in een andere kamer.",
+        "Je bereidt op zondag je lunches voor de week voor."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat verandert je leven volgens Wiest het meest?",
           "opties": [
             "Eén groot besluit op nieuwjaar.",
-            "Wachten op motivatie.",
-            "Kleine keuzes die je dagelijks herhaalt."
-          ],
-          "juist": 2,
-          "feedback": "Dagelijkse herhaling bouwt je nieuwe identiteit."
-        }
-      ]
-    },
-    {
-      "id": "the-mountain-is-you-07",
-      "kop": "Laat een oude versie van jezelf los",
-      "kernzin": "Om te groeien moet je soms afscheid nemen van wie je was.",
-      "uitleg": "Gewoontes, vriendschappen of beelden over jezelf kunnen je vasthouden. Loslaten voelt als verlies, maar het geeft ruimte.",
-      "voorbeeld": "Je stopt met de rol van 'altijd de grappenmaker' te spelen.",
-      "onthoud": "Groei vraagt soms afscheid.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Waarom is loslaten soms nodig volgens het boek?",
-          "opties": [
-            "Omdat je oude identiteit je nieuwe richting kan blokkeren.",
-            "Omdat je verleden niets waard is.",
-            "Omdat je nooit meer mag terugkijken."
-          ],
-          "juist": 0,
-          "feedback": "Wie vasthoudt aan het oude zelf, groeit moeilijker."
-        }
-      ]
-    },
-    {
-      "id": "the-mountain-is-you-08",
-      "kop": "Zorg voor je eigen basis",
-      "kernzin": "Slaap, beweging en rust vormen de grond voor al het andere.",
-      "uitleg": "Wiest herinnert eraan dat je geest niet goed werkt als je lichaam uitgeput is. Zelfzorg is geen luxe maar basisonderhoud.",
-      "voorbeeld": "Je gaat vroeger slapen in plaats van nog een uur te scrollen.",
-      "onthoud": "Eerst je basis.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Waarom is zelfzorg belangrijk volgens het boek?",
-          "opties": [
-            "Het is vooral een trend.",
-            "Zonder basis lukt veranderen veel moeilijker.",
-            "Het vervangt de noodzaak om iets te doen."
+            "Kleine keuzes die je dagelijks herhaalt.",
+            "Wachten op motivatie."
           ],
           "juist": 1,
-          "feedback": "Een uitgeput lichaam maakt veranderen zwaarder."
+          "feedback": "Herhaling bouwt je nieuwe gewoontes."
         }
       ]
     },
     {
       "id": "the-mountain-is-you-09",
-      "kop": "Wees niet streng voor jezelf",
-      "kernzin": "Zelfcompassie helpt meer dan jezelf blijven straffen.",
-      "uitleg": "Wie zichzelf hard aanpakt, blijft vaak vastzitten in schaamte. Vriendelijkheid voor jezelf geeft energie om opnieuw te proberen.",
-      "voorbeeld": "Na een slechte dag zeg je: morgen probeer ik opnieuw.",
-      "onthoud": "Wees mild voor jezelf.",
+      "kop": "Laat een oude versie van jezelf los",
+      "uitleg": "Verandering betekent vaak afscheid nemen. Niet alleen van gewoontes, maar ook van een beeld dat je van jezelf hebt. Misschien was je altijd de grappenmaker, de zorgzame of de perfectionist. Zo'n rol kan comfortabel zijn, ook als hij je niet meer past. Loslaten voelt als verlies, ook al win je er iets mee. Wiest zegt dat je dat verdriet mag voelen. Pas daarna is er ruimte voor een nieuwe versie van jezelf.",
+      "kernzin": "Groei vraagt soms afscheid van wie je was.",
+      "voorbeelden": [
+        "Je stopt met de rol van 'altijd beschikbaar' te spelen.",
+        "Je zegt een vriendschap vaarwel die je al jaren leegzuigt.",
+        "Je laat het beeld los dat je 'nu eenmaal' slecht in wiskunde bent.",
+        "Je verhuist naar een nieuwe stad en begint opnieuw."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat helpt meer bij herstel van een mislukking?",
+          "vraag": "Waarom is loslaten soms nodig volgens het boek?",
           "opties": [
-            "Jezelf streng bekritiseren.",
-            "Alles verbergen.",
-            "Vriendelijk blijven voor jezelf."
+            "Omdat je verleden niets waard is.",
+            "Omdat je nooit mag terugkijken.",
+            "Omdat je oude identiteit je nieuwe richting kan blokkeren."
           ],
           "juist": 2,
-          "feedback": "Schaamte houdt je vast, mildheid geeft ruimte."
+          "feedback": "Wie vasthoudt aan het oude zelf, groeit moeilijker."
         }
       ]
     },
     {
       "id": "the-mountain-is-you-10",
-      "kop": "Wie je wordt, kies je zelf",
-      "kernzin": "Je bent niet vast ingedeeld: je kan een nieuw verhaal over jezelf schrijven.",
-      "uitleg": "Het verhaal dat je over jezelf vertelt, stuurt je gedrag. Door bewust een ander verhaal te kiezen, verander je wat je doet.",
-      "voorbeeld": "Van 'ik ben nu eenmaal onzeker' naar 'ik oefen zelfvertrouwen'.",
-      "onthoud": "Schrijf je eigen verhaal.",
+      "kop": "Wees niet streng voor jezelf",
+      "uitleg": "Wie zichzelf hard aanpakt, denkt vaak dat dit motiveert. Wiest ziet het anders. Schaamte en zelfkritiek maken je klein en bang om te proberen. Vriendelijkheid voor jezelf geeft juist energie om opnieuw te beginnen. Dat betekent niet dat je fouten wegwuift. Je erkent ze en probeert verder. Zo behandel je jezelf zoals je een goede vriend zou behandelen.",
+      "kernzin": "Zelfcompassie helpt meer dan jezelf blijven straffen.",
+      "voorbeelden": [
+        "Na een slechte dag zeg je: morgen probeer ik opnieuw.",
+        "Je verslikt je in je woorden tijdens een presentatie en lacht erom.",
+        "Je mist een deadline, legt het uit en maakt een nieuw plan.",
+        "Je zegt tegen jezelf wat je tegen een vriend zou zeggen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt meer bij herstel na een mislukking?",
+          "opties": [
+            "Vriendelijk blijven voor jezelf.",
+            "Jezelf streng bekritiseren.",
+            "Alles verbergen."
+          ],
+          "juist": 0,
+          "feedback": "Schaamte houdt je vast, mildheid geeft ruimte."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-11",
+      "kop": "Relaties tonen wie je bent",
+      "uitleg": "Volgens Wiest weerspiegelen je relaties vaak je eigen patronen. Als je steeds dezelfde soort ruzie of teleurstelling meemaakt, zegt dat iets over jezelf. Dat is geen verwijt, het is informatie. Misschien zoek je ongemerkt mensen die je pijn bekend voelen. Of je laat je grenzen niet zien. Door daar eerlijk naar te kijken, kan je andere keuzes maken. Ook in het contact met anderen begint verandering bij jezelf.",
+      "kernzin": "Terugkerende relatieproblemen zeggen ook iets over je eigen patroon.",
+      "voorbeelden": [
+        "Je merkt dat je steeds met onbereikbare partners uitgaat.",
+        "Je zegt altijd ja en voelt je daarna uitgebuit.",
+        "Je trekt je terug zodra iemand dichterbij komt.",
+        "Je vraagt je af wat jouw aandeel was in een conflict."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zeggen terugkerende relatieproblemen volgens het boek?",
+          "opties": [
+            "Dat je pech hebt.",
+            "Ze tonen iets over je eigen patronen.",
+            "Dat anderen slecht zijn."
+          ],
+          "juist": 1,
+          "feedback": "Eigen patronen herkennen is een stap naar verandering."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-12",
+      "kop": "Triggers zijn aanwijzingen",
+      "uitleg": "Een trigger is iets wat een sterke reactie bij je oproept. Het kan een opmerking zijn, een toon of een situatie. Wiest ziet triggers als aanwijzingen naar oude pijn of onvervulde behoeften. Je kan ze leren herkennen en er rustig op reageren. Neem even tijd voor je antwoordt. Vraag je af waarom dit zo hard binnenkomt. Zo wordt een lastige reactie een bron van inzicht.",
+      "kernzin": "Een trigger wijst naar iets in jou dat aandacht nodig heeft.",
+      "voorbeelden": [
+        "Een korte opmerking van je baas maakt je woedend en je vraagt je af waarom.",
+        "Je voelt je buitengesloten bij een groepsgesprek en denkt aan vroeger.",
+        "Een kritische toon raakt je hard en je ademt eerst even.",
+        "Je schrijft op wat je trigger was en wat je nodig had."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe gebruik je een trigger het best?",
+          "opties": [
+            "Als reden om de ander te verwijten.",
+            "Als bewijs dat je gelijk hebt.",
+            "Als aanwijzing voor wat je innerlijk nodig hebt."
+          ],
+          "juist": 2,
+          "feedback": "Een trigger toont waar het pijn doet."
+        }
+      ]
+    },
+    {
+      "id": "the-mountain-is-you-13",
+      "kop": "Spreek een nieuw verhaal",
+      "uitleg": "Je vertelt jezelf voortdurend een verhaal over wie je bent. 'Ik ben nu eenmaal onzeker' of 'ik kan dat niet' klinken als feiten, maar het zijn verhalen. Wiest zegt dat je dat verhaal kan herschrijven. Begin met op te merken welke zinnen je vaak denkt. Formuleer ze dan zo dat ze groei toelaten, bijvoorbeeld 'ik oefen zelfvertrouwen'. Het verhaal verandert je gedrag, en je gedrag verandert het verhaal.",
+      "kernzin": "Je kan het verhaal dat je over jezelf vertelt, herschrijven.",
+      "voorbeelden": [
+        "Van 'ik ben slecht in spreken' naar 'ik oefen spreken'.",
+        "Van 'ik ben altijd te laat' naar 'ik leer mijn tijd beter plannen'.",
+        "Van 'ik ben niet sportief' naar 'ik bouw mijn conditie op'.",
+        "Van 'ik maak altijd fouten' naar 'ik leer van mijn fouten'."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -221,8 +336,33 @@
           "feedback": "Een nieuw zelfbeeld leidt tot ander gedrag."
         }
       ]
+    },
+    {
+      "id": "the-mountain-is-you-14",
+      "kop": "Wees geduldig met het proces",
+      "uitleg": "Verandering gaat niet recht omhoog. Je zal terugvallen, twijfelen en opnieuw beginnen. Wiest benadrukt dat dit bij het proces hoort. Een terugval betekent niet dat alles verloren is. Het toont enkel dat je nog aan het leren bent. Blijf daarom vriendelijk en volhardend. Meet vooruitgang over weken en maanden, niet over één dag.",
+      "kernzin": "Verandering gaat met schommelingen; terugval hoort erbij.",
+      "voorbeelden": [
+        "Je eet een week slecht en pakt daarna gewoon je gezonde routine weer op.",
+        "Je valt terug in een oude reactie en bespreekt het later rustig.",
+        "Je merkt na drie maanden dat het nu gemakkelijker gaat dan vroeger.",
+        "Je viert kleine vooruitgang in plaats van enkel het einddoel."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je om met een terugval?",
+          "opties": [
+            "Je geeft meteen op.",
+            "Je ziet het als deel van het proces en gaat verder.",
+            "Je negeert dat je terugviel."
+          ],
+          "juist": 1,
+          "feedback": "Volhouden is belangrijker dan perfect zijn."
+        }
+      ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

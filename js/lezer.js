@@ -45,7 +45,25 @@ export async function toonIdee(app, boekId, nummer) {
 
   reeks.forEach((boek) => {
     boek.ideeen.forEach((idee, index) => {
-      nieuwScherm(boek, index, "idee").innerHTML = `
+      if (idee.voorbeelden) {
+        // Scherm 1: de uitleg. Scherm 2: korte samenvatting met voorbeelden. Daarna de quiz.
+        nieuwScherm(boek, index, "idee").innerHTML = `
+          <article class="kaartje">
+            <button type="button" class="ster" data-idee="${idee.id}" aria-label="Bewaar dit idee"></button>
+            <p class="kaart-merk">${tekening(boek.id)}<span>Idee ${index + 1}</span></p>
+            <h1>${veilig(idee.kop)}</h1>
+            <p class="uitleg">${veilig(idee.uitleg)}</p>
+          </article>`;
+        nieuwScherm(boek, index, "idee").innerHTML = `
+          <article class="kaartje">
+            <p class="kaart-merk">${tekening(boek.id)}<span>Idee ${index + 1} · samengevat</span></p>
+            <p class="kernzin">${veilig(idee.kernzin)}</p>
+            <div class="voorbeeld"><strong>Voorbeelden</strong>
+              <ul>${idee.voorbeelden.map((v) => `<li>${veilig(v)}</li>`).join("")}</ul></div>
+            ${idee.onthoud ? `<div class="onthoud"><strong>Onthoud</strong><p>${veilig(idee.onthoud)}</p></div>` : ""}
+          </article>`;
+      } else {
+        nieuwScherm(boek, index, "idee").innerHTML = `
         <article class="kaartje">
           <button type="button" class="ster" data-idee="${idee.id}" aria-label="Bewaar dit idee"></button>
           <p class="kaart-merk">${tekening(boek.id)}<span>Idee ${index + 1}</span></p>
@@ -55,6 +73,7 @@ export async function toonIdee(app, boekId, nummer) {
           <div class="voorbeeld"><strong>Voorbeeld</strong><p>${veilig(idee.voorbeeld)}</p></div>
           <div class="onthoud"><strong>Onthoud</strong><p>${veilig(idee.onthoud)}</p></div>
         </article>`;
+      }
       const ronde = maakRonde(idee);
       idee.quiz.forEach((_, nr) => {
         maakVraag(nieuwScherm(boek, index), idee, nr, (juist) => {

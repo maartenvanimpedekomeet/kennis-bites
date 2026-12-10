@@ -15,10 +15,14 @@
     {
       "id": "the-big-short-01",
       "kop": "Een bubbel in woningkredieten",
-      "kernzin": "Banken gaven hypotheken aan mensen die ze niet konden terugbetalen.",
-      "uitleg": "Door risicovolle leningen te bundelen en te verkopen, leek het risico weg. Maar als huizenprijzen daalden, zou alles omvallen.",
-      "voorbeeld": "Een lening zonder inkomenscontrole.",
-      "onthoud": "Laag risico is soms schijn.",
+      "uitleg": "Rond 2005 gaven Amerikaanse banken en hypotheekmakelaars massaal leningen aan mensen die ze niet konden terugbetalen. Dat waren subprime-hypotheken. Soms waren het lokkertjesleningen met een lage rente die later fors steeg. Soms werd inkomen niet gecontroleerd. Zolang de huizenprijzen stegen, leek alles veilig, want je kon je huis altijd verkopen of herfinancieren. Lewis beschrijft hoe dat van een lokaal probleem uitgroeide tot een wereldwijd risico. De basis ervan was een zwakke leningskwaliteit.",
+      "kernzin": "Als leningen aan mensen worden gegeven die ze niet kunnen terugbetalen, is de markt kwetsbaar.",
+      "voorbeelden": [
+        "Een lening zonder inkomenscontrole.",
+        "Een hypotheek met een lage startrente die na twee jaar stijgt.",
+        "Een gezin koopt een huis omdat 'huizenprijzen enkel stijgen'.",
+        "Een bank verkoopt leningen door aan investeerders."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -35,11 +39,15 @@
     },
     {
       "id": "the-big-short-02",
-      "kop": "Complexe producten verbergen risico",
-      "kernzin": "Gebundelde leningen werden verpakt als veilige beleggingen.",
-      "uitleg": "Ratingbureaus gaven goede beoordelingen aan producten die slecht waren. Daardoor misten beleggers het risico.",
-      "voorbeeld": "Een pakket slechte leningen kreeg toch topscore.",
-      "onthoud": "Begrijp wat je koopt.",
+      "kop": "Risico verpakken en doorverkopen",
+      "uitleg": "Banken bundelden duizenden hypotheken tot obligaties. Die werden verdeeld in lagen, met verschillend risico. De bovenste laag zou veilig zijn, de onderste riskant. De risicovolle lagen werden opnieuw gebundeld tot nieuwe producten. Zo ontstond een ingewikkeld bouwwerk dat bijna niemand begreep. Het gaf het gevoel dat risico verdween door spreiding. In werkelijkheid hing alles van dezelfde huizenmarkt af.",
+      "kernzin": "Verpakken en bundelen laat risico niet verdwijnen.",
+      "voorbeelden": [
+        "Honderd hypotheken worden samengevoegd tot één obligatie.",
+        "Een bank verkoopt een bundel aan een pensioenfonds.",
+        "Een slechte laag wordt herverpakt en krijgt een mooie naam.",
+        "Je vraagt wat er echt in een product zit voor je koopt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,74 +64,15 @@
     },
     {
       "id": "the-big-short-03",
-      "kop": "Tegen de massa durven gaan",
-      "kernzin": "De beleggers die de crash voorspelden, werden eerst uitgelachen.",
-      "uitleg": "Michael Burry, Steve Eisman en anderen deden eigen onderzoek en durfden tegen de consensus in te gaan.",
-      "voorbeeld": "Je blijft bij je analyse ondanks kritiek.",
-      "onthoud": "Eigen onderzoek telt.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat deden de hoofdpersonen?",
-          "opties": [
-            "Ze volgden de massa.",
-            "Ze negeerden cijfers.",
-            "Ze deden eigen onderzoek en gingen tegen de massa in."
-          ],
-          "juist": 2,
-          "feedback": "Zelfstandig denken loont."
-        }
-      ]
-    },
-    {
-      "id": "the-big-short-04",
-      "kop": "Michael Burry las de details",
-      "kernzin": "Burry las duizenden pagina's leningvoorwaarden.",
-      "uitleg": "Hij zag dat veel hypotheken slecht waren en kocht credit default swaps. Die werden waardevol als de leningen mislukten.",
-      "voorbeeld": "Je leest de kleine lettertjes.",
-      "onthoud": "Details beslissen.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat deed Burry anders?",
-          "opties": [
-            "Hij las de leningsdocumenten grondig.",
-            "Hij volgde de krant.",
-            "Hij vertrouwde ratings."
-          ],
-          "juist": 0,
-          "feedback": "Onderzoek gaf hem voorsprong."
-        }
-      ]
-    },
-    {
-      "id": "the-big-short-05",
-      "kop": "Een verzekering op mislukking",
-      "kernzin": "Credit default swaps lieten beleggers wedden tegen slechte leningen.",
-      "uitleg": "Dat was een verzekering die uitbetaalde als de leningen mislukten. De beleggers kochten ze goedkoop omdat niemand het risico zag.",
-      "voorbeeld": "Je koopt een goedkope verzekering op een risico dat anderen negeren.",
-      "onthoud": "Een goedkope kans.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat was een credit default swap?",
-          "opties": [
-            "Een spaarrekening.",
-            "Een soort verzekering die uitbetaalt als leningen mislukken.",
-            "Een aandeel."
-          ],
-          "juist": 1,
-          "feedback": "Zo konden zij tegen de markt inzetten."
-        }
-      ]
-    },
-    {
-      "id": "the-big-short-06",
-      "kop": "Experts zijn niet altijd onfeilbaar",
-      "kernzin": "Banken en ratingbureaus hadden zelf belang bij goede cijfers.",
-      "uitleg": "Hun inkomen hing af van het verkopen van deze producten. Belangenconflicten maakten ze blind of onwillig.",
-      "voorbeeld": "Een verkoper die commissie krijgt, adviseert bevooroordeeld.",
-      "onthoud": "Check belangen.",
+      "kop": "Ratingbureaus gaven te goede cijfers",
+      "uitleg": "Ratingbureaus beoordelen hoe veilig een belegging is. Voor veel hypotheekproducten gaven ze de beste score, AAA. Lewis legt uit dat de bureaus betaald werden door de banken die de producten maakten. Dat is een belangenconflict. Ze gebruikten modellen die ervan uitgingen dat huizenprijzen niet overal tegelijk zouden dalen. Dat bleek een foute aanname. Beleggers vertrouwden op die cijfers zonder verder te kijken.",
+      "kernzin": "Wie betaalt, kan het oordeel beïnvloeden.",
+      "voorbeelden": [
+        "Een ratingbureau beoordeelt producten van zijn eigen klant.",
+        "Een belegger koopt enkel omdat er een AAA-label op staat.",
+        "Een model veronderstelt dat prijzen nooit overal tegelijk dalen.",
+        "Je controleert wie er betaalt voor een advies."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -139,90 +88,206 @@
       ]
     },
     {
-      "id": "the-big-short-07",
-      "kop": "Timing is lastig",
-      "kernzin": "Je kan gelijk hebben en toch eerst verliezen.",
-      "uitleg": "De bubbel duurde langer dan verwacht. Burry's investeerders werden nerveus voordat de markt omsloeg.",
-      "voorbeeld": "Je belegging gaat eerst slechter voor het beter gaat.",
-      "onthoud": "Houd vol of verlies niet te veel.",
+      "id": "the-big-short-04",
+      "kop": "Tegen de massa durven gaan",
+      "uitleg": "Het boek volgt enkele beleggers die het probleem eerder zagen. Michael Burry, Steve Eisman en kleinere spelers deden zelf onderzoek. Ze keken naar de leningen zelf in plaats van naar de ratings. Ze zagen dat de markt fout zat en durfden ertegen te wedden. Dat was moeilijk, want bijna niemand geloofde hen. Zelfs hun eigen investeerders werden ongerust. Toch hielden ze vast aan hun analyse.",
+      "kernzin": "Zelf onderzoek doen kan je een voorsprong geven, maar vraagt moed.",
+      "voorbeelden": [
+        "Je blijft bij je analyse ondanks kritiek.",
+        "Je leest de documenten zelf in plaats van de samenvatting.",
+        "Je zegt dat een algemeen aanvaarde aanname niet klopt.",
+        "Je kiest bewust voor een standpunt dat onpopulair is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat bleek moeilijk?",
+          "vraag": "Wat deden de hoofdpersonen?",
           "opties": [
-            "Het juiste moment kiezen.",
-            "Het vinden van leningen.",
-            "Het kopen van huizen."
+            "Ze deden eigen onderzoek en gingen tegen de massa in.",
+            "Ze volgden de massa.",
+            "Ze negeerden cijfers."
           ],
           "juist": 0,
-          "feedback": "Gelijk hebben is niet genoeg."
+          "feedback": "Zelfstandig denken loont."
+        }
+      ]
+    },
+    {
+      "id": "the-big-short-05",
+      "kop": "Michael Burry las de details",
+      "uitleg": "Michael Burry was arts en beleggingsbeheerder. Hij las duizenden pagina's leningsvoorwaarden. Daarin zag hij hoe slecht veel hypotheken waren. Hij besefte dat vele zouden mislukken zodra de lage startrentes eindigden. Hij zocht een manier om op die mislukking te wedden. Dat was alleen mogelijk via speciale verzekeringsproducten. Zijn grondige onderzoek gaf hem een kenniskloof.",
+      "kernzin": "Wie de kleine lettertjes leest, ziet wat anderen missen.",
+      "voorbeelden": [
+        "Je leest het contract in plaats van het te tekenen.",
+        "Je vergelijkt de voorwaarden van meerdere leningen.",
+        "Je vraagt wat er in de bijlage staat.",
+        "Je besteedt tijd aan details die anderen overslaan."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat deed Burry anders?",
+          "opties": [
+            "Hij volgde de krant.",
+            "Hij las de leningsdocumenten grondig.",
+            "Hij vertrouwde ratings."
+          ],
+          "juist": 1,
+          "feedback": "Onderzoek gaf hem voorsprong."
+        }
+      ]
+    },
+    {
+      "id": "the-big-short-06",
+      "kop": "Een verzekering op mislukking",
+      "uitleg": "Een credit default swap is een verzekering op een lening of obligatie. Normaal koop je ze om je tegen verlies te beschermen. Burry en anderen kochten ze om te profiteren van mislukking. Ze betaalden een kleine premie. Als de leningen mislukten, kregen ze een grote uitbetaling. De premie was laag omdat niemand dacht dat het zou gebeuren. Voor de kopers was dit een inzet met een scheef risico.",
+      "kernzin": "Een goedkope verzekering op een risico dat anderen negeren, kan veel opbrengen.",
+      "voorbeelden": [
+        "Je koopt een goedkope verzekering op iets wat anderen onmogelijk vinden.",
+        "Je betaalt een kleine premie voor een kans op een grote uitbetaling.",
+        "Je wedt tegen een product waar iedereen in gelooft.",
+        "Je weegt kans en inzet zorgvuldig af."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat was een credit default swap?",
+          "opties": [
+            "Een spaarrekening.",
+            "Een aandeel.",
+            "Een soort verzekering die uitbetaalt als leningen mislukken."
+          ],
+          "juist": 2,
+          "feedback": "Zo konden zij tegen de markt inzetten."
+        }
+      ]
+    },
+    {
+      "id": "the-big-short-07",
+      "kop": "Banken begrepen hun eigen producten niet",
+      "uitleg": "Lewis toont dat veel mensen bij de banken de producten niet echt begrepen. Verkopers verdienden aan bonussen en keken naar volume. Risicoafdelingen volgden de ratings. Sommige bankiers kochten zelf miljarden aan risicovolle bundels. Het gaf een vals gevoel van veiligheid. Dat hoge niveau van vertrouwen maakte de val groter. Veel van wat ze verkochten, was complexer dan ze zelf konden uitleggen.",
+      "kernzin": "Wie zijn eigen product niet begrijpt, loopt grote risico's.",
+      "voorbeelden": [
+        "Een verkoper kan niet uitleggen hoe een product werkt.",
+        "Een manager vertrouwt blind op een score.",
+        "Een afdeling beloont verkoop zonder naar risico te kijken.",
+        "Je vraagt de verkoper het product in eenvoudige woorden uit te leggen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat was een probleem bij de banken?",
+          "opties": [
+            "Veel mensen begrepen hun producten niet.",
+            "Ze waren te voorzichtig.",
+            "Ze hadden te weinig geld."
+          ],
+          "juist": 0,
+          "feedback": "Begrijp wat je koopt."
         }
       ]
     },
     {
       "id": "the-big-short-08",
+      "kop": "Gelijk hebben en toch verliezen",
+      "uitleg": "De beleggers kregen eerst verlies. Hun inzet kostte maandelijks premie, terwijl de huizenmarkt bleef stijgen. Burry's eigen klanten wilden hun geld terug. Het toont dat je gelijk kan hebben, maar te vroeg. Timing is lastig. De bubbel duurde langer dan verwacht. Het vraagt geduld en financiële buffer om een positie vol te houden.",
+      "kernzin": "Gelijk hebben is niet genoeg: timing en volhouden tellen ook.",
+      "voorbeelden": [
+        "Je belegging gaat eerst slechter voor het beter gaat.",
+        "Je klanten worden nerveus en willen weg.",
+        "Je weet dat een bubbel springt, maar niet wanneer.",
+        "Je zorgt voor een buffer om te kunnen volhouden."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bleek moeilijk?",
+          "opties": [
+            "Het vinden van leningen.",
+            "Het juiste moment kiezen.",
+            "Het kopen van huizen."
+          ],
+          "juist": 1,
+          "feedback": "Gelijk hebben is niet genoeg."
+        }
+      ]
+    },
+    {
+      "id": "the-big-short-09",
       "kop": "De crisis trof gewone mensen",
-      "kernzin": "Gezinnen verloren hun huis en werk.",
-      "uitleg": "Lewis toont ook dat de winst van enkelen samenviel met leed voor miljoenen. Dat maakt het verhaal ethisch gevoelig.",
-      "voorbeeld": "Een gezin kon zijn hypotheek niet meer betalen.",
-      "onthoud": "Winst en leed liggen dicht bij elkaar.",
+      "uitleg": "Toen de markt omsloeg, verloren veel gezinnen hun huis. Mensen raakten hun werk kwijt. Pensioenfondsen en banken leden miljardenverliezen. Lewis toont dat dezelfde gebeurtenis voor enkelen winst betekende, en voor miljoenen leed. Dat maakt het verhaal ethisch ongemakkelijk. De beleggers die wonnen, waren niet de oorzaak, maar profiteerden wel. Het boek laat die spanning bestaan zonder simpele uitspraak.",
+      "kernzin": "Financiële fouten hebben menselijke gevolgen.",
+      "voorbeelden": [
+        "Een gezin kon zijn hypotheek niet meer betalen.",
+        "Een werknemer verloor zijn job door een bankcrisis.",
+        "Een gepensioneerde zag zijn spaargeld kleiner worden.",
+        "Je denkt na over wie de gevolgen draagt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat was het gevolg voor veel mensen?",
           "opties": [
             "Ze werden rijker.",
-            "Ze verloren hun huis of baan.",
-            "Niets veranderde."
-          ],
-          "juist": 1,
-          "feedback": "Financiële fouten hebben menselijke gevolgen."
-        }
-      ]
-    },
-    {
-      "id": "the-big-short-09",
-      "kop": "Banken werden gered",
-      "kernzin": "Overheden redden banken met belastinggeld.",
-      "uitleg": "Veel banken kregen steun, terwijl veel gezinnen weinig hulp kregen. Dat leidde tot veel boosheid en discussie.",
-      "voorbeeld": "Staatssteun voor een bank in nood.",
-      "onthoud": "Wie draagt het risico?",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat gebeurde er na de crisis?",
-          "opties": [
-            "Banken gingen bijna allemaal failliet.",
-            "Er veranderde niets.",
-            "Overheden redden banken."
+            "Niets veranderde.",
+            "Ze verloren hun huis of baan."
           ],
           "juist": 2,
-          "feedback": "Dit zorgde voor veel kritiek."
+          "feedback": "Winst en leed liggen dicht bij elkaar."
         }
       ]
     },
     {
       "id": "the-big-short-10",
-      "kop": "Les: blijf kritisch en nieuwsgierig",
-      "kernzin": "Vraag door wanneer iets te mooi lijkt om waar te zijn.",
-      "uitleg": "Het boek leert vooral denken met je eigen hoofd, bronnen controleren en je niet blindelings op autoriteiten verlaten.",
-      "voorbeeld": "Je vraagt je af wie er aan verdient.",
-      "onthoud": "Vraag: wie profiteert?",
+      "kop": "Banken werden gered",
+      "uitleg": "Na de crash voerde de overheid reddingsplannen uit. Banken kregen steun omdat hun val de hele economie zou meeslepen. Veel gewone mensen kregen minder hulp, wat tot veel kritiek leidde. Het idee dat winsten privé zijn en verliezen publiek, kwam sterk naar voren. Weinig topmensen kregen een straf. Dat werd een belangrijk debat over eerlijkheid en regels. Lewis laat dat debat voor de lezer open.",
+      "kernzin": "Wie draagt het risico: de bank, de overheid of de burger?",
+      "voorbeelden": [
+        "Staatssteun voor een bank in nood.",
+        "Een bonus voor een bankier na een reddingsplan.",
+        "Een gezin zonder hulp bij een gedwongen verkoop.",
+        "Je vraagt wie de rekening betaalt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurde er na de crisis?",
+          "opties": [
+            "Overheden redden banken.",
+            "Banken gingen bijna allemaal failliet.",
+            "Er veranderde niets."
+          ],
+          "juist": 0,
+          "feedback": "Dit zorgde voor veel kritiek."
+        }
+      ]
+    },
+    {
+      "id": "the-big-short-11",
+      "kop": "Blijf kritisch en nieuwsgierig",
+      "uitleg": "De hoofdles is dat je zelf moet nadenken. Wat iedereen gelooft, hoeft niet te kloppen. Vraag je af wie er aan verdient. Lees de bron in plaats van de samenvatting. Wees vooral voorzichtig met producten die niemand echt begrijpt. Dit is geen financieel advies, maar een denkhouding. Zo bescherm je jezelf tegen hypes.",
+      "kernzin": "Wat te mooi lijkt om waar te zijn, verdient een kritische vraag.",
+      "voorbeelden": [
+        "Je vraagt je af wie er aan verdient.",
+        "Je leest de originele documenten.",
+        "Je vertrouwt niet blind op een label.",
+        "Je zoekt een onafhankelijke mening."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat kan je leren uit het boek?",
           "opties": [
-            "Kritisch blijven over wat te mooi lijkt.",
             "Altijd experts volgen.",
+            "Kritisch blijven over wat te mooi lijkt.",
             "Nooit beleggen."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Kritische vragen beschermen."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

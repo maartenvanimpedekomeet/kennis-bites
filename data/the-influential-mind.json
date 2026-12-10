@@ -15,10 +15,14 @@
     {
       "id": "the-influential-mind-01",
       "kop": "Feiten alleen overtuigen niet",
-      "kernzin": "Mensen veranderen hun mening zelden door een lijst met cijfers.",
-      "uitleg": "Sharot toont dat ons brein informatie filtert. Wie wil overtuigen, moet verder gaan dan data.",
-      "voorbeeld": "Je deelt statistieken en niemand verandert van mening.",
-      "onthoud": "Meer data is niet genoeg.",
+      "uitleg": "Neurowetenschapper Tali Sharot onderzoekt hoe mensen beïnvloed worden. Haar uitgangspunt is dat feiten alleen zelden iemands mening veranderen. We denken dat we mensen kunnen overtuigen met cijfers en bewijzen. Dat werkt vaak niet, omdat ons brein informatie filtert. Het zoekt wat past bij wat we al denken. Wie anderen wil beïnvloeden, moet zijn aanpak aanpassen. Dat begint bij begrijpen hoe het brein werkt.",
+      "kernzin": "Meer feiten leiden zelden tot een andere mening.",
+      "voorbeelden": [
+        "Je deelt statistieken en niemand verandert van mening.",
+        "Je argumenteert met cijfers en de ander blijft hetzelfde zeggen.",
+        "Je merkt dat mensen enkel luisteren naar wat ze willen horen.",
+        "Je vraagt eerst wat de ander belangrijk vindt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "the-influential-mind-02",
       "kop": "We nemen vooral bevestigende informatie op",
-      "kernzin": "We geven meer gewicht aan nieuws dat past bij wat we al denken.",
-      "uitleg": "Dit is een vorm van bevestigingsdrift. Daardoor blijven opinies stabiel, ook bij nieuw bewijs.",
-      "voorbeeld": "Je onthoudt de goede reviews, niet de slechte.",
-      "onthoud": "Zoek ook tegenbewijs.",
+      "uitleg": "Sharot toont dat we informatie die ons gelijk geeft, sneller opnemen. Nieuws dat past bij onze mening wegen we zwaarder. Tegenbewijs wuiven we sneller weg. Dat is een vorm van bevestigingsdrift. Daardoor blijven meningen stabiel, ook als er nieuw bewijs is. Ze noemt het ook 'priors': wat je al gelooft. Om te beïnvloeden moet je daar rekening mee houden.",
+      "kernzin": "We geven meer gewicht aan informatie die bij onze overtuigingen past.",
+      "voorbeelden": [
+        "Je onthoudt de goede reviews en vergeet de slechte.",
+        "Je leest enkel artikels die je mening bevestigen.",
+        "Je gelooft een studie die je gelijk geeft.",
+        "Je zoekt bewust naar tegenargumenten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,11 +64,15 @@
     },
     {
       "id": "the-influential-mind-03",
-      "kop": "Sluit aan bij wat mensen al willen",
-      "kernzin": "Ga uit van de motieven van de ander.",
-      "uitleg": "Sharot zegt dat overtuigen beter lukt als je aansluit bij hun doelen en waarden, niet enkel bij de jouwe.",
-      "voorbeeld": "Je legt uit wat een voorstel voor hun werk oplevert.",
-      "onthoud": "Begin bij hun motieven.",
+      "kop": "Zoek eerst het gemeenschappelijke",
+      "uitleg": "Als je iemand wil beïnvloeden, begin dan bij wat je gemeen hebt. Sharot raadt aan eerst gemeenschappelijke doelen te noemen. Zo voelt de ander zich niet aangevallen. Van daaruit kan je nieuwe informatie brengen. Het is geen truc maar een manier om vertrouwen te winnen. Mensen luisteren eerder naar wie hun waarden deelt. Dat is een sterker begin dan een confrontatie.",
+      "kernzin": "Sluit aan bij wat de ander al belangrijk vindt.",
+      "voorbeelden": [
+        "Je zegt: we willen allebei dat het project slaagt.",
+        "Je begint een discussie met een punt van overeenstemming.",
+        "Je kiest argumenten die passen bij zijn waarden.",
+        "Je vraagt wat voor hem belangrijk is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,10 +90,14 @@
     {
       "id": "the-influential-mind-04",
       "kop": "Emoties beïnvloeden sterk",
-      "kernzin": "Gevoel kleurt hoe we feiten beoordelen.",
-      "uitleg": "Positieve en negatieve emoties sturen aandacht en geheugen. Een verhaal met gevoel blijft beter hangen.",
-      "voorbeeld": "Je vertelt een kort verhaal bij je cijfers.",
-      "onthoud": "Raak ook het gevoel.",
+      "uitleg": "Gevoel kleurt hoe we informatie beoordelen. Sharot toont dat emoties onze aandacht en ons geheugen sturen. Een verhaal met gevoel blijft beter hangen dan een lijst cijfers. Dat betekent niet dat je moet manipuleren. Wel dat je ook het gevoel moet raken om begrepen te worden. Gebruik beelden en voorbeelden. Zo wordt een boodschap menselijker.",
+      "kernzin": "Emotie helpt een boodschap te blijven hangen.",
+      "voorbeelden": [
+        "Je vertelt een kort verhaal bij je cijfers.",
+        "Je toont een foto bij een boodschap over milieu.",
+        "Je geeft een voorbeeld van één persoon.",
+        "Je begint een presentatie met een anekdote."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,116 +114,140 @@
     },
     {
       "id": "the-influential-mind-05",
+      "kop": "Beloningen werken beter dan angst",
+      "uitleg": "Sharot onderzoekt wat motiveert. Ze komt tot de conclusie dat vooruitzicht op een beloning en positieve feedback meer helpt dan dreigen. Angst kan gedrag veranderen, maar vaak maakt het mensen defensief. Een boodschap die toont hoe iets beter wordt, werkt vaak beter. Ook sociale beloningen, zoals erkenning, zijn krachtig. Gebruik dus vooruitgang als motivator. Straf hoort er niet altijd bij.",
+      "kernzin": "Positieve prikkels motiveren duurzamer dan dreigen.",
+      "voorbeelden": [
+        "Je prijst vooruitgang in plaats van fouten te benadrukken.",
+        "Je toont wat iemand wint met een verandering.",
+        "Je gebruikt een gezond-levensboodschap die hoopvol is.",
+        "Je erkent een inspanning publiek."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat werkt over het algemeen beter?",
+          "opties": [
+            "Dreigingen.",
+            "Beloning en positieve feedback.",
+            "Kritiek."
+          ],
+          "juist": 1,
+          "feedback": "Vooruitgang motiveert."
+        }
+      ]
+    },
+    {
+      "id": "the-influential-mind-06",
       "kop": "Mensen houden van controle",
-      "kernzin": "Wie voelt dat hij zelf kiest, accepteert advies eerder.",
-      "uitleg": "Sharot beschrijft hoe gevoel van autonomie motiveert. Geef dus keuzes in plaats van bevelen.",
-      "voorbeeld": "Je geeft twee opties in plaats van één bevel.",
-      "onthoud": "Geef keuze.",
+      "uitleg": "Het gevoel zelf te kunnen kiezen is een sterke drijfveer. Sharot noemt dit 'agency'. Mensen reageren positiever op advies als ze het gevoel hebben dat ze zelf beslissen. Dwang roept weerstand op. Geef daarom keuzes in plaats van bevelen. Ook kleine keuzes tellen. Zo blijft de ander eigenaar van zijn beslissing.",
+      "kernzin": "Wie zelf mag kiezen, werkt beter mee.",
+      "voorbeelden": [
+        "Je geeft twee opties in plaats van één bevel.",
+        "Je vraagt: wanneer past het jou?",
+        "Je laat een patiënt kiezen tussen behandelingen.",
+        "Je laat je kind kiezen tussen twee gezonde snacks."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat verhoogt de bereidheid mee te werken?",
           "opties": [
             "Een strikt bevel.",
-            "Het gevoel zelf te kunnen kiezen.",
-            "Een boete."
+            "Een boete.",
+            "Het gevoel zelf te kunnen kiezen."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Autonomie motiveert."
         }
       ]
     },
     {
-      "id": "the-influential-mind-06",
-      "kop": "Onzekerheid kan nieuwsgierig maken",
-      "kernzin": "Een beetje onduidelijkheid wekt interesse.",
-      "uitleg": "Als mensen graag willen weten wat er nog komt, willen ze meer informatie. Maar te veel onzekerheid stuurt af.",
-      "voorbeeld": "Je geeft een voorproefje van het resultaat.",
-      "onthoud": "Wek nieuwsgierigheid.",
+      "id": "the-influential-mind-07",
+      "kop": "Nieuwsgierigheid wekt aandacht",
+      "uitleg": "We willen weten wat we nog niet weten. Een informatiekloof wekt nieuwsgierigheid. Sharot wijst erop dat mensen vooral informatie zoeken die hun onzekerheid vermindert. Een beetje onduidelijkheid kan dus aantrekken. Maar te veel verwarring stoot af. Een voorproefje kan werken. Zo maak je mensen benieuwd naar de rest.",
+      "kernzin": "Een kleine informatiekloof wekt nieuwsgierigheid.",
+      "voorbeelden": [
+        "Je geeft een voorproefje van het resultaat.",
+        "Je stelt een intrigerende vraag.",
+        "Je zegt wat je gaat tonen voor je het toont.",
+        "Je geeft eerst de helft van het verhaal."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat kan nieuwsgierigheid opwekken?",
           "opties": [
+            "Een beetje onduidelijkheid over wat volgt.",
             "Veel complexe uitleg.",
-            "Een lange lijst.",
-            "Een beetje onduidelijkheid over wat volgt."
+            "Een lange lijst."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Een voorproefje werkt."
         }
       ]
     },
     {
-      "id": "the-influential-mind-07",
-      "kop": "Beloningen werken beter dan straf",
-      "kernzin": "Positieve prikkels motiveren duurzamer dan bedreigingen.",
-      "uitleg": "Sharot toont dat de vrees voor straf de aandacht vernauwt. Belonen en vooruitgang tonen helpt meer.",
-      "voorbeeld": "Je prijst vooruitgang in plaats van fouten te benadrukken.",
-      "onthoud": "Toon vooruitgang.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat werkt over het algemeen beter?",
-          "opties": [
-            "Beloning en positieve feedback.",
-            "Dreigingen.",
-            "Kritiek."
-          ],
-          "juist": 0,
-          "feedback": "Vooruitgang motiveert."
-        }
-      ]
-    },
-    {
       "id": "the-influential-mind-08",
-      "kop": "Omgeving en groep beïnvloeden ons",
-      "kernzin": "Mensen kopiëren wat anderen om hen heen doen.",
-      "uitleg": "We nemen onbewust de mening en het gedrag van een groep over. Dat kan je gebruiken, maar ook misbruiken.",
-      "voorbeeld": "Je laat zien dat collega's ook hun energie besparen.",
-      "onthoud": "De groep stuurt.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat zegt dat over gedrag?",
-          "opties": [
-            "We zijn immuun.",
-            "We worden beïnvloed door anderen.",
-            "We volgen enkel experts."
-          ],
-          "juist": 1,
-          "feedback": "Sociale normen werken."
-        }
-      ]
-    },
-    {
-      "id": "the-influential-mind-09",
       "kop": "Stress vernauwt je blik",
-      "kernzin": "Onder stress zien we minder opties en reageren we op bedreigingen.",
-      "uitleg": "Sharot zegt dat je bij stress of angst slechter kiest. Zorg voor een rustige context als je wil beslissen of overtuigen.",
-      "voorbeeld": "Je plant het gesprek op een rustig moment.",
-      "onthoud": "Rust helpt.",
+      "uitleg": "Onder stress verandert hoe we informatie verwerken. Sharot beschrijft dat bedreigingen onze aandacht vernauwen. We zien minder opties en reageren sneller op wat gevaarlijk lijkt. Dat helpt bij echte gevaren, maar niet bij ingewikkelde beslissingen. Zorg voor een rustige context als je wil dat iemand nadenkt. Vermijd druk en tijdsdwang. Mensen leren en kiezen beter ontspannen.",
+      "kernzin": "Rust verbetert hoe iemand informatie opneemt.",
+      "voorbeelden": [
+        "Je plant een moeilijk gesprek op een rustig moment.",
+        "Je vermijdt tijdsdruk bij belangrijke beslissingen.",
+        "Je merkt dat je onder stress slecht kiest.",
+        "Je geeft de ander tijd om na te denken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat gebeurt er bij stress?",
           "opties": [
             "We denken beter.",
-            "We worden creatiever.",
-            "We zien minder opties."
+            "We zien minder opties.",
+            "We worden creatiever."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Rust verbetert beslissen."
         }
       ]
     },
     {
+      "id": "the-influential-mind-09",
+      "kop": "Andere mensen sturen ons",
+      "uitleg": "We kijken naar wat anderen doen en denken. Sharot beschrijft dat we gedrag en meningen van een groep onbewust overnemen. Een sociale norm werkt vaak beter dan een regel. Dat kan helpen om gedrag te verbeteren. Het kan ook misbruikt worden. Zeg bijvoorbeeld hoeveel mensen al iets doen. Wees transparant over je bedoeling.",
+      "kernzin": "Wat anderen doen, beïnvloedt ons sterk.",
+      "voorbeelden": [
+        "Je laat zien dat de meeste collega's energie besparen.",
+        "Je merkt dat je kleding aanpast aan je groep.",
+        "Je kiest een film omdat veel vrienden hem leuk vonden.",
+        "Je legt open uit waarom je een norm benadrukt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt dat over gedrag?",
+          "opties": [
+            "We zijn immuun.",
+            "We volgen enkel experts.",
+            "We worden beïnvloed door anderen."
+          ],
+          "juist": 2,
+          "feedback": "Sociale normen werken."
+        }
+      ]
+    },
+    {
       "id": "the-influential-mind-10",
-      "kop": "Gebruik inzicht met verantwoordelijkheid",
-      "kernzin": "Beïnvloeding kan goed of slecht worden gebruikt.",
-      "uitleg": "Wie begrijpt hoe het brein werkt, kan het ook misbruiken. Wees eerlijk en transparant over je bedoeling.",
-      "voorbeeld": "Je legt open uit waarom je iets voorstelt.",
-      "onthoud": "Wees eerlijk.",
+      "kop": "Gebruik inzicht verantwoord",
+      "uitleg": "Wie begrijpt hoe beïnvloeding werkt, kan het ook misbruiken. Sharot benadrukt dat kennis zelf neutraal is. Het gaat om hoe je ze gebruikt. Wees eerlijk over je bedoeling en respecteer de vrijheid van de ander. Overtuigen is iets anders dan manipuleren. Vraag je af of de ander zou instemmen als hij alles wist. Dat is een goede toets.",
+      "kernzin": "Overtuig eerlijk en transparant.",
+      "voorbeelden": [
+        "Je legt open uit waarom je iets voorstelt.",
+        "Je gebruikt geen valse schaarste.",
+        "Je vraagt: zou hij instemmen als hij alles wist?",
+        "Je laat de ander zelf kiezen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -223,6 +263,6 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

@@ -15,10 +15,14 @@
     {
       "id": "stop-worrying-01",
       "kop": "Leef in dagdichte compartimenten",
-      "kernzin": "Concentreer je op vandaag; het verleden en de toekomst kunnen wachten.",
-      "uitleg": "Carnegie vergelijkt je leven met een schip met waterdichte schotten. Sluit het verleden en de toekomst af en leef met de dag.",
-      "voorbeeld": "Je doet vandaag wat kan en piekert niet over volgende maand.",
-      "onthoud": "Leef vandaag.",
+      "uitleg": "Carnegie vergelijkt je leven met een groot schip met waterdichte schotten. Als er een lek komt, sluit je dat deel af en blijft de rest veilig. Zo kan jij het verleden en de toekomst afsluiten. Je leeft dan enkel vandaag. Dat betekent niet dat je niet plant, wel dat je niet vooruit piekert. Wat gisteren fout liep, kan je niet meer veranderen. Wat morgen komt, weet je nog niet.",
+      "kernzin": "Leef met de dag: sluit het verleden en de toekomst af.",
+      "voorbeelden": [
+        "Je werkt vandaag aan je taken en piekert niet over volgende maand.",
+        "Je plant een verjaardag, maar maakt je geen zorgen over weersomstandigheden.",
+        "Je laat een fout van gisteren los en begint opnieuw.",
+        "Je kijkt 's ochtends enkel naar wat vandaag moet gebeuren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -35,18 +39,22 @@
     },
     {
       "id": "stop-worrying-02",
-      "kop": "Stel jezelf drie vragen",
-      "kernzin": "Wat is het ergste dat kan gebeuren? Aanvaard het. Verbeter dan wat kan.",
-      "uitleg": "Dit is de formule van Willis Carrier. Als je het ergste durft te bekijken, vermindert je angst en kan je constructief werken.",
-      "voorbeeld": "Je denkt eerst na over wat er gebeurt als je de job niet krijgt.",
-      "onthoud": "Bekijk het ergste, bouw dan op.",
+      "kop": "De formule van Carrier",
+      "uitleg": "Willis Carrier, de uitvinder van de airconditioning, gaf Carnegie een eenvoudige formule in drie stappen. Eerst vraag je je af wat het ergste is dat kan gebeuren. Dan accepteer je dat in gedachten, als het echt moet. Daarna probeer je rustig het ergste te verbeteren. Zo verandert angst in een plan. Je merkt dat het ergste vaak minder erg is dan gevreesd. Dat geeft rust om te handelen.",
+      "kernzin": "Bekijk het ergste, accepteer het en verbeter wat kan.",
+      "voorbeelden": [
+        "Je vraagt je af wat er gebeurt als je de job niet krijgt, en maakt een plan B.",
+        "Je bedenkt wat het ergste is aan een slechte toetsuitslag en wat je dan kan doen.",
+        "Je denkt na over wat een mislukt project echt zou kosten.",
+        "Je overloopt het slechtste scenario voor een medisch onderzoek en bereidt je mentaal voor."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is de eerste stap in de formule?",
+          "vraag": "Wat is de eerste stap in Carriers formule?",
           "opties": [
             "Het probleem negeren.",
-            "Vraag wat het ergste is dat kan gebeuren.",
+            "Vraag je af wat het ergste is dat kan gebeuren.",
             "Anderen de schuld geven."
           ],
           "juist": 1,
@@ -56,11 +64,15 @@
     },
     {
       "id": "stop-worrying-03",
-      "kop": "Verzamel de feiten",
-      "kernzin": "Veel zorgen komen voort uit onduidelijkheid; feiten maken je rustiger.",
-      "uitleg": "Carnegie zegt dat de helft van de zorgen verdwijnt als je ze met feiten onderbouwt. Schrijf op wat je weet en wat je niet weet.",
-      "voorbeeld": "Je vraagt de dokter wat de test echt aantoont.",
-      "onthoud": "Zoek feiten.",
+      "kop": "Verzamel eerst de feiten",
+      "uitleg": "Veel zorgen komen voort uit onduidelijkheid. Carnegie zegt dat je beslissingen vaak neemt zonder alle feiten. Dat geeft piekergedachten. Schrijf daarom op wat je weet, wat je niet weet en wat je nog moet uitzoeken. Zoek de feiten op en vraag desnoods iemand om raad. Meestal blijkt het probleem dan kleiner of concreter. Het geeft je weer houvast.",
+      "kernzin": "Duidelijke feiten verminderen zorgen.",
+      "voorbeelden": [
+        "Je vraagt de dokter wat de test echt aantoont.",
+        "Je rekent uit wat je nog moet betalen in plaats van te gokken.",
+        "Je belt de school om te weten wat er precies gezegd werd.",
+        "Je schrijft op wat je zeker weet en wat nog onduidelijk is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,152 +89,430 @@
     },
     {
       "id": "stop-worrying-04",
-      "kop": "Hou jezelf bezig",
-      "kernzin": "Actie is een goed middel tegen piekeren.",
-      "uitleg": "Je hoofd kan moeilijk tegelijk piekeren en zich concentreren op een taak. Daarom raadt Carnegie aan jezelf bezig te houden.",
-      "voorbeeld": "Je gaat de tuin in als je hoofd vol zit.",
-      "onthoud": "Doe iets.",
+      "kop": "Piekeren maakt je ziek",
+      "uitleg": "Carnegie haalt artsen aan die zeggen dat zorgen lichamelijke gevolgen hebben. Spanning kan bijdragen aan maagklachten, slaapproblemen en vermoeidheid. Hij noemt voorbeelden van mensen die ziek werden door hun stress. Dit is een oud boek, dus wetenschappelijk is niet alles even sterk. Toch is het idee herkenbaar: aanhoudende stress is slecht voor je lichaam. Zorgen aanpakken is dus ook zorg voor je gezondheid.",
+      "kernzin": "Aanhoudende zorgen kunnen je lichaam belasten.",
+      "voorbeelden": [
+        "Je slaapt slecht door een onopgelost conflict.",
+        "Je krijgt buikpijn voor elke grote vergadering.",
+        "Je merkt dat je meer hoofdpijn krijgt in drukke periodes.",
+        "Je praat met een arts als zorgen je lichaam beginnen te belasten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Waarom helpt bezig zijn tegen piekeren?",
+          "vraag": "Wat zegt Carnegie over zorgen en gezondheid?",
           "opties": [
-            "Omdat je hoofd moeilijk twee dingen tegelijk doet.",
-            "Omdat je moe wordt.",
-            "Omdat het probleem dan verdwijnt."
+            "Aanhoudende zorgen kunnen ziek maken.",
+            "Zorgen hebben geen effect.",
+            "Zorgen maken je sterker."
           ],
           "juist": 0,
-          "feedback": "Concentratie verdringt zorgen."
+          "feedback": "Stress en lichaam hangen samen."
         }
       ]
     },
     {
       "id": "stop-worrying-05",
-      "kop": "Zorg niet om kleinigheden",
-      "kernzin": "Laat je niet gek maken door dingen die weinig uitmaken.",
-      "uitleg": "Het leven is te kort voor kleine ergernissen. Vraag jezelf af of dit over een jaar nog uitmaakt.",
-      "voorbeeld": "Je laat een kleine opmerking los.",
-      "onthoud": "Maak het niet groter.",
+      "kop": "Hou jezelf bezig",
+      "uitleg": "Carnegie zegt dat je moeilijk tegelijk kan piekeren en je concentreren op een taak. Daarom raadt hij aan jezelf bezig te houden. Het gaat niet om vluchten, maar om je hoofd een andere inhoud te geven. Een klus, een gesprek of een wandeling kan al helpen. Veel soldaten die in de oorlog bezig waren, hadden minder last van zorgen. Wie niets doet, laat zijn gedachten rondjes draaien. Actie is een natuurlijk tegengif.",
+      "kernzin": "Een bezig hoofd heeft minder tijd om te piekeren.",
+      "voorbeelden": [
+        "Je gaat de tuin in als je hoofd vol zit.",
+        "Je bakt een taart na een moeilijk telefoontje.",
+        "Je organiseert je kast als je zenuwachtig bent.",
+        "Je helpt een buur met een klus."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom helpt bezig zijn tegen piekeren?",
+          "opties": [
+            "Omdat je moe wordt.",
+            "Omdat je hoofd moeilijk twee dingen tegelijk doet.",
+            "Omdat het probleem dan verdwijnt."
+          ],
+          "juist": 1,
+          "feedback": "Concentratie verdringt zorgen."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-06",
+      "kop": "Maak je niet druk om kleinigheden",
+      "uitleg": "We laten ons vaak gek maken door dingen die weinig uitmaken. Een kleine ruzie, een opmerking, een foutje. Carnegie zegt dat het leven te kort is voor kleinigheden. Een goede vraag is: maakt dit over een jaar nog uit? Meestal niet. Zo krijgt het probleem zijn werkelijke grootte. Je houdt energie over voor wat echt belangrijk is.",
+      "kernzin": "Relativeer: veel ergernissen doen er over een jaar niet meer toe.",
+      "voorbeelden": [
+        "Je laat een kleine opmerking van een collega los.",
+        "Je lacht om een verbrand toost in plaats van er een drama van te maken.",
+        "Je laat een parkeerplaats aan iemand anders.",
+        "Je vraagt jezelf af of de ruzie het waard is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Welke vraag helpt bij kleinigheden?",
           "opties": [
             "Wie heeft hier schuld aan?",
-            "Maakt dit over een jaar nog uit?",
-            "Wat vinden anderen?"
+            "Wat vinden anderen?",
+            "Maakt dit over een jaar nog uit?"
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Het gaat om het relativeren."
         }
       ]
     },
     {
-      "id": "stop-worrying-06",
+      "id": "stop-worrying-07",
       "kop": "Gebruik de wet van de gemiddelden",
-      "kernzin": "De meeste dingen waar je bang voor bent, gebeuren niet.",
-      "uitleg": "Carnegie raadt aan de kans dat iets gebeurt realistisch in te schatten. Meestal valt het mee.",
-      "voorbeeld": "Je weet dat vliegtuigen veilig zijn, ook al voelt het anders.",
-      "onthoud": "Schat de kans realistisch in.",
+      "uitleg": "De meeste dingen waar we bang voor zijn, gebeuren niet. Carnegie raadt aan om de kans realistisch in te schatten. Vraag je af hoe vaak zoiets echt gebeurt. Een voorbeeld: de kans dat een vlucht neerstort is zeer klein. Cijfers helpen je om je gevoel te temperen. Je hoeft niet te doen alsof het risico nul is. Maar je ziet het in verhouding.",
+      "kernzin": "Schat de kans realistisch in; meestal valt het mee.",
+      "voorbeelden": [
+        "Je kijkt hoe vaak een vliegtuig echt neerstort.",
+        "Je zoekt op hoe zeldzaam een bepaalde ziekte is.",
+        "Je rekent uit hoe waarschijnlijk een inbraak in je buurt is.",
+        "Je bedenkt hoe vaak je al een exact gelijkaardige zorg had zonder dat het gebeurde."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat doe je volgens de wet van de gemiddelden?",
           "opties": [
+            "Je kijkt naar hoe vaak iets echt gebeurt.",
             "Je bereidt je op alles voor.",
-            "Je negeert risico's.",
-            "Je kijkt naar hoe vaak iets echt gebeurt."
+            "Je negeert risico's."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Cijfers temperen vrees."
         }
       ]
     },
     {
-      "id": "stop-worrying-07",
+      "id": "stop-worrying-08",
       "kop": "Aanvaard het onvermijdelijke",
-      "kernzin": "Wat je niet kan veranderen, kost alleen energie als je het blijft bevechten.",
-      "uitleg": "Carnegie vraagt je mee te buigen met wat gebeurt, zoals een boom bij storm. Daarna kan je kijken wat je nog wel kan doen.",
-      "voorbeeld": "Je aanvaardt dat de trein vertraging heeft en gebruikt de tijd om te lezen.",
-      "onthoud": "Aanvaard wat vast ligt.",
+      "uitleg": "Wat gebeurd is, kan je niet meer veranderen. Carnegie vraagt je mee te buigen, zoals een boom bij een storm. Je blijft er niet tegen vechten. Daarna kan je kijken wat je nog wel kan doen. Dat is geen opgeven. Het is energie bewaren voor iets nuttigs. Wie aanvaardt, vindt sneller rust.",
+      "kernzin": "Aanvaard wat je niet kan veranderen en richt je op wat wel kan.",
+      "voorbeelden": [
+        "Je aanvaardt dat de trein vertraging heeft en gebruikt de tijd om te lezen.",
+        "Je aanvaardt dat een vriend verhuist en plant bezoekjes.",
+        "Je laat een verloren wedstrijd los.",
+        "Je past je aan een nieuwe regel op het werk aan."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Hoe ga je om met iets wat je niet kan veranderen?",
           "opties": [
-            "Je aanvaardt het en richt je op wat wel kan.",
             "Je blijft ertegen vechten.",
+            "Je aanvaardt het en richt je op wat wel kan.",
             "Je doet alsof het niet bestaat."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Aanvaarding bespaart energie."
         }
       ]
     },
     {
-      "id": "stop-worrying-08",
+      "id": "stop-worrying-09",
       "kop": "Zet een stop-loss op je zorgen",
-      "kernzin": "Bepaal hoeveel aandacht iets waard is en stop dan.",
-      "uitleg": "Net zoals beleggers een verlieslimiet instellen, kan je bepalen hoe lang je ergens mee bezig wil zijn.",
-      "voorbeeld": "Je geeft een probleem een uur en dan is het genoeg.",
-      "onthoud": "Bepaal een limiet.",
+      "uitleg": "Beleggers geven een stop-loss: ze beslissen vooraf hoeveel verlies ze willen dragen. Carnegie past dat toe op zorgen. Hoeveel tijd en energie is dit probleem je waard? Bepaal die grens en houd je eraan. Zo besteed je niet maanden aan iets dat een uur waard is. Het geeft je controle terug. Je beslist, het probleem niet.",
+      "kernzin": "Bepaal hoeveel aandacht een zorg waard is en stop daar.",
+      "voorbeelden": [
+        "Je geeft een probleem een uur en dan is het genoeg.",
+        "Je zegt: ik denk er vandaag over na, morgen niet meer.",
+        "Je bepaalt vooraf hoeveel tijd je aan een discussie besteedt.",
+        "Je schrijft op wat het verdient en gaat verder."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat betekent een stop-loss voor zorgen?",
           "opties": [
             "Je piekert zonder grens.",
-            "Je bepaalt hoeveel tijd een zorg verdient.",
-            "Je lost alles meteen op."
+            "Je lost alles meteen op.",
+            "Je bepaalt hoeveel tijd een zorg verdient."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Je stelt een grens aan het piekeren."
         }
       ]
     },
     {
-      "id": "stop-worrying-09",
-      "kop": "Doe wat je kan en laat de rest",
-      "kernzin": "Een probleem aanpakken lukt beter met een plan dan met zorgen.",
-      "uitleg": "Schrijf de beslissing op, zet de volgende stap en handel. Daarna wacht je op het resultaat zonder je eindeloos af te vragen of het goed was.",
-      "voorbeeld": "Je stuurt de offerte weg en wacht af.",
-      "onthoud": "Handel en laat los.",
+      "id": "stop-worrying-10",
+      "kop": "Zaag geen zaagsel",
+      "uitleg": "Het is zinloos om te treuren over wat voorbij is. Carnegie zegt: je kan zaagsel niet opnieuw zagen. Een gemorste fles melk is gemorst. Je kan ervan leren, maar niet meer terugdraaien. Wie blijft terugkijken, verliest energie voor nu. Neem een les mee en laat de rest vallen. Zo kom je verder.",
+      "kernzin": "Treur niet over wat voorbij is; leer eruit en ga verder.",
+      "voorbeelden": [
+        "Je stopt met je af te vragen wat je anders had moeten zeggen.",
+        "Je leert van een slecht besluit en doet het volgende keer anders.",
+        "Je laat een gemiste kans los.",
+        "Je zegt tegen jezelf: het is gebeurd, wat nu?"
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doe je nadat je een beslissing hebt genomen?",
+          "vraag": "Wat betekent 'zaag geen zaagsel'?",
           "opties": [
-            "Blijven herzien.",
-            "Het uitstellen.",
-            "Handelen en niet blijven twijfelen."
+            "Treur niet over wat je niet meer kan veranderen.",
+            "Maak meer zaagsel.",
+            "Vergeet alles wat gebeurd is."
           ],
-          "juist": 2,
-          "feedback": "Een beslissing nemen verlicht."
+          "juist": 0,
+          "feedback": "Leer ervan en ga verder."
         }
       ]
     },
     {
-      "id": "stop-worrying-10",
+      "id": "stop-worrying-11",
+      "kop": "Vul je geest met rustige gedachten",
+      "uitleg": "Carnegie zegt dat je gedachten je leven kleuren. Hij raadt aan je hoofd te vullen met vrede, moed, gezondheid en hoop. Dat betekent niet dat je problemen ontkent. Je kiest wel waar je aandacht naartoe gaat. Wie vooral naar het negatieve kijkt, ziet het overal. Een bewuste keuze kan je stemming verschuiven. Dat vraagt oefening.",
+      "kernzin": "Wat je veel denkt, kleurt je stemming; kies je gedachten bewust.",
+      "voorbeelden": [
+        "Je leest 's ochtends iets wat je rust geeft.",
+        "Je noteert elke avond iets wat goed ging.",
+        "Je luistert naar muziek die je kalmeert.",
+        "Je stopt een negatief gesprek en schakelt over op een positief onderwerp."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Carnegie aan voor je gedachten?",
+          "opties": [
+            "Ze negeren.",
+            "Ze bewust vullen met rust, moed en hoop.",
+            "Ze controleren met alarm."
+          ],
+          "juist": 1,
+          "feedback": "Aandacht stuurt je gevoel."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-12",
+      "kop": "Wraak is zinloos",
+      "uitleg": "Wie zich laat meeslepen door haat, schaadt vooral zichzelf. Carnegie zegt dat je door je vijanden te haten, ze macht over je geeft. Je slaapt slechter, je eet slechter en je gezondheid lijdt. De ander merkt het misschien niet eens. Probeer daarom niet gelijk te halen. Laat het los, ook al is het onrecht echt. Dat is vooral voor jezelf.",
+      "kernzin": "Haat kost je meer dan de ander.",
+      "voorbeelden": [
+        "Je laat een oude ruzie rusten in plaats van wraak te zoeken.",
+        "Je zegt: dat was onredelijk, maar ik laat het.",
+        "Je stopt met je ex's profiel te volgen.",
+        "Je kiest ervoor om niet te antwoorden op een gemene opmerking."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt Carnegie over wraak?",
+          "opties": [
+            "Het helpt je gerechtigheid te vinden.",
+            "Het geeft energie.",
+            "Het schaadt vooral jezelf."
+          ],
+          "juist": 2,
+          "feedback": "Loslaten is vooral voor jezelf."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-13",
+      "kop": "Verwacht geen dank",
+      "uitleg": "Carnegie zegt dat ondankbaarheid normaal is. Wie hulp geeft en dank verwacht, wordt vaak teleurgesteld. Geef daarom omdat je het zelf prettig vindt. Zo bescherm je jezelf tegen verbittering. Dankbaarheid is een bonus, geen eis. Geef kinderen gedrag mee waarbij ze leren bedanken. Maar reken er niet op.",
+      "kernzin": "Geef om het geven, niet om dank te krijgen.",
+      "voorbeelden": [
+        "Je helpt een buur en verwacht geen bedankje.",
+        "Je geeft een gift zonder voorwaarden.",
+        "Je steunt een collega en denkt er verder niet over na.",
+        "Je leert je kinderen bedanken, zonder het af te dwingen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een goede houding bij helpen?",
+          "opties": [
+            "Helpen omdat je het zelf waardevol vindt.",
+            "Dank eisen.",
+            "Alles bijhouden."
+          ],
+          "juist": 0,
+          "feedback": "Zo word je minder snel teleurgesteld."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-14",
       "kop": "Waardeer wat je hebt",
-      "kernzin": "Dankbaarheid verkleint zorgen.",
-      "uitleg": "Carnegie citeert voorbeelden van mensen die hun zorgen kleiner zagen toen ze waardeerden wat ze al hebben.",
-      "voorbeeld": "Je schrijft elke avond drie goede dingen op.",
-      "onthoud": "Tel je zegeningen.",
+      "uitleg": "We staren ons vaak blind op wat ontbreekt. Carnegie raadt aan te kijken naar wat je wel hebt. Maak een lijstje van dingen waarvoor je dankbaar bent. Je zal verrast zijn hoe lang het is. Ook dat verandert je stemming. Je zorgen blijven bestaan, maar krijgen minder ruimte. Dankbaarheid geeft perspectief.",
+      "kernzin": "Wie telt wat hij heeft, maakt zich minder zorgen.",
+      "voorbeelden": [
+        "Je schrijft elke avond drie goede dingen op.",
+        "Je bedankt iemand voor iets kleins.",
+        "Je beseft hoeveel je hebt na een moeilijke dag.",
+        "Je wandelt en kijkt bewust naar wat mooi is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat verkleint zorgen volgens het boek?",
           "opties": [
-            "Waarderen wat je al hebt.",
             "Meer bezit.",
+            "Waarderen wat je al hebt.",
             "Je vergelijken met anderen."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Dankbaarheid verschuift je aandacht."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-15",
+      "kop": "Wees jezelf",
+      "uitleg": "Veel mensen worden ongelukkig door anderen te imiteren. Carnegie zegt dat iedereen uniek is, met eigen talenten. Wie zichzelf wil zijn, voelt minder druk. Je hoeft niemands kopie te zijn. Het boek vertelt over mensen die succes kregen door hun eigen stijl te vinden. Ontdek wat jou eigen is en bouw daarop. Dat geeft rust.",
+      "kernzin": "Wees jezelf, in plaats van een ander na te doen.",
+      "voorbeelden": [
+        "Je kiest een job die bij je past, niet bij de verwachtingen.",
+        "Je gebruikt je eigen humor in een presentatie.",
+        "Je stopt met doen alsof je iets leuk vindt.",
+        "Je bouwt verder op wat jij goed kan."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het advies over imiteren?",
+          "opties": [
+            "Kopieer de beste.",
+            "Verstop je talenten.",
+            "Wees jezelf, niet een kopie."
+          ],
+          "juist": 2,
+          "feedback": "Authenticiteit geeft rust."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-16",
+      "kop": "Maak limonade van citroenen",
+      "uitleg": "Als het leven je een citroen geeft, maak er dan limonade van. Dat is een bekende uitspraak in het boek. Het betekent: probeer van tegenslag iets bruikbaars te maken. Je kan niet kiezen wat je overkomt, wel hoe je reageert. Carnegie geeft voorbeelden van mensen die na een tegenslag een nieuw leven opbouwden. Dat is niet altijd makkelijk of snel. Maar de houding maakt een verschil.",
+      "kernzin": "Probeer van tegenslag iets bruikbaars te maken.",
+      "voorbeelden": [
+        "Je verliest je job en gebruikt de kans om iets nieuws te leren.",
+        "Je breekt je been en begint een online cursus.",
+        "Je werd gepest en wil nu andere kinderen helpen.",
+        "Je mislukt een examen en leert efficiënter studeren."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'maak limonade van citroenen'?",
+          "opties": [
+            "Haal iets goeds uit een tegenslag.",
+            "Drink meer vitamine C.",
+            "Ontken de tegenslag."
+          ],
+          "juist": 0,
+          "feedback": "Reageren is je keuze."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-17",
+      "kop": "Denk aan anderen als je je somber voelt",
+      "uitleg": "Carnegie zegt dat je een depressieve bui kan verlichten door iets voor een ander te doen. Het boek noemt dit een eenvoudige oefening voor veertien dagen. Elke dag doe je iets vriendelijks. Je aandacht verschuift van je eigen zorgen naar iemand anders. Dat geeft vaak voldoening. Dit is geen vervanging voor professionele hulp bij ernstige depressie. Het is wel een bruikbare gewoonte bij lichte sombere buien.",
+      "kernzin": "Iets doen voor een ander kan je eigen stemming verlichten.",
+      "voorbeelden": [
+        "Je belt een eenzame buur.",
+        "Je bakt iets voor een collega.",
+        "Je stuurt iemand een bemoedigend berichtje.",
+        "Je helpt vrijwillig mee bij een activiteit."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Carnegie aan bij een sombere bui?",
+          "opties": [
+            "Alles negeren.",
+            "Iets vriendelijks doen voor een ander.",
+            "Alleen blijven."
+          ],
+          "juist": 1,
+          "feedback": "Bij ernstige klachten is hulp van een professional nodig."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-18",
+      "kop": "Kritiek hoort bij succes",
+      "uitleg": "Wie iets doet, krijgt kritiek. Carnegie zegt: niemand schopt een dode hond. Kritiek betekent vaak dat je opvalt. Neem het niet te persoonlijk. Vraag je af of er iets nuttigs in zit. Doe je best en blijf bij wat je juist vindt. Je kan niet iedereen tevreden maken.",
+      "kernzin": "Kritiek is normaal als je iets doet; filter wat nuttig is.",
+      "voorbeelden": [
+        "Je krijgt feedback en kiest wat bruikbaar is.",
+        "Je neemt een onredelijke opmerking niet aan.",
+        "Je blijft je project doorzetten ondanks gemor.",
+        "Je vraagt een betrouwbare collega om eerlijke feedback."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ga je met kritiek om volgens Carnegie?",
+          "opties": [
+            "Je stopt meteen.",
+            "Je valt de ander aan.",
+            "Je haalt eruit wat nuttig is en blijft bij je doel."
+          ],
+          "juist": 2,
+          "feedback": "Kritiek is normaal."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-19",
+      "kop": "Rust voor je moe bent",
+      "uitleg": "Vermoeidheid versterkt zorgen. Carnegie raadt aan om te rusten voor je uitgeput bent. Korte pauzes tijdens de dag houden je scherp. Ontspan bewust, bijvoorbeeld door even je schouders los te laten. Wie lang doorgaat zonder pauze, werkt trager en piekert meer. Slaap is een belangrijke bondgenoot. Een uitgeruste geest ziet problemen kleiner.",
+      "kernzin": "Rust vóór je moe bent houdt zorgen klein.",
+      "voorbeelden": [
+        "Je neemt elk uur een korte pauze.",
+        "Je gaat op tijd slapen.",
+        "Je maakt even een wandeling tussen twee taken.",
+        "Je ontspant je schouders tijdens het werk."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer neem je best rust?",
+          "opties": [
+            "Voor je uitgeput bent.",
+            "Pas als je ziek bent.",
+            "Nooit."
+          ],
+          "juist": 0,
+          "feedback": "Vermoeidheid versterkt zorgen."
+        }
+      ]
+    },
+    {
+      "id": "stop-worrying-20",
+      "kop": "Werk georganiseerd",
+      "uitleg": "Carnegie noemt een paar werkgewoontes die stress verminderen. Ruim je bureau op, zodat je enkel ziet wat je nodig hebt. Doe de dingen in volgorde van belang. Los een probleem meteen op als je de feiten hebt. Leer organiseren en delegeren. Zo vermijd je dat taken blijven hangen en zorgen opstapelen. Orde brengt rust in je hoofd.",
+      "kernzin": "Een georganiseerde werkwijze vermindert stress.",
+      "voorbeelden": [
+        "Je ruimt elke avond je bureau op.",
+        "Je begint met de belangrijkste taak.",
+        "Je beslist meteen als je alle informatie hebt.",
+        "Je geeft een taak door aan een collega."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort bij goede werkgewoontes?",
+          "opties": [
+            "Alles tegelijk doen.",
+            "Opruimen en prioriteiten stellen.",
+            "Beslissingen uitstellen."
+          ],
+          "juist": 1,
+          "feedback": "Orde brengt rust."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

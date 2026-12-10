@@ -15,10 +15,14 @@
     {
       "id": "algorithms-to-live-by-01",
       "kop": "De 37%-regel",
-      "kernzin": "Bij een reeks kandidaten bekijk je eerst ongeveer 37% zonder te kiezen.",
-      "uitleg": "Dit is de oplossing van het secretaresseprobleem. Je gebruikt die eerste groep om te weten wat goed is en kiest dan de eerste die beter is.",
-      "voorbeeld": "Je bekijkt eerst tien appartementen en kiest dan het eerste dat beter is.",
-      "onthoud": "Verken eerst, kies daarna.",
+      "uitleg": "Stel je voor dat je een appartement zoekt en bezichtigingen één voor één moet beslissen. Je kan niet terug naar een afgewezen optie. Het boek legt uit dat er een optimale strategie is: verken eerst ongeveer 37% van je tijd of opties zonder te kiezen. Gebruik die fase om te leren wat goed is. Daarna kies je de eerste optie die beter is dan alles wat je zag. Dit is het secretaresseprobleem uit de wiskunde. Het geeft geen garantie, maar het beste kansenprofiel.",
+      "kernzin": "Kijk eerst rond zonder te kiezen, daarna kies je de eerste betere optie.",
+      "voorbeelden": [
+        "Je bekijkt eerst vier appartementen en kiest dan het eerste dat beter is.",
+        "Je loopt langs de eerste drie parkeerplekken om het gevoel te krijgen.",
+        "Je interviewt eerst een deel van de kandidaten en kiest dan beter dan al die kandidaten.",
+        "Je beslist wanneer je stopt met zoeken, binnen een vaste tijd."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "algorithms-to-live-by-02",
       "kop": "Verkennen of benutten",
-      "kernzin": "Je moet kiezen tussen nieuwe dingen proberen en vasthouden aan wat werkt.",
-      "uitleg": "Een jonge persoon verkent meer; naarmate de tijd korter wordt, benut je meer wat je kent. Dat is het explore/exploit-dilemma.",
-      "voorbeeld": "Je probeert een nieuw restaurant, maar niet elke week.",
-      "onthoud": "Verken vroeg, benut later.",
+      "uitleg": "Elke keer dat je kiest tussen iets nieuws en iets bekends, heb je een afweging. Verkennen betekent iets nieuws proberen. Benutten betekent kiezen wat je al goed weet. De auteurs tonen dat je best veel verkent wanneer je nog lang tijd hebt. Naarmate de tijd korter wordt, benut je meer. Daarom proberen kinderen veel nieuwe dingen en vallen ouderen vaker terug op favorieten. Dat is geen gebrek aan nieuwsgierigheid maar slim gebruik van tijd.",
+      "kernzin": "Verken vroeg, benut later.",
+      "voorbeelden": [
+        "Je probeert in een nieuwe stad elke week een ander restaurant.",
+        "Je gaat vlak voor je vertrek naar je favoriete restaurant.",
+        "Je laat een kind veel verschillende hobby's proberen.",
+        "Je blijft bij je vertrouwde job vlak voor je pensioen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -57,10 +65,14 @@
     {
       "id": "algorithms-to-live-by-03",
       "kop": "Sorteren is duur",
-      "kernzin": "Sorteer enkel als het zich terugbetaalt.",
-      "uitleg": "Alles perfect ordenen kost veel tijd. Soms is zoeken in een rommelige stapel goedkoper dan eerst ordenen.",
-      "voorbeeld": "Je ordent je mailbox niet, maar zoekt gericht.",
-      "onthoud": "Orde moet nuttig zijn.",
+      "uitleg": "Orde is nuttig, maar het kost tijd. De auteurs vergelijken het met computers die moeten sorteren. Een grote lijst sorteren kost veel rekenwerk. Je moet dat afwegen tegen hoe vaak je zal zoeken. Als je zelden iets opzoekt, is sorteren verspilde moeite. Soms is een rommelige stapel met een goede zoekfunctie efficiënter. Orde moet zich terugbetalen.",
+      "kernzin": "Orde is enkel nuttig als je ze vaak gebruikt.",
+      "voorbeelden": [
+        "Je ordent je mailbox niet, maar zoekt gericht.",
+        "Je sorteert je boeken enkel als je ze vaak raadpleegt.",
+        "Je gooit oude papieren weg in plaats van ze te sorteren.",
+        "Je gebruikt zoekfuncties in plaats van mappen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,10 +90,14 @@
     {
       "id": "algorithms-to-live-by-04",
       "kop": "Houd het vaakst gebruikte binnen handbereik",
-      "kernzin": "Leg wat je vaak nodig hebt dicht bij je.",
-      "uitleg": "Computers houden recent gebruikte gegevens snel beschikbaar. Zo kan ook jij je bureau of kast indelen.",
-      "voorbeeld": "Je legt je meest gedragen kleren vooraan.",
-      "onthoud": "Recent en vaak bovenaan.",
+      "uitleg": "Computers gebruiken een cache: een klein, snel geheugen voor recent gebruikte gegevens. De auteurs zeggen dat dezelfde logica in je huis werkt. Leg wat je vaak nodig hebt dicht bij je. Wat je zelden gebruikt, kan verder weg. Een goede regel is 'least recently used': gooi weg wat je het langst niet gebruikte. Zo blijft je ruimte praktisch. Het is een eenvoudige vorm van organisatie.",
+      "kernzin": "Plaats wat je vaak gebruikt het dichtst bij.",
+      "voorbeelden": [
+        "Je legt je meest gedragen kleren vooraan.",
+        "Je bewaart je kookboeken in de keuken, de rest op zolder.",
+        "Je zet je favoriete apps op het eerste scherm.",
+        "Je geeft kleding weg die je al drie jaar niet droeg."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -99,10 +115,14 @@
     {
       "id": "algorithms-to-live-by-05",
       "kop": "Plan met prioriteiten",
+      "uitleg": "Bij planning bepaal je in welke volgorde je taken doet. Het beste plan hangt af van wat je wil. Wil je zo weinig mogelijk te laat zijn? Begin dan met de taak met de vroegste deadline. Wil je zo veel mogelijk taken afwerken? Begin met de kortste. Wil je het meest belangrijke eerst? Gebruik gewicht per tijdseenheid. De auteurs benadrukken dat je eerst je doel moet kennen.",
       "kernzin": "Kies een planningsregel die past bij je doel.",
-      "uitleg": "Wil je zo veel mogelijk taken afwerken? Begin met de kortste. Wil je de belangrijkste eerst? Gebruik gewicht. Kies dus bewust.",
-      "voorbeeld": "Je begint met korte klusjes om je lijst te verkleinen.",
-      "onthoud": "Weet wat je optimaliseert.",
+      "voorbeelden": [
+        "Je begint met de kortste klusjes om je lijst snel te verkleinen.",
+        "Je werkt eerst aan wat het eerst moet af zijn.",
+        "Je pakt eerst de taak met het grootste belang per uur.",
+        "Je bepaalt eerst of je deadlines of aantal taken wil optimaliseren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -119,103 +139,198 @@
     },
     {
       "id": "algorithms-to-live-by-06",
-      "kop": "Bayes: begin met een verwachting",
-      "kernzin": "Gebruik wat je al weet om nieuw bewijs te beoordelen.",
-      "uitleg": "Je prior, je eerste inschatting, bepaalt hoeveel nieuwe gegevens je overtuigen. Pas ze aan naarmate je meer leert.",
-      "voorbeeld": "Je schat in hoe lang iets nog duurt op basis van hoe lang het al bezig is.",
-      "onthoud": "Update je inschatting.",
+      "kop": "Schakelen kost tijd",
+      "uitleg": "Elke keer dat je van taak wisselt, verlies je tijd. Computers noemen dat context switching. Als je te vaak wisselt, besteed je meer tijd aan overschakelen dan aan werken. Dat heet thrashing. De auteurs raden aan taken te bundelen en je niet te vaak te laten onderbreken. Beantwoord mails in blokken. Zo houd je meer rendement over.",
+      "kernzin": "Veel wisselen tussen taken kost meer dan het opbrengt.",
+      "voorbeelden": [
+        "Je beantwoordt mails twee keer per dag in plaats van continu.",
+        "Je werkt een uur ononderbroken aan één opdracht.",
+        "Je bundelt kleine klusjes.",
+        "Je zet je meldingen uit tijdens het werken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doe je met nieuwe informatie?",
+          "vraag": "Wat is thrashing?",
           "opties": [
-            "Je negeert ze.",
-            "Je vergeet de oude.",
-            "Je past je eerste inschatting aan."
+            "Snel werken.",
+            "Een soort rust.",
+            "Meer tijd kwijt aan wisselen dan aan werken."
           ],
           "juist": 2,
-          "feedback": "Combineer oud en nieuw."
+          "feedback": "Bundel taken."
         }
       ]
     },
     {
       "id": "algorithms-to-live-by-07",
-      "kop": "Overfitting",
-      "kernzin": "Te veel op details focussen kan je voorspelling slechter maken.",
-      "uitleg": "Een model dat alles perfect verklaart, past soms te precies bij het verleden. Eenvoud is vaak betrouwbaarder.",
-      "voorbeeld": "Je kiest een eenvoudig plan in plaats van een ingewikkeld.",
-      "onthoud": "Hou het eenvoudig.",
+      "kop": "Bayes: begin met een verwachting",
+      "uitleg": "Bayes' regel zegt hoe je nieuwe informatie combineert met wat je al wist. Je start met een eerste inschatting, een prior. Als er nieuw bewijs komt, pas je die aan. De auteurs geven een voorbeeld: als je iets ziet dat al lang bestaat, zal het waarschijnlijk nog even blijven bestaan. Dat is het Copernicaanse principe. Het helpt bij het schatten van onbekende duur. Het werkt omdat je weinig weet, maar niet niets.",
+      "kernzin": "Combineer je eerste inschatting met nieuw bewijs.",
+      "voorbeelden": [
+        "Je schat in hoe lang iets nog duurt op basis van hoe lang het al bezig is.",
+        "Je verlaagt je verwachting na slechte nieuws.",
+        "Je past je kans op regen aan als de lucht betrekt.",
+        "Je vraagt je af hoe vaak iets normaal gebeurt voor je schrikt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is overfitting?",
+          "vraag": "Wat doe je met nieuwe informatie?",
           "opties": [
-            "Te precies passen op het verleden.",
-            "Te weinig gegevens gebruiken.",
-            "Altijd gokken."
+            "Je past je eerste inschatting aan.",
+            "Je negeert ze.",
+            "Je vergeet de oude."
           ],
           "juist": 0,
-          "feedback": "Eenvoud helpt generaliseren."
+          "feedback": "Combineer oud en nieuw."
         }
       ]
     },
     {
       "id": "algorithms-to-live-by-08",
-      "kop": "Ontspan je voorwaarden",
-      "kernzin": "Soms kan je een probleem beter oplossen door een regel los te laten.",
-      "uitleg": "Voor moeilijke problemen is een goed genoeg antwoord vaak bruikbaar. Perfect zoeken kost te veel.",
-      "voorbeeld": "Je kiest een goede route zonder alle opties te vergelijken.",
-      "onthoud": "Goed genoeg kan volstaan.",
+      "kop": "Overfitting: te precies is slecht",
+      "uitleg": "Een model dat alles perfect verklaart, kan toch slecht voorspellen. Dat heet overfitting. Het volgt ook de toevallige details van het verleden. De auteurs geven aan dat eenvoud vaak beter werkt, zeker bij onzekerheid. Beperk daarom je regels en vermijd te veel details. In besluitvorming kan 'minder denken' soms beter zijn. Wie te veel variabelen meeneemt, ziet ruis als signaal.",
+      "kernzin": "Een eenvoudig model voorspelt vaak beter dan een ingewikkeld.",
+      "voorbeelden": [
+        "Je kiest een eenvoudig plan in plaats van een ingewikkeld.",
+        "Je gebruikt drie criteria om een huis te kiezen, niet vijftig.",
+        "Je vermijdt het meenemen van elke toevallige factor.",
+        "Je test je plan op nieuwe situaties."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is overfitting?",
+          "opties": [
+            "Te weinig gegevens gebruiken.",
+            "Te precies passen op het verleden.",
+            "Altijd gokken."
+          ],
+          "juist": 1,
+          "feedback": "Eenvoud helpt generaliseren."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-09",
+      "kop": "Los een eenvoudiger probleem op",
+      "uitleg": "Sommige problemen zijn te moeilijk om perfect op te lossen. De auteurs tonen dat je dan een regel kan loslaten. Dat heet relaxatie. Je lost een lichtere versie op en kijkt wat dat leert. Bijvoorbeeld: wat als geld geen probleem was? Zo vind je een richting. Daarna pas je terug aan op de echte beperkingen. Het is een nuttige manier om vast te zitten te omzeilen.",
+      "kernzin": "Laat even een beperking los om een richting te vinden.",
+      "voorbeelden": [
+        "Je plant eerst je ideale reis zonder budget en past daarna aan.",
+        "Je schetst een ideaal rooster zonder uitzonderingen.",
+        "Je bekijkt wat je zou doen als tijd geen probleem was.",
+        "Je lost eerst een vereenvoudigde versie van een taak op."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat doe je bij een zeer moeilijk probleem?",
           "opties": [
             "Je geeft op.",
-            "Je zoekt een goede, niet perfecte oplossing.",
-            "Je zoekt tot je gek wordt."
+            "Je zoekt tot je gek wordt.",
+            "Je lost een vereenvoudigde versie op."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Benaderen helpt."
         }
       ]
     },
     {
-      "id": "algorithms-to-live-by-09",
-      "kop": "Netwerken en wachten",
-      "kernzin": "Als je te lang wacht, loopt alles vast; een beetje willekeur helpt.",
-      "uitleg": "Computers gebruiken willekeur om deadlock te vermijden. Ook jij kan soms een muntje opgooien.",
-      "voorbeeld": "Je kiest willekeurig tussen twee gelijke opties.",
-      "onthoud": "Hak de knoop door.",
+      "id": "algorithms-to-live-by-10",
+      "kop": "Willekeur kan helpen",
+      "uitleg": "Soms is toeval een slim hulpmiddel. De auteurs bespreken methodes zoals Monte Carlo, waarbij je een uitkomst schat door te steekproeven. Ook bij vastzittende keuzes kan een munt opgooien helpen. Het doorbreekt een patstelling. Computers gebruiken willekeur om beter te zoeken, bijvoorbeeld in simulated annealing. Dat betekent soms bewust een slechtere stap nemen om uit een dal te raken. Dat is ook toepasbaar op carrière en leven.",
+      "kernzin": "Een beetje toeval kan je uit een patstelling halen.",
+      "voorbeelden": [
+        "Je kiest willekeurig tussen twee gelijke opties.",
+        "Je probeert eens iets compleet anders om uit een sleur te raken.",
+        "Je schat een uitkomst door enkele voorbeelden te nemen.",
+        "Je gooit een muntje om een discussie te beëindigen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Waarom helpt willekeur?",
           "opties": [
+            "Het doorbreekt een patstelling.",
             "Het verhoogt stress.",
-            "Het leidt altijd tot fouten.",
-            "Het doorbreekt een patstelling."
+            "Het leidt altijd tot fouten."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Beslissen is beter dan niets."
         }
       ]
     },
     {
-      "id": "algorithms-to-live-by-10",
-      "kop": "Denken kost ook moeite",
-      "kernzin": "Soms is zoeken naar de beste keuze zelf al te zwaar.",
-      "uitleg": "De auteurs zeggen dat denken zelf kost en tijd vraagt. Een goede strategie houdt rekening met die kosten.",
-      "voorbeeld": "Je beslist sneller bij kleine keuzes.",
-      "onthoud": "Denken heeft een prijs.",
+      "id": "algorithms-to-live-by-11",
+      "kop": "Netwerken: wacht en probeer opnieuw",
+      "uitleg": "Computernetwerken lossen conflicten op met backoff. Als een bericht niet aankomt, wacht je even en probeer je opnieuw. Elke mislukking verdubbelt de wachttijd. Zo vermijd je dat iedereen tegelijk blijft proberen. De auteurs tonen dat dit ook in menselijke relaties werkt. Geef een ander ruimte voor je het nog eens vraagt. Wacht langer na elke afwijzing. Zo blijft contact mogelijk zonder druk.",
+      "kernzin": "Wacht na elke mislukking iets langer voor je opnieuw probeert.",
+      "voorbeelden": [
+        "Je belt een vriend opnieuw na een week, daarna na een maand.",
+        "Je stuurt een vriendelijke herinnering na drie dagen, niet elk uur.",
+        "Je geeft een collega tijd na een conflict.",
+        "Je probeert een sollicitatie na een tijd nog eens."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is de les?",
+          "vraag": "Wat is exponentiële backoff?",
           "opties": [
-            "Kies hoe veel moeite een beslissing waard is.",
-            "Optimaliseer alles.",
-            "Beslis nooit."
+            "Elk uur opnieuw proberen.",
+            "Na elke mislukking langer wachten voor je opnieuw probeert.",
+            "Meteen opgeven."
+          ],
+          "juist": 1,
+          "feedback": "Het voorkomt overbelasting."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-12",
+      "kop": "Spelregels bepalen gedrag",
+      "uitleg": "Speltheorie bekijkt keuzes waarbij het resultaat van anderen afhangt. De auteurs wijzen op het gevangenendilemma en andere voorbeelden. Soms is een situatie zo opgezet dat iedereen een slechte uitkomst krijgt. Dat ligt dan aan de regels, niet aan de spelers. 'Haat het spel, niet de speler.' Pas dus de regels aan als je een ander resultaat wil. Mechanism design helpt daarbij.",
+      "kernzin": "Bij een slechte uitkomst kan het spel zelf het probleem zijn.",
+      "voorbeelden": [
+        "Een veiling zonder regels leidt tot overbieden.",
+        "Een bedrijf beloont snelheid en krijgt slordig werk.",
+        "Mensen laten het vuilnis liggen omdat niemand het opruimt.",
+        "Je verandert de regels in plaats van mensen te verwijten."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'haat het spel, niet de speler'?",
+          "opties": [
+            "Haat alle spelers.",
+            "Speel nooit mee.",
+            "Verander de regels als het resultaat slecht is."
+          ],
+          "juist": 2,
+          "feedback": "Prikkels sturen gedrag."
+        }
+      ]
+    },
+    {
+      "id": "algorithms-to-live-by-13",
+      "kop": "Wees vriendelijk met rekenwerk",
+      "uitleg": "De auteurs eindigen met computationele vriendelijkheid. Dat betekent dat je anderen helpt het denkwerk te verminderen. In plaats van 'wanneer past het jou?' stel je een concrete tijd voor. Zo hoeft de ander niet alle opties te overlopen. Het boek zegt dat denken zelf kost. Een goede strategie houdt rekening met die kosten. Het maakt je ook zelf rustiger.",
+      "kernzin": "Maak keuzes voor anderen eenvoudiger door concrete voorstellen te doen.",
+      "voorbeelden": [
+        "Je vraagt: past dinsdag om 14 uur?",
+        "Je stelt twee restaurants voor in plaats van een open vraag.",
+        "Je plant het uitstap voor je vrienden.",
+        "Je beslist sneller bij kleine keuzes."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is computationele vriendelijkheid?",
+          "opties": [
+            "Anderen minder denkwerk bezorgen door concreet te zijn.",
+            "Alles voor een ander beslissen.",
+            "Nooit vragen stellen."
           ],
           "juist": 0,
           "feedback": "Pas moeite aan het belang."
@@ -223,6 +338,6 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

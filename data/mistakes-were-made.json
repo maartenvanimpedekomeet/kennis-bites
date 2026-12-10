@@ -15,10 +15,14 @@
     {
       "id": "mistakes-were-made-01",
       "kop": "Cognitieve dissonantie",
-      "kernzin": "We voelen spanning als twee overtuigingen botsen en proberen die te verminderen.",
-      "uitleg": "Zo'n spanning lossen we vaak op door onze mening aan te passen, niet door ons gedrag. Dat is de kern van het boek.",
-      "voorbeeld": "Je bent een goed mens, maar deed iets gemeens; je zoekt een excuus.",
-      "onthoud": "Spanning drijft zelfbescherming.",
+      "uitleg": "Het boek start met cognitieve dissonantie. Dat is de spanning die ontstaat als twee overtuigingen of een overtuiging en een daad botsen. Voorbeeld: ik ben een goed mens, maar ik deed iets slechts. Die spanning is onprettig, dus proberen we haar te verminderen. Meestal door onze mening aan te passen, niet ons gedrag. De auteurs, Tavris en Aronson, noemen dit zelfrechtvaardiging. Het verklaart veel dwaze keuzes van goedwillende mensen.",
+      "kernzin": "De spanning tussen twee botsende overtuigingen zet ons aan tot rechtvaardiging.",
+      "voorbeelden": [
+        "Je bent een goed mens, maar deed iets gemeens; je zoekt een excuus.",
+        "Je kocht een dure auto en zegt dat het een goede investering is.",
+        "Je rookt en zegt dat het niet zo schadelijk is.",
+        "Je erkent de tegenstelling in plaats van ze weg te praten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -35,32 +39,40 @@
     },
     {
       "id": "mistakes-were-made-02",
-      "kop": "Zelfrechtvaardiging",
-      "kernzin": "We zoeken redenen waarom we gelijk hadden.",
-      "uitleg": "Hoe dieper we iets hebben geïnvesteerd, hoe sterker we ons verdedigen. Zo houden we ons zelfbeeld in stand.",
-      "voorbeeld": "Je zegt: iedereen zou dat doen.",
-      "onthoud": "Een excuus voelt veilig.",
+      "kop": "De sekte die de wereldondergang voorspelde",
+      "uitleg": "Het boek vertelt over Leon Festinger, die een sekte bestudeerde. Die voorspelde dat de wereld op een bepaalde datum zou vergaan. Toen dat niet gebeurde, hielden de leden vast aan hun geloof. Ze zeiden dat hun gebed de wereld gered had. Ze waren zelfs meer overtuigd dan voorheen. Dit toont hoe sterk dissonantie werkt. Hoe meer we investeren, hoe moeilijker we toegeven dat we fout zaten.",
+      "kernzin": "Hoe meer je investeert, hoe moeilijker het wordt om je te vergissen.",
+      "voorbeelden": [
+        "Een groep houdt vast aan haar profetie na een mislukking.",
+        "Je blijft bij een duur plan ondanks tegenbewijs.",
+        "Je verdedigt een mening harder naarmate je ze langer hebt.",
+        "Je erkent een vergissing vroeg, voor ze groter wordt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doen we vaak met fouten?",
+          "vraag": "Wat gebeurde met de sekte?",
           "opties": [
-            "We erkennen ze meteen.",
-            "We rechtvaardigen ze.",
-            "We vergeten ze niet."
+            "Ze stopte meteen.",
+            "Ze hield vast aan haar geloof en rechtvaardigde de mislukking.",
+            "Ze verhuisde."
           ],
           "juist": 1,
-          "feedback": "Het beschermt ons zelfbeeld."
+          "feedback": "Investering maakt loslaten moeilijk."
         }
       ]
     },
     {
       "id": "mistakes-were-made-03",
       "kop": "De piramide van keuzes",
-      "kernzin": "Een kleine keuze kan je langs een steile weg naar een extreem standpunt leiden.",
-      "uitleg": "Eenmaal gekozen, verdedig je je keuze. Elke stap verwijdert je van de tegengestelde mening.",
-      "voorbeeld": "Een kleine leugen wordt een gewoonte.",
-      "onthoud": "Kleine stappen tellen.",
+      "uitleg": "Stel dat twee studenten op het punt staan te spieken. De ene doet het, de andere niet. Aanvankelijk verschillen ze nauwelijks. Daarna rechtvaardigt de eerste zijn keuze, en de tweede de zijne. Na een tijd staan ze ver uit elkaar. De auteurs noemen dit de piramide van keuzes. Een kleine eerste stap bepaalt het pad. Wie zich bewust is van deze piramide, kan eerder bijsturen.",
+      "kernzin": "Een kleine eerste keuze kan je langs een steile weg meevoeren.",
+      "voorbeelden": [
+        "Een kleine leugen wordt een gewoonte.",
+        "Een kleine gunst leidt tot een grote overtreding.",
+        "Je neemt een eerste stap en rechtvaardigt de volgende.",
+        "Je stopt na de eerste twijfel."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,11 +89,15 @@
     },
     {
       "id": "mistakes-were-made-04",
-      "kop": "Bevooroordeeld zien",
-      "kernzin": "We zien wat we willen zien en vergeten wat niet past.",
-      "uitleg": "Geheugen is geen camera: het herschikt dingen zodat het bij ons zelfbeeld past.",
-      "voorbeeld": "Je herinnert je enkel je goede daden.",
-      "onthoud": "Geheugen is zelfbeschermend.",
+      "kop": "Herinneringen verdraaien om bij ons te passen",
+      "uitleg": "Het geheugen is geen camera. Tavris en Aronson zeggen dat het een 'zelfrechtvaardigende historicus' is. We herschrijven herinneringen zodat we er goed uitkomen. We onthouden onze goede daden en vergeten onze fouten. Koppels vertellen verschillende versies van dezelfde ruzie, en geloven allebei in de hunne. Dit gebeurt onbewust. Wees dus voorzichtig met je zekerheid over het verleden.",
+      "kernzin": "Herinneringen worden bijgestuurd om ons zelfbeeld te beschermen.",
+      "voorbeelden": [
+        "Je herinnert je enkel je goede daden.",
+        "Twee mensen vertellen een ruzie verschillend.",
+        "Je 'weet zeker' hoe het ging, maar een foto toont anders.",
+        "Je noteert gebeurtenissen kort na het gebeuren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,11 +114,15 @@
     },
     {
       "id": "mistakes-were-made-05",
-      "kop": "Zelfrechtvaardiging in de rechtbank",
-      "kernzin": "Ook mensen met macht verdedigen vaak hun eerdere fouten.",
-      "uitleg": "Het boek geeft voorbeelden van politie en justitie die een verkeerde verdachte blijven geloven. Dat leidde tot onterechte veroordelingen.",
-      "voorbeeld": "Een rechercheur wil niet toegeven dat hij zich vergiste.",
-      "onthoud": "Macht verhoogt de druk.",
+      "kop": "Het gevaar voor professionals",
+      "uitleg": "Mensen met macht en status voelen vaak meer druk om hun beslissingen te rechtvaardigen. Een arts, rechercheur of bestuurder wil niet toegeven dat hij zich vergiste. Het boek geeft voorbeelden van onterechte veroordelingen. Een rechercheur blijft de verkeerde verdachte geloven en vindt overal bevestiging. Dat is gevaarlijk omdat het gevolgen heeft voor anderen. Goede systemen bouwen controles in.",
+      "kernzin": "Hoe meer je ervaring en status, hoe moeilijker het kan zijn om fouten toe te geven.",
+      "voorbeelden": [
+        "Een rechercheur wil niet toegeven dat hij zich vergiste.",
+        "Een arts houdt vast aan een eerste diagnose.",
+        "Een manager verdedigt zijn mislukt plan.",
+        "Een team organiseert een onafhankelijke controle."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -113,116 +133,161 @@
             "Dat het geheugen perfect is."
           ],
           "juist": 1,
-          "feedback": "Dat is gevaarlijk."
+          "feedback": "Controles zijn belangrijk."
         }
       ]
     },
     {
       "id": "mistakes-were-made-06",
-      "kop": "Liefde en conflicten",
-      "kernzin": "In relaties zorgt zelfrechtvaardiging voor escalatie.",
-      "uitleg": "Beide partners verdedigen hun eigen kant. Wie zijn aandeel erkent, verlaagt het conflict.",
-      "voorbeeld": "Je zegt: ik zie in dat ik ook fout was.",
-      "onthoud": "Erken je deel.",
+      "kop": "Fouten in verhoren en rechtbanken",
+      "uitleg": "Het boek bespreekt dat verhoormethoden soms leiden tot valse bekentenissen. Wie lang wordt ondervraagd en onder druk staat, kan gaan geloven dat hij schuldig is. Ook getuigen kunnen onbewust een herinnering opbouwen. De auteurs pleiten voor opnames van verhoren en betere procedures. Zo kunnen fouten sneller opgemerkt worden. Het gaat om een systeem dat zelfcorrectie mogelijk maakt.",
+      "kernzin": "Goede procedures beschermen tegen zelfrechtvaardiging.",
+      "voorbeelden": [
+        "Verhoren worden opgenomen zodat ze later gecontroleerd kunnen worden.",
+        "Een onafhankelijke instantie bekijkt twijfelachtige zaken opnieuw.",
+        "Getuigen worden niet gesuggereerd.",
+        "Je laat je werk controleren door iemand anders."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat verkleint conflict?",
+          "vraag": "Wat helpt tegen zelfrechtvaardiging in instellingen?",
           "opties": [
-            "De ander verwijten.",
-            "Zwijgen.",
-            "Je eigen aandeel erkennen."
+            "Nog meer druk.",
+            "Geheimhouding.",
+            "Onafhankelijke controles en transparante procedures."
           ],
           "juist": 2,
-          "feedback": "Eigen aandeel verzacht."
+          "feedback": "Systemen moeten corrigeren."
         }
       ]
     },
     {
       "id": "mistakes-were-made-07",
-      "kop": "Wrok en wederzijdse bevestiging",
-      "kernzin": "Elke partij ziet zichzelf als slachtoffer in een conflict.",
-      "uitleg": "De spiraal van wraak komt voort uit het idee dat jouw daad een reactie was. Zo blijven partijen elkaar beschuldigen.",
-      "voorbeeld": "Twee buren blijven elkaar beschuldigen.",
-      "onthoud": "Zie ook de andere kant.",
+      "kop": "Liefde en conflicten",
+      "uitleg": "In relaties versterkt zelfrechtvaardiging het conflict. Beide partners verdedigen hun kant en verklaren de ander schuldig. Elke zet lijkt een logisch antwoord op de vorige. Zo escaleert een kleine ruzie. De auteurs raden aan eerst je eigen aandeel te erkennen. Dat kost moeite, maar het breekt de spiraal. De ander volgt vaak. Zo ontstaat ruimte voor begrip.",
+      "kernzin": "Het erkennen van je eigen aandeel verkleint een conflict.",
+      "voorbeelden": [
+        "Je zegt: ik zie in dat ik ook fout was.",
+        "Je vraagt wat de ander ervaarde.",
+        "Je stopt met tellen wie wat deed.",
+        "Je biedt je excuses aan voor jouw deel."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Hoe groeit een conflict?",
+          "vraag": "Wat verkleint conflict?",
           "opties": [
-            "Beide zijden rechtvaardigen hun daden.",
-            "Door open gesprek.",
-            "Door afstand."
+            "Je eigen aandeel erkennen.",
+            "De ander verwijten.",
+            "Zwijgen."
           ],
           "juist": 0,
-          "feedback": "Een spiraal."
+          "feedback": "Eigen aandeel verzacht."
         }
       ]
     },
     {
       "id": "mistakes-were-made-08",
+      "kop": "Wraak en wederzijdse kwetsing",
+      "uitleg": "Bij conflicten tussen groepen of mensen ziet elke kant zichzelf als slachtoffer. Elke vergelding voelt als een antwoord op onrecht. De ander ziet haar als een nieuwe aanval. Zo groeit de escalatie. Tavris en Aronson leggen uit dat beide partijen dezelfde dissonantie ervaren. Het helpt om te begrijpen hoe de ander zijn eigen daden rechtvaardigt. Dat is geen goedkeuring, maar een begin van doorbreken.",
+      "kernzin": "Beide kanten voelen zich benadeeld, en dat voedt de spiraal.",
+      "voorbeelden": [
+        "Twee buren blijven elkaar beschuldigen.",
+        "Een ruzie tussen collega's groeit door wederzijdse verwijten.",
+        "Je probeert te begrijpen hoe de ander zijn daden verklaart.",
+        "Je doorbreekt de spiraal met een eerste stap."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe groeit een conflict?",
+          "opties": [
+            "Door open gesprek.",
+            "Beide zijden rechtvaardigen hun daden.",
+            "Door afstand."
+          ],
+          "juist": 1,
+          "feedback": "Een spiraal."
+        }
+      ]
+    },
+    {
+      "id": "mistakes-were-made-09",
       "kop": "Fouten toegeven vraagt moed",
-      "kernzin": "Wie fouten toegeeft, leert meer.",
-      "uitleg": "De auteurs raden aan met nieuwsgierigheid naar je fout te kijken in plaats van met schaamte.",
-      "voorbeeld": "Je zegt in het team: dat was mijn fout.",
-      "onthoud": "Eerlijkheid loont.",
+      "uitleg": "Wie een fout toegeeft, leert meer. De auteurs tonen voorbeelden van mensen die dit durfden. Zo toonde een wetenschapper aan dat een eigen theorie niet klopte. Dat gaf hem respect. Het helpt om de fout als iets te zien wat je deed, niet als wie je bent. Kijk met nieuwsgierigheid in plaats van schaamte. Fouten toegeven bouwt vertrouwen.",
+      "kernzin": "Een fout toegeven is een teken van kracht, niet van zwakte.",
+      "voorbeelden": [
+        "Je zegt in het team: dat was mijn fout.",
+        "Je legt uit wat je leerde van een mislukking.",
+        "Je past je advies aan na nieuwe cijfers.",
+        "Je vraagt feedback na een misstap."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt je om te leren?",
           "opties": [
             "Een ander beschuldigen.",
-            "Een fout toegeven zonder schaamte.",
-            "Een excuus zoeken."
+            "Een excuus zoeken.",
+            "Een fout toegeven zonder schaamte."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Open houding."
         }
       ]
     },
     {
-      "id": "mistakes-were-made-09",
-      "kop": "Wat helpt tegen dissonantie",
-      "kernzin": "Zoek feedback, vraag je af wat je fout zag, en stel je open voor tegenspraak.",
-      "uitleg": "Er is geen wondermiddel. Je kan wel bewuste gewoontes opbouwen, zoals een tweede mening vragen.",
-      "voorbeeld": "Je vraagt een collega kritisch mee te kijken.",
-      "onthoud": "Zoek tegenstem.",
+      "id": "mistakes-were-made-10",
+      "kop": "Wat helpt tegen zelfrechtvaardiging",
+      "uitleg": "Er is geen toverformule, maar je kan gewoontes opbouwen. Vraag een tweede mening vóór je beslist. Schrijf je argumenten op en zoek bewust naar tegenbewijs. Stel jezelf de vraag: wat zou me overtuigen dat ik fout zit? Zorg voor mensen die je durven tegenspreken. Maak plekken waar fouten bespreekbaar zijn. Zo kan je sneller bijsturen.",
+      "kernzin": "Bouw gewoontes die je helpen tegenspraak te horen.",
+      "voorbeelden": [
+        "Je vraagt een collega kritisch mee te kijken.",
+        "Je noteert wat je zou doen als je ongelijk had.",
+        "Je zoekt een lezer die je werk durft af te breken.",
+        "Je creëert een team waarin fouten besproken worden."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt tegen zelfrechtvaardiging?",
           "opties": [
+            "Een kritische mening vragen.",
             "Alleen eigen mening volgen.",
-            "Fouten verbergen.",
-            "Een kritische mening vragen."
+            "Fouten verbergen."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Open staan voor tegenspraak."
         }
       ]
     },
     {
-      "id": "mistakes-were-made-10",
+      "id": "mistakes-were-made-11",
       "kop": "Een fout is geen identiteit",
-      "kernzin": "Zie je fout als iets wat je deed, niet als wie je bent.",
-      "uitleg": "Dat verlaagt de drempel om te veranderen. Je kan een goed mens zijn die een slechte beslissing nam.",
-      "voorbeeld": "Je zegt: ik deed iets fout, ik ben niet fout.",
-      "onthoud": "Gedrag is aanpasbaar.",
+      "uitleg": "Het boek eindigt met een belangrijke gedachte. Je bent niet je fouten. Je kan een goed mens zijn die een slechte beslissing nam. Dat inzicht maakt het gemakkelijker om te veranderen. Wie zijn identiteit beschermt, verdedigt ook zijn fouten. Wie het gedrag en de persoon scheidt, leert sneller. Zelfcompassie helpt daarbij. Zo wordt een fout een les.",
+      "kernzin": "Je bent niet je fout; zo kan je makkelijker veranderen.",
+      "voorbeelden": [
+        "Je zegt: ik deed iets fout, ik ben niet fout.",
+        "Je bespreekt een fout zonder jezelf te vernederen.",
+        "Je kiest een nieuwe aanpak na een misstap.",
+        "Je zegt sorry en gaat verder."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt je verandering aanvaarden?",
           "opties": [
-            "Een fout losmaken van je identiteit.",
             "Jezelf veroordelen.",
+            "Een fout losmaken van je identiteit.",
             "Het ontkennen."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Zelfcompassie."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

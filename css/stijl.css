@@ -301,3 +301,15 @@ body.leest main { max-width: none; padding: 0; }
   .filters { gap: .5rem; margin-bottom: .75rem; }
   #bezig .groep, #lijst .groep { margin: .75rem 0 .5rem; font-size: 1rem; }
 }
+
+/* Voorbeelden als lijst op het samenvattingsscherm. */
+.voorbeeld ul { margin: .35rem 0 0; padding-left: 1.1rem; }
+.voorbeeld li { margin: .35rem 0; }
+.uitleg { line-height: 1.55; }
+@media (max-width: 30rem) { .kaartje { padding: 1.1rem; } .kaartje h1 { font-size: 1.3rem; } }
+
+/* Tegels met omslag: de tekst blijft naast de omslag, nooit eronder. */
+.rooster .boek.heeft-cover .boek-cat,
+.rooster .boek.heeft-cover .boek-titel,
+.rooster .boek.heeft-cover .boek-auteur { padding-right: 3.2rem; max-width: none; }
+.rooster .boek.heeft-cover { min-height: 10rem; }

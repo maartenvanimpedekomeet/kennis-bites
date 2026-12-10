@@ -15,73 +15,89 @@
     {
       "id": "think-and-grow-rich-01",
       "kop": "Alles begint met een gedachte",
-      "kernzin": "Hill zegt dat gedachten tot daden leiden en daarmee tot resultaat.",
-      "uitleg": "Volgens hem is je denkwijze de basis van wat je bereikt. Wetenschappelijk bewezen is dat niet; het is vooral een motiverende stelling.",
-      "voorbeeld": "Je denkt: ik ga dit lukken, en je begint.",
-      "onthoud": "Wat je denkt, stuurt wat je doet.",
+      "uitleg": "Hill beweert dat wat je kan bedenken en geloven, je ook kan bereiken. Je gedachten sturen volgens hem je gedrag en dus je resultaten. Hij baseert zich op gesprekken met succesvolle mensen, maar dat bewijs is zwak. Wetenschappelijk is niet bewezen dat gedachten rijkdom aantrekken. De nuttige kern is dat je houding bepaalt of je begint en volhoudt. Wie niets verwacht, probeert niets. Lees dit als motivatie, niet als wet.",
+      "kernzin": "Wat je verwacht en gelooft, beïnvloedt wat je durft te proberen.",
+      "voorbeelden": [
+        "Je denkt: ik ga dit lukken, en je begint een cursus.",
+        "Je verwacht dat je kan leren programmeren en je oefent elke dag.",
+        "Je gelooft dat je kan sparen en maakt een budget.",
+        "Je twijfelt niet langer en dient je plan in."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is een kerngedachte van het boek?",
+          "vraag": "Wat is de nuttige kern van dit eerste idee?",
           "opties": [
-            "Je gedachten sturen je gedrag.",
-            "Succes is puur toeval.",
-            "Geld komt vanzelf."
+            "Je houding bepaalt mee of je begint en volhoudt.",
+            "Gedachten tillen geld vanzelf aan.",
+            "Succes is puur toeval."
           ],
           "juist": 0,
-          "feedback": "Hill legt de nadruk op denkwijze."
+          "feedback": "Het is geen bewezen wet, wel motiverend."
         }
       ]
     },
     {
       "id": "think-and-grow-rich-02",
-      "kop": "Een concreet doel",
-      "kernzin": "Hill vraagt je je doel duidelijk en met een cijfer op papier te zetten.",
-      "uitleg": "Wie weet wat hij wil, kan er gericht naartoe werken. Het is een eenvoudig maar nuttig advies.",
-      "voorbeeld": "Je schrijft 'ik spaar 5.000 euro tegen juni'.",
-      "onthoud": "Maak je doel concreet.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat is de eerste stap in zijn aanpak?",
-          "opties": [
-            "Wachten op inspiratie.",
-            "Een precies doel bepalen.",
-            "Veel nadenken zonder noteren."
-          ],
-          "juist": 1,
-          "feedback": "Duidelijkheid helpt om te beginnen."
-        }
-      ]
-    },
-    {
-      "id": "think-and-grow-rich-03",
       "kop": "Een brandend verlangen",
-      "kernzin": "Een sterk, aanhoudend verlangen is het begin van elke prestatie.",
-      "uitleg": "Hill noemt dit het uitgangspunt. Een vaag wensdenken volstaat niet; je moet iets echt willen en er iets voor doen.",
-      "voorbeeld": "Je bent bereid om 's avonds te leren voor je diploma.",
-      "onthoud": "Verlangen vraagt actie.",
+      "uitleg": "Hill noemt verlangen het startpunt van elke prestatie. Een vaag wensje volstaat niet. Je moet iets echt willen, zo sterk dat je ervoor wil werken. Hij vertelt over Edwin Barnes, die partner van Edison wilde worden. Barnes begon als eenvoudige medewerker en bleef zijn doel nastreven. Het verhaal toont dat een sterk doel richting geeft aan je inspanningen. Zonder actie blijft verlangen een droom.",
+      "kernzin": "Een sterk, duidelijk verlangen is het begin; actie maakt het echt.",
+      "voorbeelden": [
+        "Je wil echt een eigen zaak en neemt avondlessen boekhouden.",
+        "Je wil een marathon lopen en bouwt je training op.",
+        "Je wil in een bepaald bedrijf werken en netwerkt gericht.",
+        "Je schrijft op waarom je iets wil bereiken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Waarom volstaat een wens niet?",
           "opties": [
             "Omdat wensen verboden zijn.",
-            "Omdat je moet wachten.",
-            "Omdat je er iets voor moet doen."
+            "Omdat je er ook iets voor moet doen.",
+            "Omdat je moet wachten."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Wil je iets, dan moet je handelen."
         }
       ]
     },
     {
+      "id": "think-and-grow-rich-03",
+      "kop": "De zes stappen naar je doel",
+      "uitleg": "Hill geeft zes concrete stappen om een verlangen om te zetten in resultaat. Bepaal precies wat je wil, bijvoorbeeld een bedrag. Beslis wat je ervoor in ruil geeft. Kies een datum waarop je het bereikt hebt. Maak een plan en begin meteen. Schrijf dat alles op. Lees het elke dag, 's ochtends en 's avonds, luidop. De methode is eenvoudig. Het nut zit vooral in de duidelijkheid en herhaling.",
+      "kernzin": "Een doel met cijfers, datum en plan is concreter dan een wens.",
+      "voorbeelden": [
+        "Je schrijft: ik spaar 5.000 euro tegen juni.",
+        "Je noteert wat je elke week doet om dat te halen.",
+        "Je zet een datum in je agenda voor je eerste stap.",
+        "Je leest je doel elke ochtend na."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de eerste stap in zijn aanpak?",
+          "opties": [
+            "Wachten op inspiratie.",
+            "Veel nadenken zonder noteren.",
+            "Een precies doel bepalen."
+          ],
+          "juist": 2,
+          "feedback": "Duidelijkheid helpt om te beginnen."
+        }
+      ]
+    },
+    {
       "id": "think-and-grow-rich-04",
-      "kop": "Geloof in jezelf",
-      "kernzin": "Hill benadrukt het belang van vertrouwen in je eigen mogelijkheden.",
-      "uitleg": "Hij raadt aan jezelf elke dag een positieve zin te herhalen. Dat is een vorm van zelfsuggestie; het effect is niet hard bewezen.",
-      "voorbeeld": "Je zegt tegen jezelf: ik kan dit leren.",
-      "onthoud": "Vertrouwen helpt je beginnen.",
+      "kop": "Geloof en zelfsuggestie",
+      "uitleg": "Hill raadt aan jezelf dagelijks positieve zinnen te herhalen. Hij noemt dat autosuggestie. Het idee is dat herhaling je geloof versterkt. Moderne psychologie kent vergelijkbare technieken, bijvoorbeeld positieve zelfspraak. Maar het effect is beperkt en je moet er ook iets mee doen. Wie zichzelf alleen bemoedigt zonder te handelen, komt niet ver. Gebruik het als steun, niet als vervanger van actie.",
+      "kernzin": "Positieve zelfspraak kan helpen, maar vervangt geen actie.",
+      "voorbeelden": [
+        "Je zegt voor een gesprek tegen jezelf: ik ben voorbereid.",
+        "Je herhaalt: ik kan dit leren, en je oefent.",
+        "Je schrijft een bemoedigend zinnetje op je bureau.",
+        "Je past je innerlijke stem aan na een mislukking."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -99,10 +115,14 @@
     {
       "id": "think-and-grow-rich-05",
       "kop": "Gespecialiseerde kennis",
-      "kernzin": "Algemene kennis volstaat niet; je moet kennis gericht inzetten.",
-      "uitleg": "Hill zegt dat kennis pas waarde krijgt als je ze toepast op een doel. Zoek dus de kennis die je plan nodig heeft.",
-      "voorbeeld": "Je volgt een cursus boekhouden voor je eigen zaak.",
-      "onthoud": "Leer wat je doel nodig heeft.",
+      "uitleg": "Algemene kennis is volgens Hill niet genoeg. Wat telt, is gerichte kennis die je op een doel toepast. Je mag dat zelf opbouwen of bij anderen halen. Hij vergelijkt dit met een bibliotheek: de kennis ligt er, het gaat erom hoe je ze gebruikt. Een verpleegkundige moet bijvoorbeeld ander weten dan een architect. Zoek dus de kennis die jouw plan echt nodig heeft. En blijf bijleren.",
+      "kernzin": "Leer wat je doel nodig heeft en pas het toe.",
+      "voorbeelden": [
+        "Je volgt een cursus boekhouden voor je eigen zaak.",
+        "Je leert programmeren omdat je een app wil bouwen.",
+        "Je vraagt een expert om advies over subsidies.",
+        "Je leest vakliteratuur voor je volgende project."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -119,53 +139,65 @@
     },
     {
       "id": "think-and-grow-rich-06",
-      "kop": "De mastermindgroep",
-      "kernzin": "Samenwerken met gelijkgestemde mensen versterkt je resultaat.",
-      "uitleg": "Hill noemt dit de mastermind: een groep die samen aan een doel werkt. Die aanpak wordt nog veel gebruikt.",
-      "voorbeeld": "Je bespreekt je plannen elke maand met twee collega's.",
-      "onthoud": "Zoek sparringpartners.",
+      "kop": "Verbeelding",
+      "uitleg": "Hill ziet verbeelding als de werkplaats waar ideeën ontstaan. Hij onderscheidt het hervormen van bestaande ideeën en het bedenken van iets nieuws. Veel plannen beginnen als een gedachte of schets. Probeer daarom regelmatig ideeën te verzamelen. Combineer dingen die je al kent op een nieuwe manier. Schrijf ze op voor je ze vergeet. Daarna test je ze in de praktijk.",
+      "kernzin": "Ideeën ontstaan door bestaande dingen op een nieuwe manier te combineren.",
+      "voorbeelden": [
+        "Je combineert twee producten tot één nieuwe dienst.",
+        "Je schrijft elke dag drie ideeën op.",
+        "Je past een oplossing uit een andere sector toe.",
+        "Je tekent een eerste schets van je plan."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is een mastermindgroep?",
+          "vraag": "Wat is verbeelding bij Hill?",
           "opties": [
-            "Een geheim genootschap.",
-            "Een verplichte cursus.",
-            "Mensen die elkaar helpen hun doelen te bereiken."
+            "Een manier om te ontsnappen.",
+            "Een gevaarlijke gewoonte.",
+            "De plek waar ideeën ontstaan."
           ],
           "juist": 2,
-          "feedback": "Samen kom je verder."
+          "feedback": "Je combineert en test ideeën."
         }
       ]
     },
     {
       "id": "think-and-grow-rich-07",
-      "kop": "Doorzettingsvermogen",
-      "kernzin": "Wie opgeeft bij tegenslag, bereikt zelden zijn doel.",
-      "uitleg": "Hill bespreekt mensen die vlak voor succes stopten. Hij raadt aan vol te houden en je plan aan te passen.",
-      "voorbeeld": "Je past je plan aan na een mislukking.",
-      "onthoud": "Houd vol, pas aan.",
+      "kop": "Een georganiseerd plan",
+      "uitleg": "Een doel zonder plan is gokken. Hill vraagt om een concreet plan, in kleine stappen. Hij raadt aan het te bespreken met mensen die iets weten van het onderwerp. Verwacht niet dat je eerste plan perfect is. Pas het aan als het niet werkt. Wie opgeeft na een mislukt plan, mist de kans om te leren. Een nieuw plan is dan de logische volgende stap.",
+      "kernzin": "Maak een plan, test het en pas het aan.",
+      "voorbeelden": [
+        "Je legt je werkweek vast in blokken.",
+        "Je test een kleine versie van je product.",
+        "Je past je marketing aan na weinig reacties.",
+        "Je bespreekt je plan met een ervaren ondernemer."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doe je bij tegenslag?",
+          "vraag": "Wat doe je als je plan niet werkt?",
           "opties": [
-            "Doorzetten en je plan bijsturen.",
-            "Meteen stoppen.",
-            "Een ander de schuld geven."
+            "Je past het aan en probeert opnieuw.",
+            "Je geeft op.",
+            "Je geeft anderen de schuld."
           ],
           "juist": 0,
-          "feedback": "Volharding is een kernwaarde."
+          "feedback": "Een plan is een startpunt."
         }
       ]
     },
     {
       "id": "think-and-grow-rich-08",
       "kop": "Beslis snel, verander langzaam",
-      "kernzin": "Mensen die snel beslissen en vasthouden aan hun besluit, boeken meer.",
-      "uitleg": "Volgens Hill stellen mensen zonder succes beslissingen uit. Het is een stelling, geen bewezen regel.",
-      "voorbeeld": "Je kiest en je werkt het plan uit.",
-      "onthoud": "Durf te kiezen.",
+      "uitleg": "Hill zegt dat mensen die niet slagen, trager beslissen en sneller van mening veranderen. Wie snel beslist en vasthoudt aan zijn keuze, komt verder. Dit is een stelling, geen bewezen regel. Er zit wel een kern van waarheid in: eindeloos twijfelen kost tijd. Beslis na het verzamelen van feiten. Blijf bij je besluit tenzij er een goede reden is om te veranderen. Zo bouw je vertrouwen.",
+      "kernzin": "Twijfel niet eindeloos; kies en ga aan de slag.",
+      "voorbeelden": [
+        "Je kiest binnen een week een opleiding.",
+        "Je bestelt het materiaal na het vergelijken van drie offertes.",
+        "Je houdt je planning aan zonder elke dag te wijzigen.",
+        "Je past je pas aan wanneer nieuwe feiten dat nodig maken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -176,38 +208,121 @@
             "Wacht tot anderen kiezen."
           ],
           "juist": 1,
-          "feedback": "Besluitvaardigheid is bij hem een eigenschap van succes."
+          "feedback": "Besluitvaardigheid is een eigenschap van succes."
         }
       ]
     },
     {
       "id": "think-and-grow-rich-09",
-      "kop": "Zet je plan om in actie",
-      "kernzin": "Een plan zonder uitvoering is waardeloos.",
-      "uitleg": "Hill vraagt om met wat je hebt te beginnen, ook al is het plan niet perfect. Bijsturen kan later.",
-      "voorbeeld": "Je stuurt vandaag die eerste offerte.",
-      "onthoud": "Begin nu.",
+      "kop": "Doorzettingsvermogen",
+      "uitleg": "Hill vertelt het verhaal van R.U. Darby, die goud zocht. Hij vond een ader, maar na een tijd verdween ze. Darby gaf op en verkocht zijn machine. De nieuwe eigenaar boeide een expert en groef een meter verder opnieuw goud op. De les: stop niet vlak voor de doorbraak. Houd vol en laat je niet te snel ontmoedigen. Pas wel je aanpak aan als het nodig is.",
+      "kernzin": "Wie te vroeg opgeeft, mist soms de doorbraak.",
+      "voorbeelden": [
+        "Je blijft solliciteren na tien afwijzingen.",
+        "Je oefent een instrument door ondanks fouten.",
+        "Je werkt aan je zaak, ook als de eerste maanden traag zijn.",
+        "Je zoekt een expert als je vastloopt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat vraagt Hill na het plannen?",
+          "vraag": "Wat is de les van het verhaal van Darby?",
           "opties": [
-            "Nog een jaar wachten.",
-            "Het plan geheim houden.",
-            "Meteen beginnen."
+            "Geef snel op.",
+            "Verkoop alles zodra het mis gaat.",
+            "Houd vol en stop niet vlak voor de doorbraak."
           ],
           "juist": 2,
-          "feedback": "Handelen is de bedoeling."
+          "feedback": "Volharding is een kernwaarde."
         }
       ]
     },
     {
       "id": "think-and-grow-rich-10",
+      "kop": "De mastermindgroep",
+      "uitleg": "Hill noemt het samenwerken van gelijkgestemde mensen de 'mastermind'. Zo'n groep komt regelmatig samen om elkaar te helpen en te prikkelen. Je gebruikt zo de kennis en ervaring van anderen. Veel ondernemers werken nog steeds zo. Belangrijk zijn vertrouwen, een gedeeld doel en eerlijke feedback. Kies mensen die iets toevoegen. Zo kom je verder dan alleen.",
+      "kernzin": "Samen met gelijkgestemden kom je verder dan alleen.",
+      "voorbeelden": [
+        "Je bespreekt je plannen elke maand met twee collega's.",
+        "Je zit in een groep ondernemers die elkaar feedback geeft.",
+        "Je zoekt een mentor.",
+        "Je organiseert een peer-overleg op je werk."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een mastermindgroep?",
+          "opties": [
+            "Mensen die elkaar helpen hun doelen te bereiken.",
+            "Een geheim genootschap.",
+            "Een verplichte cursus."
+          ],
+          "juist": 0,
+          "feedback": "Samen kom je verder."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-11",
+      "kop": "De zes spoken van angst",
+      "uitleg": "Hill beschrijft zes angsten die ons tegenhouden. Het zijn armoede, kritiek, ziekte, verlies van liefde, ouderdom en dood. Angst werkt volgens hem als een rem op elk plan. Je herkent ze aan twijfel, uitstel en excuses. Hij raadt aan ze bij naam te noemen en bewust te doorbreken. Dat is geen therapie, maar een bruikbare oefening. Wie zijn angst kent, kan er iets mee doen.",
+      "kernzin": "Benoem je angsten; dan verliezen ze deel van hun macht.",
+      "voorbeelden": [
+        "Je merkt dat je een voorstel niet indient uit angst voor kritiek.",
+        "Je schrijft op waarvoor je het meest bang bent.",
+        "Je bespreekt je angst voor geldzorgen met een vriend.",
+        "Je zet toch een stap, ook al ben je bang."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat raadt Hill aan bij angst?",
+          "opties": [
+            "Ze negeren.",
+            "Je angsten herkennen en bewust doorbreken.",
+            "Ze versterken."
+          ],
+          "juist": 1,
+          "feedback": "Benoemen helpt."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-12",
+      "kop": "Het onderbewustzijn",
+      "uitleg": "Hill zegt dat je onderbewuste geest invloed heeft op je gedrag. Gedachten die je vaak herhaalt, worden gewoontes. Hij raadt aan je dagelijks met je doel bezig te houden. Wetenschappelijk is veel van zijn uitleg niet bewezen. Wel weten we dat gewoontes en vaste zinnen ons gedrag sturen. Gebruik dit als praktisch idee: herhaling vormt gewoontes. Kies bewust wat je herhaalt.",
+      "kernzin": "Herhaling vormt gewoontes; kies bewust wat je herhaalt.",
+      "voorbeelden": [
+        "Je start elke dag met dezelfde korte planning.",
+        "Je leest dagelijks een bladzijde over je doel.",
+        "Je zegt elke dag dezelfde ondersteunende zin.",
+        "Je bouwt een vaste routine om te sparen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom raadt Hill dagelijkse herhaling aan?",
+          "opties": [
+            "Het maakt je rijk zonder moeite.",
+            "Het is wettelijk verplicht.",
+            "Het vormt gewoontes en houdt je doel scherp."
+          ],
+          "juist": 2,
+          "feedback": "Herhaling stuurt gedrag."
+        }
+      ]
+    },
+    {
+      "id": "think-and-grow-rich-13",
       "kop": "Lees het boek kritisch",
-      "kernzin": "Veel claims zijn niet onderbouwd; neem wat bruikbaar is.",
-      "uitleg": "Er zijn weinig bewijzen voor Hills bewering dat gedachten rijkdom aantrekken. De nuttige kern: doelen stellen, doorzetten, samenwerken en leren.",
-      "voorbeeld": "Je neemt het advies over doelen en laat de rest.",
-      "onthoud": "Gebruik wat werkt.",
+      "uitleg": "Think and Grow Rich is een klassieker, maar niet alles klopt. Hill beweert dat hij tweehonderd succesvolle mensen interviewde. Er is geen sterk bewijs voor die onderzoeksclaim. Ook is er veel nadruk op rijkdom als ultiem doel. Critici wijzen op overdrijving en overleving: je hoort enkel van wie slaagde. Neem mee wat bruikbaar is: doelen stellen, doorzetten, leren en samenwerken. Laat de rest liggen.",
+      "kernzin": "Neem de bruikbare adviezen mee en blijf kritisch over de grote beloftes.",
+      "voorbeelden": [
+        "Je gebruikt zijn doelstellingsmethode maar geloof niet in rijk worden door denken alleen.",
+        "Je zoekt ook verhalen van wie niet slaagde.",
+        "Je controleert claims bij een tweede bron.",
+        "Je past enkel toe wat in je eigen leven werkt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -223,6 +338,6 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

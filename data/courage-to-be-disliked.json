@@ -15,178 +15,64 @@
     {
       "id": "courage-to-be-disliked-01",
       "kop": "Je verleden bepaalt je niet",
-      "kernzin": "Volgens Adler verklaart je verleden je gedrag niet; je doel doet dat.",
-      "uitleg": "In plaats van te zoeken naar oorzaken in je kindertijd, kijk je naar het doel van je gedrag. Je kiest wat je met je verleden doet.",
-      "voorbeeld": "Je blijft thuis 'door je verlegenheid', terwijl je eigenlijk afwijzing wil vermijden.",
-      "onthoud": "Vraag waarvoor, niet waarom.",
+      "uitleg": "Het boek volgt de psycholoog Alfred Adler. Die zegt dat je gedrag niet het gevolg is van je verleden, maar van het doel dat je nu nastreeft. Dat noemt hij teleologie, denken in doelen. Een jongeman blijft thuis 'omdat hij verlegen is'. Adler vraagt: welk doel dient dat? Misschien wil hij afwijzing vermijden. Dat is geen verwijt, maar een nieuwe kijk. Wie zijn doel ziet, kan een ander doel kiezen.",
+      "kernzin": "Je doel, niet je verleden, stuurt je gedrag.",
+      "voorbeelden": [
+        "Je blijft thuis 'door je verlegenheid', terwijl je afwijzing wil vermijden.",
+        "Je zegt dat je kindertijd je onzeker maakte, en gebruikt dat om niets te proberen.",
+        "Je wordt boos om iemand te laten schrikken, niet door spontane woede.",
+        "Je kiest bewust een nieuw doel, ook al was je verleden moeilijk."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat zegt Adlers visie over het verleden?",
           "opties": [
-            "Het bepaalt je niet; je doel stuurt je gedrag.",
+            "Je doel stuurt je gedrag, niet je verleden.",
             "Het bepaalt alles wat je doet.",
             "Het doet er niet toe."
           ],
           "juist": 0,
-          "feedback": "Het gaat om het doel dat je met je gedrag nastreeft."
+          "feedback": "Vraag waarvoor je iets doet, niet waarom."
         }
       ]
     },
     {
       "id": "courage-to-be-disliked-02",
       "kop": "Alle problemen zijn relatieproblemen",
-      "kernzin": "Volgens Adler komt bijna elke zorg voort uit hoe we met anderen omgaan.",
-      "uitleg": "Zonder andere mensen zouden de meeste zorgen verdwijnen. Daarom is leren omgaan met relaties de kern van geluk.",
-      "voorbeeld": "Je minderwaardigheid ontstaat pas als je jezelf vergelijkt met een collega.",
-      "onthoud": "Zorgen draaien om relaties.",
+      "uitleg": "Adler zegt dat bijna alle zorgen voortkomen uit hoe we met andere mensen omgaan. Stel je voor dat je alleen in het heelal bent: minderwaardigheid, jaloezie en ruzie zouden verdwijnen. Pas door vergelijking met anderen voel je je minder of beter. Daarom is leren omgaan met relaties de kern van geluk. Het boek bekijkt alles vanuit die gedachte. Het gaat dan niet om perfecte relaties, maar om gezonde afstand en respect.",
+      "kernzin": "Bijna elke zorg draait om hoe we met anderen omgaan.",
+      "voorbeelden": [
+        "Je voelt je onzeker pas na een vergelijking met een collega.",
+        "Je piekert over wat je buurman van je denkt.",
+        "Je maakt ruzie over een opmerking die je als kritiek hoorde.",
+        "Je werkstress komt vooral door de verhouding met je baas."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is volgens het boek de bron van de meeste zorgen?",
+          "vraag": "Wat is volgens Adler de bron van de meeste zorgen?",
           "opties": [
             "Geldgebrek.",
-            "Ons contact met andere mensen.",
+            "Onze relaties met andere mensen.",
             "Pech."
           ],
           "juist": 1,
-          "feedback": "Relaties zijn volgens Adler de kern van menselijke problemen."
+          "feedback": "Relaties zijn de kern van menselijke problemen."
         }
       ]
     },
     {
       "id": "courage-to-be-disliked-03",
-      "kop": "Eigen taken en taken van anderen",
-      "kernzin": "Scheid wat van jou is van wat van een ander is.",
-      "uitleg": "Een taak is van jou als de gevolgen vooral bij jou terechtkomen. Je mag anderen helpen, maar je mag hun taken niet overnemen of controleren.",
-      "voorbeeld": "Of je kind studeert, is uiteindelijk zijn taak; jij kan ondersteunen.",
-      "onthoud": "Ieder zijn eigen taak.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Van wie is een taak volgens Adler?",
-          "opties": [
-            "Van wie het het best kan.",
-            "Van de oudste persoon.",
-            "Van degene die de gevolgen draagt."
-          ],
-          "juist": 2,
-          "feedback": "Wie de gevolgen draagt, is verantwoordelijk."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-04",
-      "kop": "Wat anderen van jou denken, is hún taak",
-      "kernzin": "Hoe anderen over jou oordelen, ligt buiten jouw controle.",
-      "uitleg": "Als je altijd probeert aardig gevonden te worden, leef je het leven van een ander. Je kan alleen kiezen wat je zelf doet.",
-      "voorbeeld": "Je zegt je mening ook al zal niet iedereen het ermee eens zijn.",
-      "onthoud": "Jouw oordeel is niet jouw taak.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Waarom moet je je niet laten leiden door het oordeel van anderen?",
-          "opties": [
-            "Omdat je dat niet kan controleren en je anders niet je eigen leven leeft.",
-            "Omdat anderen altijd ongelijk hebben.",
-            "Omdat meningen nooit belangrijk zijn."
-          ],
-          "juist": 0,
-          "feedback": "Je kan alleen sturen wat jij doet."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-05",
-      "kop": "Durf niet geliked te worden",
-      "kernzin": "Vrijheid vraagt dat je het risico neemt dat iemand je niet mag.",
-      "uitleg": "Wie nooit wil botsen, past zich voortdurend aan. Het boek zegt dat vrijheid soms betekent dat iemand je niet mag, en dat dat geen ramp is.",
-      "voorbeeld": "Je weigert vriendelijk een extra klus.",
-      "onthoud": "Vrijheid kost soms sympathie.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat betekent 'de moed om gehaat te worden'?",
-          "opties": [
-            "Je zoekt ruzie.",
-            "Je neemt het risico dat iemand je niet mag om je eigen keuze te maken.",
-            "Je negeert alle kritiek."
-          ],
-          "juist": 1,
-          "feedback": "Je kiest vrijheid boven goedkeuring."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-06",
-      "kop": "Erkenning zoeken maakt afhankelijk",
-      "kernzin": "Prijzen en straffen houden mensen klein; Adler kiest voor aanmoedigen.",
-      "uitleg": "Wie werkt voor een compliment, geeft de touwtjes uit handen. Adler wil een relatie op gelijke hoogte, met respect en dankbaarheid.",
-      "voorbeeld": "Je zegt 'dank je, dat helpt me' in plaats van 'goed gedaan'.",
-      "onthoud": "Moedig aan, praat niet neerbuigend.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat past beter bij Adlers visie?",
-          "opties": [
-            "Belonen en straffen.",
-            "Kritiek afwijzen.",
-            "Aanmoedigen en dankbaarheid tonen."
-          ],
-          "juist": 2,
-          "feedback": "Gelijkwaardigheid is de basis."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-07",
-      "kop": "Voel je verbonden met de gemeenschap",
-      "kernzin": "Je voelt je thuis door bij te dragen, niet door te scoren.",
-      "uitleg": "Gemeenschapsgevoel betekent dat je jezelf ziet als deel van een groter geheel en wil bijdragen. Dat geeft het gevoel dat je er toe doet.",
-      "voorbeeld": "Je helpt een buur zonder iets terug te verwachten.",
-      "onthoud": "Draag bij.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat geeft volgens het boek het gevoel erbij te horen?",
-          "opties": [
-            "Bijdragen aan anderen.",
-            "Meer verdienen.",
-            "Meer erkenning krijgen."
-          ],
-          "juist": 0,
-          "feedback": "Bijdragen is de weg naar verbondenheid."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-08",
-      "kop": "Leef in het hier en nu",
-      "kernzin": "Het leven bestaat uit momenten: leef ze en wacht niet op later.",
-      "uitleg": "Het boek vergelijkt het leven met een dans: je gaat niet naar een einddoel, je danst gewoon. Elk moment is al compleet.",
-      "voorbeeld": "Je geniet van de wandeling in plaats van enkel aan de aankomst te denken.",
-      "onthoud": "Dans in het nu.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Wat is het beeld van het leven in het boek?",
-          "opties": [
-            "Een lange weg naar een einddoel.",
-            "Een reeks momenten, als een dans.",
-            "Een wedstrijd."
-          ],
-          "juist": 1,
-          "feedback": "Het leven zit in het nu."
-        }
-      ]
-    },
-    {
-      "id": "courage-to-be-disliked-09",
-      "kop": "Minderwaardigheid is geen vloek",
-      "kernzin": "Een minderwaardigheidsgevoel kan je ook motiveren om te groeien.",
-      "uitleg": "Het gevoel dat je iets mist, is normaal. Het wordt een probleem als je jezelf vergelijkt met anderen in plaats van met je ideaal.",
-      "voorbeeld": "Je vergelijkt je met jezelf van vorig jaar, niet met een collega.",
-      "onthoud": "Vergelijk met je ideaal.",
+      "kop": "Minderwaardigheid is niet erg",
+      "uitleg": "Het gevoel dat je iets mist, is normaal en menselijk. Adler ziet het zelfs als een drijfveer om te groeien. Het wordt een probleem als je jezelf blijft vergelijken met anderen. Dan ontstaat het gevoel dat je altijd tekortschiet. Vergelijk jezelf liever met jouw ideaal, of met jezelf van vroeger. Je hoeft niet beter te zijn dan een ander, enkel beter dan gisteren. Zo verandert minderwaardigheid in beweging.",
+      "kernzin": "Vergelijk jezelf met je ideaal, niet met anderen.",
+      "voorbeelden": [
+        "Je kijkt hoeveel je vooruitging sinds vorig jaar.",
+        "Je leert gitaar en meet je niveau aan je eigen doel.",
+        "Je stopt met naar de carrière van collega's te kijken.",
+        "Je ziet je gevoel van tekort als startpunt om iets te leren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -202,27 +88,281 @@
       ]
     },
     {
+      "id": "courage-to-be-disliked-04",
+      "kop": "Eigen taken en taken van anderen",
+      "uitleg": "Dit is een kernidee: scheid je taken van de taken van anderen. Een taak is van jou als de gevolgen vooral bij jou terechtkomen. Of je kind studeert, is uiteindelijk zijn taak. Jij mag steunen, maar niet dwingen. Als je dit niet scheidt, ontstaan er veel conflicten. Je grijpt in waar je niet hoort, of je laat je sturen door anderen. De vraag is altijd: van wie is deze taak?",
+      "kernzin": "Ieder zijn eigen taak: wie de gevolgen draagt, is verantwoordelijk.",
+      "voorbeelden": [
+        "Of je zoon zijn huiswerk maakt, is zijn taak; jij kan ondersteunen.",
+        "Hoe je collega over jouw voorstel denkt, is zijn taak.",
+        "Je kiest zelf je studie, ook al vinden je ouders dat niet nodig.",
+        "Je helpt een vriend, maar jij lost zijn probleem niet in zijn plaats op."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Van wie is een taak volgens Adler?",
+          "opties": [
+            "Van degene die de gevolgen draagt.",
+            "Van wie het het best kan.",
+            "Van de oudste persoon."
+          ],
+          "juist": 0,
+          "feedback": "Zo vermijd je het inmengen in andermans leven."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-05",
+      "kop": "Wat anderen van jou denken, is hún taak",
+      "uitleg": "Hoe anderen over jou oordelen, ligt buiten jouw controle. Dat is hun taak, niet de jouwe. Wie altijd probeert aardig gevonden te worden, leeft eigenlijk het leven van iemand anders. Je kan alleen sturen wat jij doet, niet wat de ander ervan vindt. Dat voelt eerst koud, maar het geeft vrijheid. Je hoeft niet meer te raden wat iedereen wil. Je kiest wat bij jou past, en laat de reactie bij de ander.",
+      "kernzin": "Je kan niet sturen wat anderen over jou denken.",
+      "voorbeelden": [
+        "Je zegt je mening, ook al zal niet iedereen het ermee eens zijn.",
+        "Je draagt wat je mooi vindt, niet wat anderen goedkeuren.",
+        "Je kiest een opleiding die bij jou past, ondanks reacties van familie.",
+        "Je plaatst je werk online zonder je zorgen te maken over elke reactie."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom laat je je niet leiden door het oordeel van anderen?",
+          "opties": [
+            "Omdat anderen altijd ongelijk hebben.",
+            "Omdat je dat niet kan controleren en anders niet je eigen leven leeft.",
+            "Omdat meningen nooit belangrijk zijn."
+          ],
+          "juist": 1,
+          "feedback": "Je kan alleen sturen wat jij doet."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-06",
+      "kop": "Durf niet geliked te worden",
+      "uitleg": "De titel van het boek wijst op dit idee. Vrijheid vraagt dat je het risico neemt dat iemand je niet mag. Wie nooit wil botsen, past zich voortdurend aan. Dat voelt veilig, maar kost je jezelf. Adler zegt dat het niet erg is als iemand je afwijst, het hoort bij een eigen leven. Het is geen vrijbrief om onaardig te zijn. Het gaat erom eerlijk te zijn, ook als het niet iedereen bevalt.",
+      "kernzin": "Vrijheid kost soms sympathie, en dat is aanvaardbaar.",
+      "voorbeelden": [
+        "Je weigert vriendelijk een extra klus.",
+        "Je zegt dat je een ander plan hebt dan de groep.",
+        "Je geeft eerlijke feedback aan een vriend.",
+        "Je laat een uitnodiging voorbijgaan zonder uitleg te geven."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'de moed om gehaat te worden'?",
+          "opties": [
+            "Je zoekt ruzie.",
+            "Je negeert alle kritiek.",
+            "Je neemt het risico dat iemand je niet mag om je eigen keuze te maken."
+          ],
+          "juist": 2,
+          "feedback": "Je kiest vrijheid boven goedkeuring."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-07",
+      "kop": "Erkenning zoeken maakt afhankelijk",
+      "uitleg": "Veel mensen willen vooral gewaardeerd worden. Adler waarschuwt: wie leeft voor erkenning, laat anderen over zijn leven beslissen. Zelfs een compliment kan zo'n sturing zijn, omdat het gedrag beloont. Daarom ziet Adler lof niet als goede opvoeding. Hij pleit voor aanmoediging op gelijke hoogte, met dankbaarheid en respect. Zeg liever 'dank je, dat helpt me' dan 'goed gedaan'. Zo behandel je de ander als gelijke.",
+      "kernzin": "Moedig aan op gelijke hoogte, in plaats van te prijzen en te straffen.",
+      "voorbeelden": [
+        "Je zegt 'dank je, dat helpt me' in plaats van 'goed gedaan'.",
+        "Je laat je kind kiezen zonder beloning of straf.",
+        "Je werkt voor het resultaat, niet voor applaus.",
+        "Je vraagt je af of je iets doet om een ander te plezieren."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat past beter bij Adlers visie?",
+          "opties": [
+            "Aanmoedigen en dankbaarheid tonen.",
+            "Belonen en straffen.",
+            "Kritiek afwijzen."
+          ],
+          "juist": 0,
+          "feedback": "Gelijkwaardigheid is de basis."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-08",
+      "kop": "Gelijkwaardige relaties",
+      "uitleg": "Adler vindt dat alle mensen gelijkwaardig zijn, ook al verschillen ze in kennis of ervaring. Gelijkwaardig betekent niet gelijk, maar even waardevol. Hij verwerpt een hiërarchie waarin de ene mens boven de andere staat. Daarom is lof van boven naar beneden problematisch. Ook kritiek kan op gelijke voet gebeuren, met respect. Wie zo omgaat met anderen, creëert betere relaties. Dat geldt thuis, op school en op het werk.",
+      "kernzin": "Gelijkwaardig zijn betekent even waardevol, niet gelijk.",
+      "voorbeelden": [
+        "Je praat met je kind zoals je met een volwassene zou praten.",
+        "Je baas en jij bespreken problemen op gelijke voet.",
+        "Je belt een jongere collega niet 'jongen' maar bij zijn naam.",
+        "Je vraagt een leerling om een mening en luistert echt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent gelijkwaardigheid volgens Adler?",
+          "opties": [
+            "Alle mensen zijn hetzelfde.",
+            "Mensen zijn even waardevol, ook al verschillen ze.",
+            "Alleen volwassenen tellen mee."
+          ],
+          "juist": 1,
+          "feedback": "Hiërarchie schaadt relaties."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-09",
+      "kop": "Voel je verbonden met de gemeenschap",
+      "uitleg": "Gemeenschapsgevoel is een kernbegrip bij Adler. Het betekent dat je jezelf ziet als deel van een groter geheel en wil bijdragen. Niet omdat je iets terug verwacht, maar omdat het zinvol is. Dat gevoel geeft het idee dat je er toe doet. Wie vooral aan zichzelf denkt, voelt zich sneller onzeker. Bijdragen kan klein zijn: een buur helpen of luisteren. Zo vind je je plaats tussen mensen.",
+      "kernzin": "Je voelt je thuis door bij te dragen, niet door te scoren.",
+      "voorbeelden": [
+        "Je helpt een buur met boodschappen zonder iets terug te verwachten.",
+        "Je geeft vrijwillig les aan een kind in de buurt.",
+        "Je luistert aandachtig naar een collega met een zorg.",
+        "Je ruimt zwerfvuil op in je straat."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat geeft volgens het boek het gevoel erbij te horen?",
+          "opties": [
+            "Meer verdienen.",
+            "Meer erkenning krijgen.",
+            "Bijdragen aan anderen."
+          ],
+          "juist": 2,
+          "feedback": "Bijdragen is de weg naar verbondenheid."
+        }
+      ]
+    },
+    {
       "id": "courage-to-be-disliked-10",
+      "kop": "Leef in het hier en nu",
+      "uitleg": "Het boek vergelijkt het leven met een dans. Je danst niet om ergens aan te komen, je danst gewoon. Veel mensen leven alsof het echte leven pas begint na een einddoel. Adler zegt: elk moment is al compleet. Wie alleen leeft voor later, mist wat nu gebeurt. Natuurlijk maak je plannen, maar je geniet ook van de weg. Het gaat om volledig aanwezig zijn in wat je nu doet.",
+      "kernzin": "Het leven zit in het nu, niet enkel in het einddoel.",
+      "voorbeelden": [
+        "Je geniet van de wandeling in plaats van enkel aan de aankomst te denken.",
+        "Je studeert met aandacht, niet enkel voor het diploma.",
+        "Je kookt voor het plezier van het koken.",
+        "Je speelt met je kinderen zonder aan je mailbox te denken."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het beeld van het leven in het boek?",
+          "opties": [
+            "Een reeks momenten, als een dans.",
+            "Een lange weg naar een einddoel.",
+            "Een wedstrijd."
+          ],
+          "juist": 0,
+          "feedback": "Elk moment is al compleet."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-11",
+      "kop": "Het leven heeft geen vaste betekenis",
+      "uitleg": "Adler zegt dat het leven op zich geen vooraf bepaalde betekenis heeft. Jij geeft het zelf een betekenis. Dat kan beangstigend klinken, maar het geeft ook vrijheid. Je bent niet vastgelegd door je rol of omstandigheden. Je kiest wat voor jou belangrijk is. Dat vraagt moed, want je kan niemand de schuld geven. Wel kan je elke dag opnieuw beginnen.",
+      "kernzin": "Je geeft zelf betekenis aan je leven.",
+      "voorbeelden": [
+        "Je kiest een job omdat hij zinvol voelt, niet omdat het verwacht wordt.",
+        "Je besluit na een tegenslag je leven anders in te richten.",
+        "Je kiest een hobby omdat het jou deugd doet.",
+        "Je beslist wat succes voor jou betekent."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie geeft volgens Adler betekenis aan je leven?",
+          "opties": [
+            "Je ouders.",
+            "Jijzelf.",
+            "Het lot."
+          ],
+          "juist": 1,
+          "feedback": "Je kiest zelf wat belangrijk is."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-12",
       "kop": "Geluk is een keuze",
+      "uitleg": "De slotboodschap is dat je vandaag kan beginnen. Veranderen is geen kwestie van talent of tijd, maar van beslissing. Je kiest hoe je naar jezelf en anderen kijkt. Wie wil veranderen, moet bereid zijn zijn gewoonten los te laten, ook al voelen ze veilig. Dat vraagt moed, en daarom heet het boek zo. Het is nooit te laat om een andere stijl van leven te kiezen. Zelfs vandaag kan je anders handelen.",
       "kernzin": "Wie anders wil leven, kan vandaag beginnen.",
-      "uitleg": "Het boek zegt dat het niet aan het verleden of aan anderen ligt: je kiest je levensstijl. Veranderen vraagt moed, maar kan altijd.",
-      "voorbeeld": "Je besluit vandaag eindelijk eens te spreken in plaats van te zwijgen.",
-      "onthoud": "Je kan vandaag kiezen.",
+      "voorbeelden": [
+        "Je zegt vandaag eindelijk wat je denkt in plaats van te zwijgen.",
+        "Je begint een gewoonte die je al lang wou starten.",
+        "Je stopt met je te vergelijken met een collega.",
+        "Je legt een oude ruzie vandaag nog bij."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is de boodschap van het boek over geluk?",
           "opties": [
-            "Je kan het zelf kiezen door anders te handelen.",
             "Het is toeval.",
-            "Het hangt van je verleden af."
+            "Het hangt af van je verleden.",
+            "Je kan het zelf kiezen door anders te handelen."
+          ],
+          "juist": 2,
+          "feedback": "Geluk vraagt vooral moed."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-13",
+      "kop": "Het boek is een gesprek",
+      "uitleg": "Het boek is geschreven als een dialoog tussen een filosoof en een jongeman. De jongeman is sceptisch en stelt scherpe vragen. Daardoor leer je de ideeën stap voor stap, met tegenargumenten. Je hoeft het niet met alles eens te zijn. Veel lezers vinden de ideeën radicaal, bijvoorbeeld dat het verleden niet telt. Lees het als uitnodiging om na te denken. Neem mee wat nuttig voelt.",
+      "kernzin": "Lees de ideeën als uitnodiging om na te denken, niet als dogma.",
+      "voorbeelden": [
+        "Je bent het niet eens met Adlers stelling over trauma en denkt er verder over na.",
+        "Je past het idee van gescheiden taken toe op je werk.",
+        "Je bespreekt een hoofdstuk met een vriend.",
+        "Je schrijft op welke ideeën je wel en niet overtuigen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe lees je het boek best?",
+          "opties": [
+            "Kritisch en met ruimte om te twijfelen.",
+            "Als onbetwistbare waarheid.",
+            "Alleen de samenvatting."
           ],
           "juist": 0,
-          "feedback": "Geluk vraagt vooral moed."
+          "feedback": "Een dialoog nodigt uit om mee te denken."
+        }
+      ]
+    },
+    {
+      "id": "courage-to-be-disliked-14",
+      "kop": "Pas het toe in kleine stappen",
+      "uitleg": "Grote inzichten veranderen niets als je ze niet toepast. Begin klein, bijvoorbeeld met één situatie per week. Kijk of je een taak van een ander overneemt of je laat sturen door goedkeuring. Merk op wanneer je zeker iets vermijdt. Experimenteer met een andere reactie en kijk wat er gebeurt. Het boek geeft geen stappenplan, maar uitnodigingen. Jouw oefening maakt ze concreet.",
+      "kernzin": "Oefen de ideeën in kleine, concrete situaties.",
+      "voorbeelden": [
+        "Je kiest één gesprek per week waarin je jouw taak en de taak van de ander uit elkaar houdt.",
+        "Je zegt vandaag één keer nee zonder uitgebreid uit te leggen.",
+        "Je geeft een compliment als dankbaarheid, niet als beoordeling.",
+        "Je noteert 's avonds waar je je afhankelijk voelde van goedkeuring."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe werk je het best met deze ideeën?",
+          "opties": [
+            "Door ze alleen te onthouden.",
+            "Door ze klein en concreet toe te passen.",
+            "Door ze direct allemaal toe te passen."
+          ],
+          "juist": 1,
+          "feedback": "Toepassen maakt de ideeën echt."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

@@ -15,17 +15,21 @@
     {
       "id": "emotional-intelligence-01",
       "kop": "Emoties sturen onze beslissingen",
-      "kernzin": "Gevoel en verstand werken samen.",
-      "uitleg": "Goleman legt uit hoe de amygdala snel op gevoelens reageert. Daardoor beslissen we vaak voor we bewust nadenken.",
-      "voorbeeld": "Je reageert boos op een bericht voor je erover nadenkt.",
-      "onthoud": "Gevoel gaat vaak vooraf.",
+      "uitleg": "Daniel Goleman, psycholoog en wetenschapsjournalist, wil dat we emoties serieus nemen. Ons gevoel en verstand werken samen. Hij legt uit dat de amygdala, een deel van het brein, razendsnel reageert op emotionele prikkels. Daardoor reageren we soms voor we goed nadenken. Dat kan nuttig zijn bij gevaar. Het kan ook leiden tot reacties waar we later spijt van hebben. Inzicht in dit mechanisme is de eerste stap.",
+      "kernzin": "Gevoel gaat vaak vooraf aan denken.",
+      "voorbeelden": [
+        "Je reageert boos op een bericht voor je erover nadenkt.",
+        "Je schrikt van een schaduw en je lichaam spant zich.",
+        "Je stuurt een impulsieve mail.",
+        "Je merkt hoe snel je emotie opkomt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat doet de amygdala?",
           "opties": [
-            "Ze reageert snel op emoties.",
-            "Ze plant lange termijn.",
+            "Ze reageert snel op emotionele prikkels.",
+            "Ze plant op lange termijn.",
             "Ze bewaart cijfers."
           ],
           "juist": 0,
@@ -36,10 +40,14 @@
     {
       "id": "emotional-intelligence-02",
       "kop": "Emotionele hijack",
-      "kernzin": "Soms nemen emoties het over en handelen we spijtig.",
-      "uitleg": "Bij een bedreiging schakelt je brein over op snel reageren. Herken je het moment, dan kan je even stoppen.",
-      "voorbeeld": "Je telt tot tien voor je antwoordt.",
-      "onthoud": "Pauzeer voor je reageert.",
+      "uitleg": "Soms nemen emoties het over. Goleman noemt dit een emotionele hijack. Je amygdala schakelt het denkende deel tijdelijk uit. Je zegt of doet dingen die je later betreurt. Het gebeurt vaak bij een bedreiging voor je zelfbeeld of relatie. Herken je de signalen, dan kan je even stoppen. Een pauze geeft je denken weer ruimte.",
+      "kernzin": "Wie zijn emotionele kaping herkent, kan een pauze nemen.",
+      "voorbeelden": [
+        "Je telt tot tien voor je antwoordt.",
+        "Je loopt even weg uit een ruzie.",
+        "Je ademt diep in voor je reageert.",
+        "Je zegt: ik kom hierop terug."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -57,10 +65,14 @@
     {
       "id": "emotional-intelligence-03",
       "kop": "Zelfbewustzijn",
-      "kernzin": "Je emoties kunnen benoemen is de basis.",
-      "uitleg": "Wie zijn gevoel herkent, kan er beter mee omgaan. Zonder besef blijf je erdoor gestuurd.",
-      "voorbeeld": "Je zegt: ik ben gespannen.",
-      "onthoud": "Benoem je gevoel.",
+      "uitleg": "Emotioneel zelfbewustzijn betekent dat je weet wat je voelt, op het moment dat je het voelt. Goleman noemt het de basis van emotionele intelligentie. Wie zijn gevoelens kan benoemen, kan er beter mee omgaan. Wie ze negeert, wordt er onbewust door gestuurd. Het gaat niet om analyseren, maar om opmerken. Zeg bijvoorbeeld: ik voel me gespannen. Dat creëert een kleine afstand.",
+      "kernzin": "Je gevoel benoemen geeft grip.",
+      "voorbeelden": [
+        "Je zegt: ik ben gespannen.",
+        "Je merkt dat je boos wordt tijdens een gesprek.",
+        "Je herkent dat je vooral moe bent, niet geïrriteerd.",
+        "Je schrijft op hoe je je voelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,10 +90,14 @@
     {
       "id": "emotional-intelligence-04",
       "kop": "Zelfregulatie",
-      "kernzin": "Je kan leren je emoties te sturen, niet te onderdrukken.",
-      "uitleg": "Bijvoorbeeld door ademhalen, afstand nemen of anders interpreteren. Doel is geen gevoelloosheid maar evenwicht.",
-      "voorbeeld": "Je gaat even wandelen na een ruzie.",
-      "onthoud": "Stuur, onderdruk niet.",
+      "uitleg": "Zelfregulatie betekent dat je je emoties beheert zodat ze je niet in de weg zitten. Het betekent niet dat je ze onderdrukt. Je kan bijvoorbeeld wandelen, ademhalen of iets anders gaan doen. Goleman zegt dat je je stemming kan sturen door anders te denken over wat gebeurt. Het doel is evenwicht: gevoelens voelen zonder erdoor meegesleept te worden. Dat vraagt oefening. Het loont in werk en relaties.",
+      "kernzin": "Beheer je gevoelens zonder ze te onderdrukken.",
+      "voorbeelden": [
+        "Je gaat even wandelen na een ruzie.",
+        "Je herformuleert: hij is gestrest, niet vijandig.",
+        "Je ademt rustig voor een presentatie.",
+        "Je spreekt af dat je pas antwoordt na een nacht slapen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,19 +114,23 @@
     },
     {
       "id": "emotional-intelligence-05",
-      "kop": "Motivatie en uitstel van beloning",
-      "kernzin": "Wie een beloning kan uitstellen, haalt vaak meer bereik.",
-      "uitleg": "Goleman verwijst naar het marshmallowexperiment. Latere studies nuanceren de uitkomst, maar het idee van zelfdiscipline blijft nuttig.",
-      "voorbeeld": "Je spaart voor iets groters.",
-      "onthoud": "Wacht voor meer.",
+      "kop": "De marshmallowtest",
+      "uitleg": "Goleman verwijst naar de marshmallowtest van Walter Mischel. Kinderen krijgen één marshmallow en een belofte op twee als ze even wachten. Kinderen die konden wachten, deden het later gemiddeld beter op school. Latere studies nuanceren dit: gezin en omgeving spelen ook mee. Toch blijft het idee bruikbaar. Het kunnen uitstellen van beloning helpt bij doelen. Je kan het oefenen.",
+      "kernzin": "Kunnen wachten op een grotere beloning is een nuttige vaardigheid.",
+      "voorbeelden": [
+        "Je spaart voor een grote aankoop in plaats van meteen kleine dingen te kopen.",
+        "Je werkt eerst, en kijkt daarna je serie.",
+        "Je kiest studeren boven uitgaan voor een belangrijk examen.",
+        "Je plant een beloning na een afgemaakt project."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat testte het marshmallowexperiment?",
           "opties": [
-            "Hoeveel kinderen snoep eten.",
+            "Hoeveel snoep ze eten.",
             "Of kinderen een beloning konden uitstellen.",
-            "Hoe snel kinderen lezen."
+            "Hoe snel ze lezen."
           ],
           "juist": 1,
           "feedback": "Uitstel is een vorm van zelfcontrole."
@@ -119,11 +139,90 @@
     },
     {
       "id": "emotional-intelligence-06",
+      "kop": "Boosheid kalmeren",
+      "uitleg": "Goleman beschrijft hoe woede aangroeit. Je kan haar niet wegvegen door te schreeuwen. Zijn onderzoek wijst erop dat uitbarstingen vaak de woede versterken. Beter is een afkoelperiode. Zoek afleiding of beweeg. Herbekijk wat gebeurde en kijk of je het anders kan zien. Dan neemt de intensiteit af. Daarna kan je rustig reageren.",
+      "kernzin": "Laat een emotie eerst zakken en herbekijk dan de situatie.",
+      "voorbeelden": [
+        "Je gaat even naar buiten na een conflict.",
+        "Je schrijft op wat je boos maakte.",
+        "Je vraagt je af of de ander het zo bedoelde.",
+        "Je antwoordt pas nadat je gekalmeerd bent."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt bij woede?",
+          "opties": [
+            "Schreeuwen.",
+            "Opkroppen.",
+            "Een afkoelperiode en herbekijken."
+          ],
+          "juist": 2,
+          "feedback": "Rust vermindert de intensiteit."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-07",
+      "kop": "Piekeren en optimisme",
+      "uitleg": "Goleman bespreekt hoe piekeren je vasthoudt. Je blijft in je hoofd malen zonder oplossing. Hij raadt aan het te onderbreken met afleiding of een plan. Hij vermeldt ook het belang van optimisme en hoop, onder anderen bij onderzoekers als Seligman en Snyder. Optimisten zien tegenslag als tijdelijk en aanpakbaar. Dat helpt hen volhouden. Het is een houding die je kan oefenen.",
+      "kernzin": "Een hoopvolle kijk helpt bij tegenslag.",
+      "voorbeelden": [
+        "Je zegt: dit is tijdelijk en ik kan er iets aan doen.",
+        "Je onderbreekt piekeren met een korte wandeling.",
+        "Je maakt een plan na een tegenslag.",
+        "Je zoekt wat je wel in de hand hebt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe zien optimisten tegenslag?",
+          "opties": [
+            "Als tijdelijk en aanpakbaar.",
+            "Als permanent.",
+            "Als hun schuld."
+          ],
+          "juist": 0,
+          "feedback": "Het is een leerbare houding."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-08",
+      "kop": "Motivatie en flow",
+      "uitleg": "Goleman beschrijft flow: een toestand van volledige betrokkenheid in een taak. Je voelt je gefocust en je tijd lijkt te vliegen. Flow ontstaat vaak als je taak net uitdagend genoeg is voor je vaardigheden. Het is een gezonde manier om emoties in dienst te zetten van prestatie. Zoek taken die je boeien. Zo houd je motivatie hoog.",
+      "kernzin": "Flow ontstaat als een taak uitdagend maar haalbaar is.",
+      "voorbeelden": [
+        "Je schildert urenlang zonder het te merken.",
+        "Je speelt een instrument en verliest tijdsbesef.",
+        "Je kiest een taak die net iets moeilijker is dan je niveau.",
+        "Je schermt je af van onderbrekingen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer ontstaat flow?",
+          "opties": [
+            "Bij een te makkelijke taak.",
+            "Bij een uitdagende, haalbare taak.",
+            "Bij een onmogelijke taak."
+          ],
+          "juist": 1,
+          "feedback": "Gepaste uitdaging motiveert."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-09",
       "kop": "Empathie",
-      "kernzin": "Anderen begrijpen vraagt dat je op hun signalen let.",
-      "uitleg": "Empathie begint met aandachtig kijken naar toon, gezicht en houding. Het is een basis voor goede relaties.",
-      "voorbeeld": "Je merkt dat een collega stil is en vraagt hoe het gaat.",
-      "onthoud": "Let op signalen.",
+      "uitleg": "Empathie begint met het opmerken van de signalen van anderen. Goleman zegt dat we vooral non-verbale tekens lezen: toon, houding, gezicht. Wie zijn eigen gevoel kent, leest dat van anderen beter. Empathie betekent niet dat je het altijd eens bent. Het betekent dat je begrijpt wat iemand voelt. Het is een basis voor goede relaties, zorg en onderwijs. Je kan het verbeteren door aandachtig te kijken en te luisteren.",
+      "kernzin": "Let op signalen om te begrijpen hoe iemand zich voelt.",
+      "voorbeelden": [
+        "Je merkt dat een collega stil is en vraagt hoe het gaat.",
+        "Je ziet aan zijn gezicht dat het niet goed gaat.",
+        "Je luistert zonder meteen advies te geven.",
+        "Je benoemt wat je ziet: je lijkt bezorgd."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -139,90 +238,131 @@
       ]
     },
     {
-      "id": "emotional-intelligence-07",
+      "id": "emotional-intelligence-10",
+      "kop": "Gevoelens in huwelijk en relaties",
+      "uitleg": "Goleman verwijst naar onderzoek, onder andere van John Gottman, over relaties. Onder spanning kan een partner overspoeld raken door emoties. Dat heet flooding. Dan wordt luisteren bijna onmogelijk. Stel dan een pauze voor en kom later terug. Kritiek en minachting schaden relaties. Wie zijn gevoelens rustig kan benoemen, houdt het gesprek open.",
+      "kernzin": "Bij overspoelende emoties helpt een pauze meer dan doorgaan.",
+      "voorbeelden": [
+        "Je zegt: ik heb even tijd nodig, we praten straks verder.",
+        "Je benoemt je gevoel zonder te verwijten.",
+        "Je vermijdt sarcasme in een ruzie.",
+        "Je zoekt een rustig moment voor een lastig gesprek."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt als emoties je overspoelen?",
+          "opties": [
+            "Een pauze nemen en later terugkomen.",
+            "Harder praten.",
+            "De ander negeren."
+          ],
+          "juist": 0,
+          "feedback": "Rust maakt luisteren mogelijk."
+        }
+      ]
+    },
+    {
+      "id": "emotional-intelligence-11",
       "kop": "Sociale vaardigheden",
-      "kernzin": "Je omgaan met anderen kan je leren.",
-      "uitleg": "Goleman beschrijft vaardigheden zoals samenwerken, bemiddelen en leiding geven. Die combineren eigen en andermans emoties.",
-      "voorbeeld": "Je helpt een conflict tussen collega's te bemiddelen.",
-      "onthoud": "Oefen sociale vaardigheden.",
+      "uitleg": "Sociale vaardigheden combineren je eigen en andermans emoties. Denk aan samenwerken, bemiddelen, overtuigen en leiding geven. Goleman zegt dat mensen die dit goed kunnen, vaak graag gezien zijn. Het gaat niet om manipuleren, maar om sfeer en wederzijds begrip. Je leert het door te oefenen. Observeer hoe goede leiders omgaan met mensen. Pas toe wat werkt voor jou.",
+      "kernzin": "Sociale vaardigheden oefen je in echte situaties.",
+      "voorbeelden": [
+        "Je helpt een conflict tussen twee collega's bemiddelen.",
+        "Je brengt een groep op één lijn zonder te dwingen.",
+        "Je geeft feedback op een vriendelijke manier.",
+        "Je luistert voor je overtuigt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat hoort bij sociale vaardigheden?",
           "opties": [
-            "Samenwerken en bemiddelen.",
             "Alleen werken.",
+            "Samenwerken en bemiddelen.",
             "Altijd gelijk krijgen."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Het is oefenbaar."
         }
       ]
     },
     {
-      "id": "emotional-intelligence-08",
+      "id": "emotional-intelligence-12",
       "kop": "EQ naast IQ",
-      "kernzin": "Succes hangt niet enkel af van intelligentie.",
-      "uitleg": "Goleman beweert dat emotionele vaardigheden vaak het verschil maken in werk en leven. Wetenschappers vinden dat een overdrijving; het blijft wel een nuttig idee.",
-      "voorbeeld": "Je collega wordt leider door zijn mensenkennis.",
-      "onthoud": "Beide tellen.",
+      "uitleg": "Goleman beweert dat emotionele vaardigheden vaak het verschil maken in werk en leven. Mensen met hoge IQ-scores kunnen vastlopen, terwijl anderen met sterke omgangsvaardigheden doorbreken. Latere wetenschappers vinden dat hij dit te sterk stelt. Er is bewijs dat sociale en emotionele vaardigheden helpen, maar een precieze 'EQ-score' is omstreden. Het idee blijft toch bruikbaar. Het herinnert eraan dat succes meer is dan intelligentie.",
+      "kernzin": "Naast IQ spelen emotionele vaardigheden een rol, al is de claim niet absoluut.",
+      "voorbeelden": [
+        "Je collega wordt leider door zijn mensenkennis.",
+        "Een slimme student haakt af door gebrek aan samenwerking.",
+        "Je merkt dat luisteren je werk helpt.",
+        "Je blijft kritisch tegenover een EQ-score."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat benadrukt Goleman?",
           "opties": [
             "Enkel IQ.",
-            "Ook emotionele vaardigheden tellen.",
-            "Enkel geluk."
+            "Enkel geluk.",
+            "Ook emotionele vaardigheden tellen."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Het idee is bruikbaar maar niet zo absoluut."
         }
       ]
     },
     {
-      "id": "emotional-intelligence-09",
+      "id": "emotional-intelligence-13",
       "kop": "Emoties leren op school",
-      "kernzin": "Kinderen kunnen emotionele vaardigheden aanleren.",
-      "uitleg": "Goleman pleit voor onderwijs dat gevoelens bespreekt en conflicten oefent. Het helpt gedrag en sfeer.",
-      "voorbeeld": "Een klas bespreekt hoe je rustig blijft.",
-      "onthoud": "Leer ze vroeg.",
+      "uitleg": "Goleman pleit voor emotionele educatie. Kinderen leren dan gevoelens herkennen, conflicten oplossen en samenwerken. Hij noemt programma's waarin klassen regelmatig over gevoelens praten. Ze tonen minder pestgedrag en betere sfeer. Het is geen vervanging van het lessenpakket, maar een aanvulling. Ook thuis kunnen ouders dit stimuleren. Benoem gevoelens met je kind.",
+      "kernzin": "Kinderen kunnen emotionele vaardigheden leren.",
+      "voorbeelden": [
+        "Een klas bespreekt hoe je rustig blijft in een ruzie.",
+        "Een leerkracht benoemt gevoelens in een verhaal.",
+        "Ouders helpen een kind zeggen wat het voelt.",
+        "Een school voert een wekelijks gespreksuur in."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Waarvoor pleit hij?",
+          "vraag": "Waarvoor pleit Goleman?",
           "opties": [
+            "Emotionele vaardigheden in het onderwijs.",
             "Meer toetsen.",
-            "Minder pauzes.",
-            "Emotionele vaardigheden in het onderwijs."
+            "Minder pauzes."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Het kan geleerd worden."
         }
       ]
     },
     {
-      "id": "emotional-intelligence-10",
+      "id": "emotional-intelligence-14",
       "kop": "Gebruik het boek kritisch",
-      "kernzin": "Het boek is invloedrijk, maar niet elk onderzoek houdt stand.",
-      "uitleg": "Het begrip emotionele intelligentie wordt soms te breed gebruikt. Neem de praktische vaardigheden mee en blijf kritisch bij sterke claims.",
-      "voorbeeld": "Je oefent zelfbewustzijn en negeert de overdrijvingen.",
-      "onthoud": "Neem wat werkt.",
+      "uitleg": "Het boek was een wereldwijd succes, maar niet alle claims houden stand. Het begrip emotionele intelligentie wordt soms te breed gebruikt. Wetenschappers verschillen van mening over hoe je het meet. Het deel over het brein is ook vereenvoudigd. Neem de praktische vaardigheden mee: zelfbewustzijn, zelfregulatie en empathie. Blijf kritisch bij grote beloftes. Zo haal je het meeste uit het boek.",
+      "kernzin": "Neem de praktische vaardigheden mee en blijf kritisch over sterke claims.",
+      "voorbeelden": [
+        "Je oefent zelfbewustzijn en negeert de overdrijvingen.",
+        "Je zoekt een tweede bron over de breinfeiten.",
+        "Je test hoe je op stress reageert.",
+        "Je past enkel toe wat in jouw leven werkt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Hoe lees je het boek?",
           "opties": [
-            "Met oog voor nuance.",
             "Als wetenschappelijke waarheid.",
+            "Met oog voor nuance.",
             "Als fictie."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Sommige claims zijn omstreden."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

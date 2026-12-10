@@ -15,10 +15,14 @@
     {
       "id": "the-signal-and-the-noise-01",
       "kop": "Signaal en ruis",
-      "kernzin": "In veel gegevens zit weinig echt signaal en veel willekeurige ruis.",
-      "uitleg": "Het verschil herkennen is de kern van goed voorspellen. Te veel gegevens maken dit niet gemakkelijker.",
-      "voorbeeld": "Een korte stijging in de koers is meestal ruis.",
-      "onthoud": "Zoek patronen die echt zijn.",
+      "uitleg": "Nate Silver wijst op het verschil tussen signaal en ruis. Signaal is de echte boodschap in je gegevens. Ruis zijn toevallige schommelingen zonder betekenis. Meer data betekent niet altijd meer inzicht, want ook de hoeveelheid ruis groeit. Vaak zie je patronen die er niet zijn. De kunst van voorspellen is het echte signaal herkennen. Dat vraagt kennis van het onderwerp en wiskunde.",
+      "kernzin": "Meer gegevens betekent niet automatisch meer inzicht, want er zit ook veel ruis in.",
+      "voorbeelden": [
+        "Een korte stijging in de koers is meestal ruis.",
+        "Een goede maand verkoop zegt niets over een trend.",
+        "Je ziet een patroon in je gegevens en controleert eerst of het toeval kan zijn.",
+        "Je vraagt wat echt betekenis heeft."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "the-signal-and-the-noise-02",
       "kop": "Voorspellingen mislukken vaak",
-      "kernzin": "Experts zitten er vaak naast, vooral bij zeldzame gebeurtenissen.",
-      "uitleg": "Silver bespreekt de financiële crisis en aardbevingen. Experts overschatten hun zekerheid en geven te weinig marge.",
-      "voorbeeld": "Een analist voorspelt een groei die niet komt.",
-      "onthoud": "Wees bescheiden.",
+      "uitleg": "Silver begint met de financiële crisis van 2008. Experts en bureaus zagen haar niet aankomen. Ze waren te zeker van zichzelf en onderschatten onzekerheid. Hun modellen gingen uit van een wereld waarin risico's onafhankelijk waren. Dat klopte niet. Zo kon een kleine fout uitgroeien tot een grote ramp. Zeker doen zonder marge is gevaarlijk.",
+      "kernzin": "Overmoed over de eigen voorspelling is een grote bron van fouten.",
+      "voorbeelden": [
+        "Een analist voorspelt een groei die niet komt.",
+        "Een model onderschat een zeldzame gebeurtenis.",
+        "Je geeft een marge naast je schatting.",
+        "Je vraagt: wat als ik ongelijk heb?"
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -57,10 +65,14 @@
     {
       "id": "the-signal-and-the-noise-03",
       "kop": "Denk in kansen",
-      "kernzin": "Zeg niet 'het gebeurt', zeg 'er is 70% kans'.",
-      "uitleg": "Een voorspelling in kansen is eerlijker over onzekerheid. Je kan ze ook achteraf toetsen.",
-      "voorbeeld": "Het weerbericht zegt 30% kans op regen.",
-      "onthoud": "Praat in percentages.",
+      "uitleg": "Silver pleit ervoor niet te zeggen 'het gebeurt', maar 'er is 70 procent kans'. Zo ben je eerlijk over onzekerheid. Het weerbericht doet dit al jaren, bijvoorbeeld met 30 procent kans op regen. Een kans kan je ook achteraf toetsen: gebeurt het bij 30 procent van de dagen? Zo leer je of je goed zit. Een voorspelling zonder kans laat die controle niet toe.",
+      "kernzin": "Geef een kans in plaats van een stellige uitspraak.",
+      "voorbeelden": [
+        "Het weerbericht zegt 30% kans op regen.",
+        "Je zegt: ik denk dat er 60% kans is dat het project lukt.",
+        "Een peiling meldt een marge van drie procent.",
+        "Je noteert je kansen en controleert ze achteraf."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,11 +89,15 @@
     },
     {
       "id": "the-signal-and-the-noise-04",
-      "kop": "Bayesiaans denken",
-      "kernzin": "Pas je inschatting aan als er nieuwe informatie komt.",
-      "uitleg": "Begin met een eerste kans en pas die stap voor stap aan. Dat is het idee van Bayes: bewijs verschuift je geloof.",
-      "voorbeeld": "Je verhoogt de kans op regen als de lucht betrekt.",
-      "onthoud": "Update je overtuiging.",
+      "kop": "Denk zoals Bayes",
+      "uitleg": "De wiskundige Thomas Bayes bedacht een manier om een inschatting aan te passen. Je begint met een eerste kans, op basis van wat je weet. Dan komt nieuw bewijs, en je past je kans aan. Het is een voortdurend leerproces. Silver gebruikt dit voor sport, politiek en weer. Het voorkomt dat je te sterk reageert op één bericht of koppig vasthoudt. Het vraagt dat je je overtuiging in cijfers durft te zetten.",
+      "kernzin": "Pas je inschatting stap voor stap aan als er nieuw bewijs komt.",
+      "voorbeelden": [
+        "Je verhoogt de kans op regen als de lucht betrekt.",
+        "Je verlaagt je kans op succes na een slechte test.",
+        "Je begint met de algemene kans en past ze aan met nieuwe gegevens.",
+        "Je schrijft je eerste inschatting op en ziet hoe ze verandert."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -99,10 +115,14 @@
     {
       "id": "the-signal-and-the-noise-05",
       "kop": "Weersvoorspelling werkt goed",
-      "kernzin": "Meteorologen verbeteren omdat ze veel feedback krijgen.",
-      "uitleg": "Elke dag zien ze of ze goed zaten. Dat dwingt hen tot bescheidenheid en tot bijsturen.",
-      "voorbeeld": "Een weerman vergelijkt zijn voorspelling met de werkelijkheid.",
-      "onthoud": "Feedback maakt beter.",
+      "uitleg": "Weersvoorspellingen zijn de afgelopen decennia sterk verbeterd. Silver legt uit waarom: voorspellers krijgen elke dag feedback. Ze zien snel of ze gelijk hadden en kunnen hun modellen aanpassen. Ze combineren computers met menselijk oordeel. Dat levert betere resultaten op dan enkel machines. Ze communiceren ook kansen. Dat maakt het een voorbeeld van een geslaagde voorspeldiscipline.",
+      "kernzin": "Snelle feedback en eerlijke kansen maken voorspellers beter.",
+      "voorbeelden": [
+        "Een weerman vergelijkt zijn voorspelling met de werkelijkheid.",
+        "Een model wordt dagelijks bijgesteld.",
+        "Een voorspeller combineert computer en ervaring.",
+        "Je bekijkt wekelijks hoe je schattingen scoorden."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -120,10 +140,14 @@
     {
       "id": "the-signal-and-the-noise-06",
       "kop": "Overfitting",
-      "kernzin": "Een model dat alles verklaart, past soms te veel bij ruis.",
-      "uitleg": "Een te complex model voorspelt het verleden perfect en de toekomst slecht. Eenvoud werkt vaak beter.",
-      "voorbeeld": "Je schrijft elke toevalstreffer toe aan een regel.",
-      "onthoud": "Eenvoud voorkomt fouten.",
+      "uitleg": "Een model dat het verleden perfect verklaart, kan de toekomst slecht voorspellen. Dat heet overfitting. Het volgt ook toevallige details die nooit terugkomen. Silver geeft voorbeelden bij economie en aardbevingen. Experts vinden verbanden die alleen in oude data bestaan. Eenvoudige modellen generaliseren vaak beter. Test een model altijd op data die het niet eerder zag.",
+      "kernzin": "Een model dat te precies bij het verleden past, voorspelt de toekomst slecht.",
+      "voorbeelden": [
+        "Je schrijft elke toevalstreffer toe aan een regel.",
+        "Een model verklaart alle oude data maar faalt bij nieuwe.",
+        "Je kiest een eenvoudig model.",
+        "Je test je model op nieuwe gegevens."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -141,10 +165,14 @@
     {
       "id": "the-signal-and-the-noise-07",
       "kop": "Egels en vossen",
-      "kernzin": "Vossen kennen veel dingen en voorspellen beter dan egels met één grote theorie.",
-      "uitleg": "Silver verwijst naar onderzoek van Tetlock. Flexibele denkers die veel bronnen combineren, scoren beter.",
-      "voorbeeld": "Je gebruikt meerdere perspectieven in plaats van één theorie.",
-      "onthoud": "Wees flexibel.",
+      "uitleg": "Silver verwijst naar Philip Tetlock. Die onderzocht experten en hun politieke voorspellingen. Egels hebben één grote theorie en passen alles daarop toe. Vossen kennen veel kleine ideeën en wisselen van perspectief. Vossen voorspellen gemiddeld beter. Ze zijn minder zeker, maar passen zich aan. Silver pleit voor die flexibele houding.",
+      "kernzin": "Flexibele denkers die veel bronnen combineren, voorspellen beter.",
+      "voorbeelden": [
+        "Je gebruikt meerdere perspectieven in plaats van één theorie.",
+        "Je past je mening aan als nieuw bewijs komt.",
+        "Je leest bronnen die je niet leuk vindt.",
+        "Je vermijdt grote, stellige uitspraken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -161,68 +189,130 @@
     },
     {
       "id": "the-signal-and-the-noise-08",
+      "kop": "Honkbal: cijfers en scouts",
+      "uitleg": "In honkbal botsen statistieken en ervaring. Silver beschrijft Moneyball, waar cijfers slimme spelers vonden die scouts over het hoofd zagen. Hij zegt echter dat het niet om cijfers óf ervaring gaat. De beste teams combineren beide. Scouts zien dingen die cijfers niet tonen, zoals karakter. Cijfers corrigeren de bias van scouts. Samen geven ze het beste beeld.",
+      "kernzin": "Combineer statistiek en menselijk oordeel.",
+      "voorbeelden": [
+        "Een club bekijkt cijfers én praat met scouts.",
+        "Je gebruikt data en je buikgevoel samen.",
+        "Je controleert een intuïtief oordeel met cijfers.",
+        "Je vraagt een expert om je analyse te toetsen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het beste?",
+          "opties": [
+            "Enkel cijfers.",
+            "Cijfers en ervaring combineren.",
+            "Enkel ervaring."
+          ],
+          "juist": 1,
+          "feedback": "Elk heeft zwakke plekken."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-09",
       "kop": "Je eigen vooroordelen",
-      "kernzin": "Onze overtuigingen kleuren hoe we gegevens lezen.",
-      "uitleg": "Silver zegt dat politieke voorkeur voorspellingen beïnvloedt. Wees eerlijk over je eigen aannames.",
-      "voorbeeld": "Je gelooft vooral peilingen die je bevallen.",
-      "onthoud": "Ken je bias.",
+      "uitleg": "We lezen gegevens door onze eigen bril. Silver wijst erop dat mensen met een politieke voorkeur voorspellingen kleuren. Ook experts hebben vooroordelen. Het gevaar is dat je vooral zoekt wat je verwachting bevestigt. Wees eerlijk over je aannames. Schrijf op wat je zou overtuigen van het tegendeel. Zo voorkom je dat je enkel je eigen gelijk ziet.",
+      "kernzin": "Ken je eigen vooroordelen voor je gegevens leest.",
+      "voorbeelden": [
+        "Je gelooft vooral peilingen die je bevallen.",
+        "Je noteert vooraf wat jouw mening zou veranderen.",
+        "Je leest ook bronnen met een andere visie.",
+        "Je vraagt een collega om je aannames te toetsen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat beïnvloedt onze lezing van data?",
           "opties": [
             "Alleen het toeval.",
-            "Onze eigen vooroordelen.",
-            "De computer."
+            "De computer.",
+            "Onze eigen vooroordelen."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Eerlijkheid helpt."
         }
       ]
     },
     {
-      "id": "the-signal-and-the-noise-09",
-      "kop": "Het is moeilijk met zeldzame gebeurtenissen",
-      "kernzin": "Zeldzame rampen zijn bijna niet te voorspellen met weinig data.",
-      "uitleg": "Aardbevingen of terreuraanslagen gebeuren te zelden voor betrouwbare patronen. Bereid je voor, maar beloof geen zekerheid.",
-      "voorbeeld": "Je bouwt veilige gebouwen in aardbevingsgebied.",
-      "onthoud": "Bereid voor, voorspel niet.",
+      "id": "the-signal-and-the-noise-10",
+      "kop": "Zeldzame rampen zijn moeilijk te voorspellen",
+      "uitleg": "Aardbevingen en terreuraanslagen komen te zelden voor om betrouwbare patronen te leren. Silver legt uit dat we voor aardbevingen enkel kansen op lange termijn kunnen geven. Het precieze moment kennen we niet. Foute voorspellingen kunnen vals alarm of valse rust brengen. Daarom gaat het vooral om voorbereiding. Bouw veilige gebouwen en oefen noodplannen. Beloof geen exacte voorspellingen.",
+      "kernzin": "Bij zeldzame rampen help je vooral door voorbereiding, niet door exacte voorspellingen.",
+      "voorbeelden": [
+        "Je bouwt aardbevingsbestendige gebouwen.",
+        "Je oefent een noodplan.",
+        "Je geeft kansen op lange termijn in plaats van data.",
+        "Je laat je niet geruststellen door een foute voorspelling."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat doe je bij zeldzame rampen?",
           "opties": [
+            "Je bereidt je voor zonder exacte voorspelling.",
             "Je voorspelt het exacte moment.",
-            "Je negeert ze.",
-            "Je bereidt je voor zonder exacte voorspelling."
+            "Je negeert ze."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Weinig gegevens, grote onzekerheid."
         }
       ]
     },
     {
-      "id": "the-signal-and-the-noise-10",
+      "id": "the-signal-and-the-noise-11",
+      "kop": "Pearl Harbor en 11 september",
+      "uitleg": "Silver bekijkt aanvallen zoals Pearl Harbor en 11 september. Achteraf zien we alle aanwijzingen. Voor de aanval zaten ze verstopt in veel ruis. Er waren ook te veel mogelijke signalen om ze allemaal te volgen. Het is makkelijk achteraf te zeggen dat men moest weten. Hij pleit ervoor om ook onwaarschijnlijke scenario's te overwegen. Zo kan je beter voorbereid zijn.",
+      "kernzin": "Achteraf zie je het signaal, vooraf zit het in de ruis.",
+      "voorbeelden": [
+        "Na een crisis zie je alle waarschuwingstekens.",
+        "Een dienst moet uit duizenden berichten het gevaarlijke halen.",
+        "Je neemt ook onwaarschijnlijke risico's mee.",
+        "Je oefent op scenario's die niemand verwacht."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is zo'n aanval moeilijk te voorspellen?",
+          "opties": [
+            "Er waren geen aanwijzingen.",
+            "Het signaal zit verstopt in veel ruis.",
+            "Niemand keek."
+          ],
+          "juist": 1,
+          "feedback": "Achteraf lijkt alles duidelijk."
+        }
+      ]
+    },
+    {
+      "id": "the-signal-and-the-noise-12",
       "kop": "Bescheiden voorspellen",
-      "kernzin": "De beste voorspellers geven toe wat ze niet weten.",
-      "uitleg": "Silver pleit voor een mix van data, oordeel en nederigheid. Dat leidt tot betere en eerlijkere voorspellingen.",
-      "voorbeeld": "Je geeft een marge naast je schatting.",
-      "onthoud": "Zeg wat je niet weet.",
+      "uitleg": "De beste voorspellers zijn nederig. Silver raadt aan je zekerheid in cijfers uit te drukken en je modellen te blijven testen. Geef marges mee. Pas je aan als je ongelijk had. Erken dat sommige dingen onvoorspelbaar zijn. Combineer data, kennis en nuchterheid. Zo word je een betere denker over de toekomst.",
+      "kernzin": "Erken wat je niet weet; zo voorspel je beter.",
+      "voorbeelden": [
+        "Je geeft een marge naast je schatting.",
+        "Je past je model aan na een fout.",
+        "Je zegt: dit is een 60% kans.",
+        "Je blijft nieuwsgierig naar wat je mist."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat kenmerkt goede voorspellers?",
           "opties": [
-            "Ze erkennen hun onzekerheid.",
             "Ze zijn altijd zeker.",
-            "Ze vermijden cijfers."
+            "Ze vermijden cijfers.",
+            "Ze erkennen hun onzekerheid."
           ],
-          "juist": 0,
+          "juist": 2,
           "feedback": "Nederigheid werkt."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

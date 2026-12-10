@@ -15,10 +15,14 @@
     {
       "id": "ce-ne-facem-cu-atatia-prosti-01",
       "kop": "Domheid is overal",
-      "kernzin": "Het boek vertrekt van de vaststelling dat domheid altijd en overal voorkomt.",
-      "uitleg": "Volgens de uitgever en recensenten is de vraag niet hoe je domheid uitroeit, maar hoe je er mee leeft. Ook jijzelf hebt weleens domme momenten.",
-      "voorbeeld": "Je ergert je aan een onzinnige opmerking, en later ook aan een eigen vergissing.",
-      "onthoud": "Domheid hoort bij het leven.",
+      "uitleg": "Het boek vertrekt van de vaststelling dat domheid altijd en overal voorkomt. Volgens de uitgever en recensenten is de vraag niet hoe je domheid uitroeit. De vraag is hoe je er mee leeft zonder dat het je levensvreugde opeet. Paleologu bekijkt dat als filosoof, met humor en ironie. Hij gaat daarbij te rade bij verschillende denkscholen. Het boek is kort en essayistisch. Het wil vooral aan het denken zetten.",
+      "kernzin": "De vraag is hoe je met domheid leeft, niet hoe je ze uitroeit.",
+      "voorbeelden": [
+        "Je ergert je aan een onzinnige opmerking en laat ze liggen.",
+        "Je kiest welke discussies je voert.",
+        "Je merkt dat je energie verliest aan nutteloze ruzies.",
+        "Je blijft vriendelijk bij een koppige gesprekspartner."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "ce-ne-facem-cu-atatia-prosti-02",
       "kop": "Iedereen is soms dom",
-      "kernzin": "Domheid is niet enkel iets van anderen; ook jij kan er in vallen.",
-      "uitleg": "De recensies vermelden dat het boek begint met een omschrijving van domheid en met het idee dat niemand er immuun voor is. Dat maakt een eerlijke kijk op jezelf nodig.",
-      "voorbeeld": "Je beseft dat je zelf een slecht besluit nam uit koppigheid.",
-      "onthoud": "Kijk ook naar jezelf.",
+      "uitleg": "Domheid is niet enkel iets van anderen. De recensies vermelden dat het boek begint met een omschrijving van domheid en met het idee dat niemand er immuun voor is. Ook jijzelf hebt domme momenten. Dat maakt een eerlijke kijk op jezelf nodig. Wie enkel anderen dom vindt, lijdt zelf aan een vorm van blindheid. Zo wordt het onderwerp ook een spiegel.",
+      "kernzin": "Ook jij hebt domme momenten; kijk eerlijk naar jezelf.",
+      "voorbeelden": [
+        "Je beseft dat je zelf een slecht besluit nam uit koppigheid.",
+        "Je geeft toe dat je iets verkeerd begreep.",
+        "Je merkt dat je een mening deelde zonder de feiten te kennen.",
+        "Je lacht om je eigen vergissing."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,11 +64,15 @@
     },
     {
       "id": "ce-ne-facem-cu-atatia-prosti-03",
-      "kop": "Elke filosofie biedt een remedie",
-      "kernzin": "Het boek bespreekt hoe verschillende denkscholen met domheid omgaan.",
-      "uitleg": "Volgens de samenvattingen gaat het om onder meer Socrates, de epicuristen, de stoïcijnen, de cynici, de christelijke oplossing en Flauberts oplossing. De auteur sluit af met een eigen oplossing.",
-      "voorbeeld": "Je vergelijkt hoe verschillende denkers hetzelfde probleem aanpakken.",
-      "onthoud": "Bekijk meerdere antwoorden.",
+      "kop": "Elke denkschool biedt een antwoord",
+      "uitleg": "Het boek bespreekt hoe verschillende scholen met domheid omgaan. Volgens de samenvattingen gaat het onder meer om Socrates, de epicuristen, de stoïcijnen en de cynici. Daarnaast komen de christelijke oplossing en de oplossing van Flaubert aan bod. De auteur sluit af met een eigen oplossing. Zo krijg je een reeks mogelijke houdingen. Je kan zelf kiezen wat bij je past.",
+      "kernzin": "Verschillende denkers bieden verschillende houdingen tegenover domheid.",
+      "voorbeelden": [
+        "Je vergelijkt hoe verschillende denkers hetzelfde probleem aanpakken.",
+        "Je kiest een houding die bij je karakter past.",
+        "Je leest wat een filosoof zei en past het toe in je dag.",
+        "Je merkt dat er niet één antwoord is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,10 +90,14 @@
     {
       "id": "ce-ne-facem-cu-atatia-prosti-04",
       "kop": "Socrates: weten dat je niet weet",
-      "kernzin": "Socrates zag nederigheid over je eigen kennis als eerste stap.",
-      "uitleg": "Dat is de bekende lijn: wie beseft hoe weinig hij zeker weet, blijft vragen stellen. Of Paleologu precies deze nadruk legt, kon ik niet nalezen.",
-      "voorbeeld": "Je vraagt 'waarom denk je dat?' in plaats van meteen te oordelen.",
-      "onthoud": "Blijf vragen stellen.",
+      "uitleg": "Socrates is bekend voor zijn nederigheid. Hij stelde vragen om anderen en zichzelf te laten nadenken. Hij zei dat hij wist dat hij niets wist. Dat maakte hem minder gevoelig voor eigen domheid. Of Paleologu precies deze nadruk legt, kon ik niet nalezen. Het is wel een vaste lijn in het denken over dwaasheid. Wie vraagt, leert.",
+      "kernzin": "Nederigheid en vragen stellen houden je wijs.",
+      "voorbeelden": [
+        "Je vraagt 'waarom denk je dat?' in plaats van meteen te oordelen.",
+        "Je geeft toe dat je iets niet weet.",
+        "Je laat iemand zijn redenering uitleggen.",
+        "Je test je mening met een vraag."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -99,10 +115,14 @@
     {
       "id": "ce-ne-facem-cu-atatia-prosti-05",
       "kop": "Epicurus en de stoïcijnen: bewaar je rust",
-      "kernzin": "Beide scholen zoeken innerlijke rust, ook als anderen je ergeren.",
-      "uitleg": "Algemeen gezegd: Epicurus zocht rust door eenvoudig te leven; de stoïcijnen oefenen om niet te laten bepalen door wat je niet kan sturen. Zo kan domheid je minder raken.",
-      "voorbeeld": "Je richt je op je eigen reactie in plaats van op de fout van de ander.",
-      "onthoud": "Stuur wat je kan sturen.",
+      "uitleg": "Beide scholen zoeken innerlijke rust, ook als anderen je ergeren. Epicurus zocht rust door eenvoudig te leven en je niet te laten opjagen. De stoïcijnen oefenen om te onderscheiden wat je kan sturen en wat niet. Andermans domheid kan je niet sturen, wel je eigen reactie. Zo raakt het je minder. Dit is een algemene beschrijving van beide scholen. Hoe het boek ze precies uitwerkt, heb ik niet kunnen nalezen.",
+      "kernzin": "Stuur wat je kan sturen, en laat de rest.",
+      "voorbeelden": [
+        "Je richt je op je eigen reactie in plaats van op de fout van de ander.",
+        "Je kiest een rustig moment voor een gesprek.",
+        "Je beperkt tijd met mensen die je uitputten.",
+        "Je oefent bewust gelatenheid."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -119,11 +139,15 @@
     },
     {
       "id": "ce-ne-facem-cu-atatia-prosti-06",
-      "kop": "Cynici en humor",
-      "kernzin": "Spot en een afstandelijke blik kunnen helpen om dwaasheid te dragen.",
-      "uitleg": "Recensenten beschrijven het boek als geestig en ironisch. Humor lijkt dus ook een manier om met domheid om te gaan.",
-      "voorbeeld": "Je lacht om een absurde vergadering in plaats van kwaad te worden.",
-      "onthoud": "Humor geeft afstand.",
+      "kop": "Humor en ironie als houding",
+      "uitleg": "Recensenten beschrijven het boek als geestig en ironisch. Humor geeft afstand tot wat je ergert. Je lacht om wat anders zou frustreren. De cynici stonden bekend om hun scherpe spot. Ironie is niet hetzelfde als minachting, maar de grens is smal. Een recensent vindt dat de auteur soms te snel anderen dom noemt. Humor helpt, zolang je hem op jezelf richt.",
+      "kernzin": "Humor geeft afstand tot dwaasheid, mits je ook jezelf bekijkt.",
+      "voorbeelden": [
+        "Je lacht om een absurde vergadering in plaats van kwaad te worden.",
+        "Je maakt een zelfspottende opmerking.",
+        "Je vertelt een anekdote over een domme situatie.",
+        "Je merkt dat spot een grens kan overschrijden."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -140,11 +164,15 @@
     },
     {
       "id": "ce-ne-facem-cu-atatia-prosti-07",
-      "kop": "Een boek met een scherpe kant",
-      "kernzin": "Een recensent vindt dat de auteur te snel mensen als dwaas bestempelt.",
-      "uitleg": "Die kritiek zegt dat wie het oneens is met de auteur snel 'dom' heet, en dat humor en kunst te weinig krediet krijgen. Andere besprekingen zijn positiever.",
-      "voorbeeld": "Je leest een boek en merkt dat de schrijver anderen snel afwijst.",
-      "onthoud": "Lees kritisch.",
+      "kop": "Een kritische blik op het boek",
+      "uitleg": "Niet iedereen is enthousiast. Een recensent zegt dat de auteur anderen te snel als dwaas bestempelt. Wie het oneens is, wordt dan 'dom' genoemd. Ook zou hij weinig ruimte laten voor humor en kunst. Andere besprekingen zijn juist positief. Het is dus een boek waarover lezers verschillen. Lees het met een open maar kritische blik.",
+      "kernzin": "Verschillende lezers oordelen anders over het boek.",
+      "voorbeelden": [
+        "Je leest een boek en merkt dat de schrijver anderen snel afwijst.",
+        "Je zoekt meerdere besprekingen voor je oordeelt.",
+        "Je vraagt je af wie de auteur dom noemt en waarom.",
+        "Je vormt je eigen mening."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -162,10 +190,14 @@
     {
       "id": "ce-ne-facem-cu-atatia-prosti-08",
       "kop": "Zijn eigen oplossing",
-      "kernzin": "Het boek eindigt met de eigen manier van Paleologu om met domheid om te gaan.",
-      "uitleg": "Welke oplossing dat precies is, heb ik niet kunnen nalezen. Dit idee is een plaatshouder: lees het laatste hoofdstuk zelf.",
-      "voorbeeld": "Je leest het slot en vergelijkt het met de eerdere scholen.",
-      "onthoud": "Lees het slot zelf.",
+      "uitleg": "Het boek sluit af met de eigen manier van Paleologu om met domheid om te gaan. Welke oplossing dat precies is, heb ik niet kunnen nalezen. Dit idee is dus een plaatshouder. Het toont wel hoe het boek is opgebouwd: eerst de scholen, dan zijn eigen antwoord. Lees het laatste hoofdstuk zelf. Vergelijk het met de eerdere scholen.",
+      "kernzin": "Het laatste deel bevat zijn eigen antwoord; lees dat zelf.",
+      "voorbeelden": [
+        "Je leest het slot en vergelijkt het met de eerdere scholen.",
+        "Je noteert welke houding je zelf zou kiezen.",
+        "Je bespreekt het slot met een vriend.",
+        "Je zoekt een bespreking van het laatste hoofdstuk."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -181,6 +213,6 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

@@ -15,10 +15,14 @@
     {
       "id": "stolen-focus-01",
       "kop": "Je aandacht wordt je afgenomen",
-      "kernzin": "Volgens Hari is ons gebrek aan concentratie niet enkel onze schuld.",
-      "uitleg": "Hij zegt dat bedrijven en omstandigheden onze aandacht ondermijnen. Zo verschuift het van schuld naar systeem.",
-      "voorbeeld": "Je telefoon is ontworpen om je te laten kijken.",
-      "onthoud": "Het ligt niet enkel aan jouw wilskracht.",
+      "uitleg": "Johann Hari onderzocht waarom het zo moeilijk is om je te concentreren. Zijn conclusie is dat het niet enkel jouw zwakte is. Hij beschrijft twaalf oorzaken, van technologie tot slaap en voeding. Het gaat om bredere krachten, niet enkel om discipline. Daardoor verschuift de schuld van jou naar het systeem. Dat is geruststellend, maar ook een uitdaging. Je kan persoonlijk iets doen en samen iets veranderen.",
+      "kernzin": "Concentratieproblemen hebben ook externe oorzaken, niet enkel gebrek aan wilskracht.",
+      "voorbeelden": [
+        "Je telefoon is ontworpen om je te laten kijken.",
+        "Je werk eist dat je altijd bereikbaar bent.",
+        "Je merkt dat iedereen in je omgeving moeite heeft met focus.",
+        "Je maakt een lijst van wat jouw aandacht afneemt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "stolen-focus-02",
       "kop": "Schakelen kost je meer dan je denkt",
-      "kernzin": "Tussen taken wisselen vermindert je kwaliteit en snelheid.",
-      "uitleg": "Hari verwijst naar onderzoek over multitasking: je bent trager en maakt meer fouten.",
-      "voorbeeld": "Je beantwoordt mails tijdens het schrijven van een rapport.",
-      "onthoud": "Eén ding tegelijk.",
+      "uitleg": "Hari beschrijft onderzoek over multitasking. Mensen denken meerdere dingen tegelijk te doen, maar wisselen eigenlijk snel van taak. Elke wissel kost tijd en concentratie. Je maakt meer fouten en je bent trager. Een verstoring vraagt minutenlang om weer in je taak te komen. Het gevoel dat je veel doet, bedriegt. Eén ding tegelijk geeft betere resultaten.",
+      "kernzin": "Taken wisselen is duur: je bent trager en maakt meer fouten.",
+      "voorbeelden": [
+        "Je beantwoordt mails tijdens het schrijven van een rapport.",
+        "Je kijkt elke tien minuten naar je meldingen.",
+        "Je werkt aan twee opdrachten tegelijk en beide duren langer.",
+        "Je blokkeert een uur zonder onderbreking voor één taak."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,11 +64,15 @@
     },
     {
       "id": "stolen-focus-03",
-      "kop": "Sociale media zijn ontworpen om te grijpen",
-      "kernzin": "Platformen gebruiken technieken die je meer laten scrollen.",
-      "uitleg": "Hari beschrijft ontwerptrucs zoals eindeloos scrollen en meldingen. Dat houdt je langer vast dan je wou.",
-      "voorbeeld": "Je opent je telefoon voor één bericht en blijft twintig minuten.",
-      "onthoud": "Zet meldingen uit.",
+      "kop": "Technologie is ontworpen om je vast te houden",
+      "uitleg": "Veel apps willen dat je zo lang mogelijk blijft. Hari spreekt met ontwerpers die technieken ontwikkelden zoals eindeloos scrollen en meldingen. Ze gebruiken menselijke gevoeligheid voor beloning en sociale bevestiging. Je blijft langer dan je wou. Dat is geen toeval maar ontwerp. Je verdienmodel is vaak je aandacht. Wie dit weet, kan zijn gebruik bewuster kiezen.",
+      "kernzin": "Apps zijn ontworpen om je aandacht vast te houden.",
+      "voorbeelden": [
+        "Je opent je telefoon voor één bericht en blijft twintig minuten.",
+        "Je scrolt zonder einde door een feed.",
+        "Je krijgt een melding en kijkt meteen.",
+        "Je zet meldingen uit."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,11 +89,15 @@
     },
     {
       "id": "stolen-focus-04",
-      "kop": "Slaap is een basis voor aandacht",
-      "kernzin": "Slaaptekort schaadt je concentratie.",
-      "uitleg": "Hari wijst op onderzoek dat vermoeidheid je aandacht sterk verlaagt. Voldoende slapen is dus een voorwaarde.",
-      "voorbeeld": "Je gaat eerder naar bed.",
-      "onthoud": "Slaap eerst.",
+      "kop": "Slaap is de basis",
+      "uitleg": "Hari verwijst naar onderzoek dat slaaptekort je concentratie sterk verlaagt. Wie moe is, wordt sneller afgeleid. Veel mensen slapen minder dan nodig is. Dat kost ook productiviteit. Voldoende slaap is dus een voorwaarde voor aandacht. Dit is geen luxe maar een basisbehoefte. Maak het een prioriteit.",
+      "kernzin": "Genoeg slaap is een voorwaarde voor aandacht.",
+      "voorbeelden": [
+        "Je gaat vroeger naar bed.",
+        "Je laat je telefoon buiten de slaapkamer.",
+        "Je slaapt een vaste tijd elke dag.",
+        "Je merkt dat je beter focust na een goede nacht."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,11 +114,15 @@
     },
     {
       "id": "stolen-focus-05",
-      "kop": "Je mind mag dwalen",
-      "kernzin": "Mijmeren is niet verspild: het helpt bij creativiteit en verwerking.",
-      "uitleg": "Hari zegt dat we te weinig tijd hebben om te dwalen. Een rustig moment zonder prikkels geeft je hoofd ruimte.",
-      "voorbeeld": "Je gaat wandelen zonder telefoon.",
-      "onthoud": "Gun jezelf leegte.",
+      "kop": "Je geest mag dwalen",
+      "uitleg": "Mind-wandering, wegdromen, wordt vaak gezien als tijdverlies. Hari zegt dat het nodig is voor creativiteit en verwerking. Als je hoofd vrij is, ontstaan nieuwe verbanden. Door voortdurend prikkels te krijgen, krijgt je geest te weinig kans. Gun jezelf tijd zonder scherm. Een wandeling of afwas kan genoeg zijn. Verveling kan productief zijn.",
+      "kernzin": "Gedachten laten dwalen is nuttig voor creativiteit en verwerking.",
+      "voorbeelden": [
+        "Je gaat wandelen zonder telefoon.",
+        "Je laat je geest dwalen tijdens het afwassen.",
+        "Je zit even stil zonder iets te doen.",
+        "Je krijgt een goed idee onder de douche."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -119,32 +139,40 @@
     },
     {
       "id": "stolen-focus-06",
-      "kop": "Voeding en stress spelen mee",
-      "kernzin": "Voeding, vervuiling en stress kunnen aandacht beïnvloeden.",
-      "uitleg": "Hari bespreekt onder meer bewerkte voeding en chronische stress. Een deel van zijn argumenten is voorlopig; lees ze met enige voorzichtigheid.",
-      "voorbeeld": "Je eet regelmatig en gezond.",
-      "onthoud": "Zorg voor je lichaam.",
+      "kop": "Flow en diepe concentratie",
+      "uitleg": "Hari beschrijft flow: een toestand waarin je volledig opgaat in een taak. Je verliest je tijdsbesef en voelt je vol energie. Flow ontstaat bij een uitdagende, duidelijke taak waar je aandacht aan geeft. Afleidingen verstoren dit. Wie weinig ruimte heeft voor flow, voelt zich sneller leeg. Zoek taken die je volledig boeien. Bescherm die momenten.",
+      "kernzin": "Flow ontstaat bij een boeiende taak die je ongestoord kan doen.",
+      "voorbeelden": [
+        "Je schildert zonder het uur te merken.",
+        "Je programmeert drie uur zonder afleiding.",
+        "Je zet je telefoon uit tijdens een belangrijke taak.",
+        "Je zoekt een hobby die je volledig opneemt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Welke factor noemt hij?",
+          "vraag": "Wat is flow?",
           "opties": [
-            "Te veel water.",
-            "Te veel rust.",
-            "Chronische stress."
+            "Een soort slaap.",
+            "Tijdverspilling.",
+            "Volledig opgaan in een taak."
           ],
           "juist": 2,
-          "feedback": "Stress verkleint je focus."
+          "feedback": "Het vraagt ongestoorde aandacht."
         }
       ]
     },
     {
       "id": "stolen-focus-07",
       "kop": "Lezen verdwijnt uit onze dagen",
-      "kernzin": "Diep lezen vraagt aandacht die we steeds minder oefenen.",
-      "uitleg": "Hij pleit ervoor om bewust tijd te reserveren voor lange teksten of boeken. Dat oefent je concentratie.",
-      "voorbeeld": "Je leest elke avond twintig minuten een boek.",
-      "onthoud": "Oefen diep lezen.",
+      "uitleg": "Diep lezen oefent je concentratie. Hari wijst erop dat veel mensen minder lezen en vooral snel overvliegen op schermen. Het brein past zich aan wat je het vaakst doet. Wie enkel korte stukjes leest, raakt moeilijker thuis in lange teksten. Dat is te oefenen. Reserveer elke dag een kwartier voor een boek. Zet je telefoon in een andere kamer.",
+      "kernzin": "Regelmatig diep lezen traint je concentratie.",
+      "voorbeelden": [
+        "Je leest elke avond twintig minuten een boek.",
+        "Je leest een lang artikel zonder te wisselen.",
+        "Je leest op papier om afleiding te vermijden.",
+        "Je legt je telefoon weg tijdens het lezen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -161,68 +189,130 @@
     },
     {
       "id": "stolen-focus-08",
-      "kop": "Maak afspraken met jezelf",
-      "kernzin": "Beperk afleiders met concrete regels.",
-      "uitleg": "Hari raadt aan om je telefoon weg te leggen, apps te beperken en vaste tijden voor mails te kiezen.",
-      "voorbeeld": "Je laat je telefoon in een andere kamer.",
-      "onthoud": "Verlaag verleiding.",
+      "kop": "Voeding, vervuiling en stress",
+      "uitleg": "Hari bespreekt ook factoren zoals voeding en stress. Hij noemt onderzoek dat bewerkte voeding en chemische stoffen mogelijk invloed hebben op aandacht en gedrag. Een deel van dit bewijs is voorlopig. Chronische stress belast je aandacht zeker. Wie voortdurend alert moet zijn, kan zich moeilijk concentreren. Een rustige omgeving en gezonde routine helpen. Lees dit hoofdstuk met voorzichtigheid.",
+      "kernzin": "Stress en levensstijl kunnen je concentratie beïnvloeden.",
+      "voorbeelden": [
+        "Je eet regelmatig en gezond.",
+        "Je bouwt rustmomenten in een drukke dag.",
+        "Je beperkt je blootstelling aan negatieve nieuwsstromen.",
+        "Je praat met iemand als stress aanhoudt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is een praktische maatregel?",
+          "vraag": "Welke factor noemt hij?",
           "opties": [
-            "Meer apps installeren.",
-            "De telefoon uit je buurt leggen.",
-            "Melding aanzetten."
+            "Te veel water.",
+            "Chronische stress.",
+            "Te veel rust."
           ],
           "juist": 1,
-          "feedback": "Maak afleiding moeilijker."
+          "feedback": "Stress verkleint je focus."
         }
       ]
     },
     {
       "id": "stolen-focus-09",
+      "kop": "Constante alertheid en nieuws",
+      "uitleg": "Het nieuws brengt voortdurend bedreigingen binnen. Hari zegt dat dit ons in een staat van alarm houdt. Dat trekt je aandacht en maakt je angstig. Je hebt weinig tijd om te verwerken. Een bewuste nieuwsgewoonte helpt. Kies vaste momenten om nieuws te lezen. Zet pushmeldingen uit.",
+      "kernzin": "Een constante stroom nieuws houdt je in alarmtoestand.",
+      "voorbeelden": [
+        "Je leest het nieuws één keer per dag.",
+        "Je zet nieuwsmeldingen op je telefoon uit.",
+        "Je kiest een betrouwbare bron in plaats van veel.",
+        "Je merkt dat je gespannen wordt na het scrollen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat helpt tegen constante alertheid?",
+          "opties": [
+            "Alles volgen.",
+            "Elk bericht delen.",
+            "Bewust kiezen wanneer je nieuws leest."
+          ],
+          "juist": 2,
+          "feedback": "Beperk je stroom."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-10",
+      "kop": "Maak afspraken met jezelf",
+      "uitleg": "Hari beschrijft hoe hij zelf zijn telefoon wegsloot en een tijd offline ging. Praktische maatregelen kunnen veel doen. Leg je telefoon in een andere kamer, gebruik tijdslimieten of een kluisje. Spreek vaste tijden af voor mails. Maak je omgeving zo dat afleiding moeilijker wordt. Het gaat om voorbereiding, niet om wilskracht op het moment zelf.",
+      "kernzin": "Maak afleiding moeilijker in plaats van op wilskracht te vertrouwen.",
+      "voorbeelden": [
+        "Je laat je telefoon in een andere kamer.",
+        "Je gebruikt een app-limiet.",
+        "Je leest mails twee keer per dag.",
+        "Je koopt een wekker zodat je telefoon niet op je nachtkastje moet."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een praktische maatregel?",
+          "opties": [
+            "De telefoon uit je buurt leggen.",
+            "Meer apps installeren.",
+            "Meldingen aanzetten."
+          ],
+          "juist": 0,
+          "feedback": "Maak afleiding moeilijker."
+        }
+      ]
+    },
+    {
+      "id": "stolen-focus-11",
       "kop": "Pak ook het systeem aan",
-      "kernzin": "Persoonlijke tips zijn niet genoeg; er is verandering in de samenleving nodig.",
-      "uitleg": "Volgens Hari moeten er regels komen voor technologiebedrijven en een andere werkcultuur. Dat is zijn standpunt.",
-      "voorbeeld": "Je ondersteunt regels die je privacy beschermen.",
-      "onthoud": "Persoonlijk en collectief.",
+      "uitleg": "Persoonlijke tips zijn niet genoeg. Hari pleit voor veranderingen op grotere schaal. Hij vraagt regels voor technologiebedrijven en een andere werkcultuur. Hij noemt bijvoorbeeld kortere werkweken en het recht om af te schakelen. Dat zijn zijn voorstellen, waarover men kan discussiëren. Het punt is dat samenwerking nodig is. Eén persoon kan niet alle krachten tegenhouden.",
+      "kernzin": "Persoonlijke en collectieve oplossingen vullen elkaar aan.",
+      "voorbeelden": [
+        "Je steunt regels die je privacy beschermen.",
+        "Je bespreekt afspraken over bereikbaarheid met je team.",
+        "Je pleit voor een kortere werkweek.",
+        "Je kiest producten die je aandacht respecteren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is zijn conclusie?",
           "opties": [
             "Alles is een persoonlijke keuze.",
-            "Technologie is nooit schadelijk.",
-            "Ook collectieve veranderingen zijn nodig."
+            "Ook collectieve veranderingen zijn nodig.",
+            "Technologie is nooit schadelijk."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Systemen moeten mee veranderen."
         }
       ]
     },
     {
-      "id": "stolen-focus-10",
-      "kop": "Neem niet alles letterlijk",
-      "kernzin": "Het boek combineert onderzoek en persoonlijke verhalen, en simplificeert soms.",
-      "uitleg": "Sommige stellingen zijn voorlopig of omstreden. Lees het als aanzet om na te denken.",
-      "voorbeeld": "Je leest een bron na voor je een mening neemt.",
-      "onthoud": "Blijf kritisch.",
+      "id": "stolen-focus-12",
+      "kop": "Lees het boek kritisch",
+      "uitleg": "Het boek combineert onderzoek en persoonlijke verhalen. Hari schrijft pakkend, maar vereenvoudigt soms. Sommige stellingen zijn voorlopig of omstreden. Dat geldt bijvoorbeeld voor oorzaken zoals voeding of vervuiling. Controleer belangrijke claims bij een tweede bron. Gebruik het boek als aanzet om na te denken. Neem wat bruikbaar is.",
+      "kernzin": "Lees het als aanzet; controleer sterke claims.",
+      "voorbeelden": [
+        "Je zoekt een tweede bron over een claim.",
+        "Je past enkel de praktische tips toe.",
+        "Je bespreekt het boek met een vriend.",
+        "Je noteert wat je overtuigend vindt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Hoe lees je het boek best?",
           "opties": [
-            "Kritisch en met aandacht voor bronnen.",
             "Als medisch advies.",
-            "Als onbetwistbaar feit."
+            "Als onbetwistbaar feit.",
+            "Kritisch en met aandacht voor bronnen."
           ],
-          "juist": 0,
+          "juist": 2,
           "feedback": "Controleer claims waar je kan."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

@@ -15,31 +15,39 @@
     {
       "id": "ego-is-the-enemy-01",
       "kop": "Ego is het probleem",
-      "kernzin": "Ons ego, het beeld dat we van onszelf hebben, houdt ons vaak tegen.",
-      "uitleg": "Holiday zegt dat ego ons laat praten in plaats van werken en ons doet overschatten wat we kunnen.",
-      "voorbeeld": "Je schept op over je plannen in plaats van ze uit te voeren.",
-      "onthoud": "Doe, praat niet.",
+      "uitleg": "Ryan Holiday bedoelt met ego geen zelfvertrouwen. Het gaat om een opgeblazen beeld van jezelf, los van de werkelijkheid. Dat beeld laat je praten in plaats van werken en maakt je blind voor feedback. Hij geeft voorbeelden uit de geschiedenis van mensen die groeiden en vielen. Het boek heeft drie delen: streven, succes en falen. In elke fase ligt ego op de loer. De eerste stap is het te herkennen.",
+      "kernzin": "Ego, een opgeblazen zelfbeeld, remt ons in elke fase van het leven.",
+      "voorbeelden": [
+        "Je schept op over je plannen in plaats van ze uit te voeren.",
+        "Je weigert hulp te vragen omdat je het zelf wil kunnen.",
+        "Je ziet kritiek als een aanval.",
+        "Je gelooft dat je het niet meer hoeft te leren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat noemt Holiday de vijand?",
+          "vraag": "Wat bedoelt Holiday met ego?",
           "opties": [
-            "Het ego.",
-            "Concurrenten.",
-            "Pech."
+            "Een opgeblazen zelfbeeld los van de werkelijkheid.",
+            "Gezond zelfvertrouwen.",
+            "Ambitie."
           ],
           "juist": 0,
-          "feedback": "Een opgeblazen zelfbeeld remt ons."
+          "feedback": "Het remt ons in elke fase."
         }
       ]
     },
     {
       "id": "ego-is-the-enemy-02",
-      "kop": "Praten bespaart je energie, zegt je ego",
-      "kernzin": "Wie veel praat over plannen, voelt zich al succesvol.",
-      "uitleg": "Het boek raadt aan stil te werken en te laten spreken wat je doet.",
-      "voorbeeld": "Je vertelt niet aan iedereen dat je een boek schrijft; je schrijft het.",
-      "onthoud": "Werk, vertel later.",
+      "kop": "Praten of doen",
+      "uitleg": "Wie veel over zijn plannen praat, voelt zich al een beetje succesvol. Holiday zegt dat dat gevoel gevaarlijk is. Het neemt de drive weg om het werkelijk te doen. Hij raadt aan stil te werken en later te tonen wat je gemaakt hebt. Wie praat, geeft energie weg. Wie doet, bouwt iets op. Laat je werk spreken.",
+      "kernzin": "Praten geeft de schijn van succes; doen levert resultaat.",
+      "voorbeelden": [
+        "Je vertelt niet aan iedereen dat je een boek schrijft; je schrijft het.",
+        "Je werkt aan je plan zonder het eerst te posten.",
+        "Je toont een prototype in plaats van een idee.",
+        "Je laat resultaten voor jou spreken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,11 +64,15 @@
     },
     {
       "id": "ego-is-the-enemy-03",
-      "kop": "Blijf leerling",
-      "kernzin": "Een leerlingenhouding houdt je open voor groei.",
-      "uitleg": "Wie denkt alles te weten, leert niet meer. Holiday raadt aan een leerling te blijven, ook als je ervaren bent.",
-      "voorbeeld": "Je vraagt een jongere collega hoe hij iets doet.",
-      "onthoud": "Blijf leren.",
+      "kop": "Blijf een leerling",
+      "uitleg": "Een leerlingenhouding houdt je open voor groei. Wie denkt dat hij alles weet, stopt met leren. Holiday raadt aan je voortdurend te verbeteren, ook als je ervaren bent. Zoek mensen van wie je iets kan leren. Vraag feedback en gebruik die. Nederigheid is geen zwakte maar een voordeel. Het houdt je scherp en nieuwsgierig.",
+      "kernzin": "Nederigheid houdt je scherp en lerend.",
+      "voorbeelden": [
+        "Je vraagt een jongere collega hoe hij iets doet.",
+        "Je volgt een cursus ondanks twintig jaar ervaring.",
+        "Je zoekt een mentor.",
+        "Je vraagt na een presentatie wat beter kon."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -71,17 +83,21 @@
             "Die van een leerling."
           ],
           "juist": 2,
-          "feedback": "Nederigheid houdt je scherp."
+          "feedback": "Nederigheid houdt je open."
         }
       ]
     },
     {
       "id": "ego-is-the-enemy-04",
       "kop": "Wees niet passioneel, wees gericht",
-      "kernzin": "Passie kan blind maken; doelgerichtheid brengt je verder.",
-      "uitleg": "Holiday waarschuwt voor grote ambities zonder plan. Kies een concrete taak die je nu kan uitvoeren.",
-      "voorbeeld": "Je werkt aan de volgende stap in plaats van aan een grote droom.",
-      "onthoud": "Kies een haalbare taak.",
+      "uitleg": "Passie klinkt mooi, maar Holiday waarschuwt ervoor. Een grote droom zonder duidelijke taak kan je verlammen. Passie kan ook blind maken. Daarom raadt hij aan te kiezen voor doelgerichtheid. Vraag je af wat nu de volgende concrete stap is. Voer die uit en kijk daarna verder. Zo bouw je stap voor stap iets op.",
+      "kernzin": "Een concrete taak helpt meer dan een vage grote droom.",
+      "voorbeelden": [
+        "Je werkt aan de volgende stap in plaats van aan een grote droom.",
+        "Je schrijft vandaag één hoofdstuk.",
+        "Je belt één potentiële klant.",
+        "Je oefent twintig minuten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,11 +114,15 @@
     },
     {
       "id": "ego-is-the-enemy-05",
-      "kop": "Doe het werk",
-      "kernzin": "Vandaag doen wat nodig is, is belangrijker dan erkenning.",
-      "uitleg": "Hij raadt aan te focussen op het werk zelf, niet op wat het je oplevert.",
-      "voorbeeld": "Je schrijft elke dag, ook zonder reactie.",
-      "onthoud": "Het werk eerst.",
+      "kop": "Het werk is wat telt",
+      "uitleg": "Holiday benadrukt dat je moet focussen op het werk zelf. Wie voortdurend aan erkenning denkt, verliest de aandacht voor kwaliteit. Doe wat je moet doen, ook als niemand het ziet. Het gaat om vakmanschap en aanhoudend werk. Resultaten zijn een gevolg van consequent handelen. Wie zich door ego laat leiden, zoekt vooral zichtbaarheid. Het proces is het belangrijkst.",
+      "kernzin": "Focus op het werk zelf, niet op de erkenning.",
+      "voorbeelden": [
+        "Je schrijft elke dag, ook zonder reactie.",
+        "Je verbetert je code zonder dat iemand kijkt.",
+        "Je werkt aan kwaliteit in plaats van aan vertoon.",
+        "Je deelt het resultaat pas als het klaar is."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -120,10 +140,14 @@
     {
       "id": "ego-is-the-enemy-06",
       "kop": "Succes vraagt nederigheid",
-      "kernzin": "Als het goed gaat, wordt ego gevaarlijk.",
-      "uitleg": "Holiday waarschuwt dat succes kan zorgen voor arrogantie en slechte beslissingen. Blijf nuchter en blijf werken.",
-      "voorbeeld": "Je blijft naar kritiek luisteren na een succes.",
-      "onthoud": "Blijf bescheiden.",
+      "uitleg": "Als het goed gaat, ligt ego op de loer. Holiday waarschuwt dat succes kan zorgen voor arrogantie. Dan luister je niet meer en neem je slechte beslissingen. Hij noemt het gevaar van 'de ziekte van het ik'. Blijf daarom bescheiden en blijf werken. Vraag mensen om eerlijke feedback. Herinner jezelf eraan dat succes vaak ook geluk en hulp bevat.",
+      "kernzin": "Succes maakt ego gevaarlijker; blijf nuchter.",
+      "voorbeelden": [
+        "Je blijft naar kritiek luisteren na een succes.",
+        "Je dankt je team in plaats van alleen jezelf.",
+        "Je vraagt feedback ook als het goed gaat.",
+        "Je erkent dat geluk meespeelde."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -140,74 +164,165 @@
     },
     {
       "id": "ego-is-the-enemy-07",
-      "kop": "Wees bereid kleiner te beginnen",
-      "kernzin": "Een bescheiden start is beter dan wachten op de perfecte kans.",
-      "uitleg": "Wie vindt dat hij te goed is voor een taak, mist leermomenten. Begin waar je kan.",
-      "voorbeeld": "Je neemt een kleine opdracht aan om ervaring op te doen.",
-      "onthoud": "Begin waar je staat.",
+      "kop": "Vertel jezelf geen verhaal",
+      "uitleg": "Mensen maken van hun leven graag een heldenverhaal. Holiday zegt dat dit verhaal je blind maakt. Het geeft een illusie van controle en bestemming. Je ziet dan niet meer wat echt gebeurt. Houd je aan de feiten en aan wat voor je ligt. Wees eerlijk over fouten. Zo blijf je open voor bijsturen.",
+      "kernzin": "Een mooi verhaal over jezelf kan je blind maken.",
+      "voorbeelden": [
+        "Je zegt niet: dit was mijn bestemming, maar: wat leer ik hieruit?",
+        "Je geeft toe dat een succes ook geluk was.",
+        "Je beschrijft een mislukking zonder jezelf vrij te pleiten.",
+        "Je kijkt naar cijfers en niet naar wat je hoopt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat past bij het advies?",
+          "vraag": "Waarom is een heldenverhaal over jezelf gevaarlijk?",
           "opties": [
-            "Een kleine opdracht aannemen om te leren.",
-            "Wachten op de ideale job.",
-            "Alleen grote projecten."
+            "Het maakt je blind voor de realiteit.",
+            "Het maakt je zwak.",
+            "Het is verboden."
           ],
           "juist": 0,
-          "feedback": "Klein beginnen bouwt vakmanschap."
+          "feedback": "Hou je aan de feiten."
         }
       ]
     },
     {
       "id": "ego-is-the-enemy-08",
+      "kop": "Wees bereid kleiner te beginnen",
+      "uitleg": "Wie vindt dat hij te goed is voor een taak, mist leermomenten. Holiday raadt aan klein te beginnen. Neem werk aan dat onder je niveau lijkt als je daar iets van leert. Beginners worden vakmensen door te doen. Ego wil meteen grote dingen. Maar vakmanschap vraagt tijd. Begin waar je staat.",
+      "kernzin": "Begin waar je staat en leer al doende.",
+      "voorbeelden": [
+        "Je neemt een kleine opdracht aan om ervaring op te doen.",
+        "Je start als assistent om een vak te leren.",
+        "Je werkt vrijwillig mee aan een project.",
+        "Je accepteert een eenvoudige taak met een goede mentor."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat past bij het advies?",
+          "opties": [
+            "Wachten op de ideale job.",
+            "Een kleine opdracht aannemen om te leren.",
+            "Alleen grote projecten."
+          ],
+          "juist": 1,
+          "feedback": "Klein beginnen bouwt vakmanschap."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-09",
       "kop": "Bereid je voor op tegenslag",
-      "kernzin": "Falen hoort bij een lang parcours; ego maakt het erger.",
-      "uitleg": "Holiday zegt dat je veerkrachtig blijft door het falen te zien als iets wat je kan leren. Verdraag het zonder het te dramatiseren.",
-      "voorbeeld": "Je analyseert wat misliep in plaats van te klagen.",
-      "onthoud": "Leer van falen.",
+      "uitleg": "Iedereen krijgt falen. Holiday zegt dat ego het erger maakt. Wie zich te veel met zijn beeld identificeert, ziet een mislukking als een persoonlijke ramp. Een nuchtere kijk helpt: wat gebeurde er, wat leer ik, wat nu? Hij haalt voorbeelden aan van mensen die opnieuw begonnen. Veerkracht ontstaat door te handelen. Vermijd zelfmedelijden.",
+      "kernzin": "Zie falen als informatie, niet als aanval op wie je bent.",
+      "voorbeelden": [
+        "Je analyseert wat misliep in plaats van te klagen.",
+        "Je start opnieuw na een mislukt project.",
+        "Je vraagt wat je kan verbeteren.",
+        "Je bespreekt de fout met een vriend."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Hoe ga je om met falen?",
           "opties": [
             "Je geeft anderen de schuld.",
-            "Je leert eruit en gaat verder.",
-            "Je verbergt het."
+            "Je verbergt het.",
+            "Je leert eruit en gaat verder."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Ego maakt falen persoonlijk."
         }
       ]
     },
     {
-      "id": "ego-is-the-enemy-09",
+      "id": "ego-is-the-enemy-10",
       "kop": "Verantwoordelijkheid nemen",
-      "kernzin": "Zoek de fout eerst bij jezelf voor je naar anderen kijkt.",
-      "uitleg": "Wie verantwoordelijkheid neemt, kan leren en bijsturen. Wie schuld doorschuift, blijft hetzelfde doen.",
-      "voorbeeld": "Je geeft toe dat je een deadline hebt gemist.",
-      "onthoud": "Eerst bij jezelf kijken.",
+      "uitleg": "Het is verleidelijk om anderen de schuld te geven. Holiday raadt aan eerst bij jezelf te kijken. Wat was mijn aandeel? Wat had ik kunnen doen? Wie verantwoordelijkheid neemt, behoudt macht over de situatie. Je kan alleen veranderen wat je zelf in handen hebt. Een excuus helpt je niet verder. Eigenaarschap wel.",
+      "kernzin": "Zoek eerst je eigen aandeel voor je naar anderen kijkt.",
+      "voorbeelden": [
+        "Je geeft toe dat je een deadline hebt gemist.",
+        "Je zegt: ik had eerder om hulp moeten vragen.",
+        "Je kijkt naar jouw rol in een conflict.",
+        "Je maakt een plan om het opnieuw te doen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt je groeien?",
           "opties": [
+            "Je eigen aandeel zien.",
             "Een ander beschuldigen.",
-            "Alles ontkennen.",
-            "Je eigen aandeel zien."
+            "Alles ontkennen."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Eigenaarschap geeft ruimte."
         }
       ]
     },
     {
-      "id": "ego-is-the-enemy-10",
-      "kop": "Kies je gewone moed",
-      "kernzin": "Echt succes bestaat uit rustig volhouden, niet uit spektakel.",
-      "uitleg": "Holiday waardeert mensen die stil werken en consequent zijn. Dat is minder opvallend maar duurzamer.",
-      "voorbeeld": "Je bouwt elke dag een klein stukje.",
-      "onthoud": "Stilte en consistentie.",
+      "id": "ego-is-the-enemy-11",
+      "kop": "Gebruik 'levende tijd'",
+      "uitleg": "Holiday onderscheidt levende en dode tijd. Levende tijd gebruik je om te leren en te groeien, ook als het even tegenzit. Dode tijd is wachten tot iets beter wordt. Na een mislukking of terwijl je werkloos bent, kan je kiezen. Lees, oefen, bouw een netwerk. Zo komt je situatie in beweging. Je maakt van een slechte fase een voorbereiding.",
+      "kernzin": "Gebruik moeilijke periodes om te leren in plaats van te wachten.",
+      "voorbeelden": [
+        "Je leert een nieuwe vaardigheid tijdens een periode zonder werk.",
+        "Je schrijft een boek tijdens een lange ziekte.",
+        "Je bouwt contacten op in een rustig jaar.",
+        "Je studeert in je vrije avonden."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is levende tijd?",
+          "opties": [
+            "Tijd die je kwijt bent.",
+            "Tijd die je gebruikt om te leren en te groeien.",
+            "Tijd voor ontspanning."
+          ],
+          "juist": 1,
+          "feedback": "Zo vermijd je stilstaan."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-12",
+      "kop": "Houd je eigen scorebord bij",
+      "uitleg": "Veel mensen meten zichzelf aan wat anderen bereiken. Holiday raadt een persoonlijke maatstaf aan. Wat vind je zelf belangrijk, en wat is genoeg? Als je daarover nadenkt, vermijd je een eindeloze race. Ook beloning en erkenning mogen minder zwaar wegen. Meet jezelf aan je eigen waarden. Dat geeft rust en richting.",
+      "kernzin": "Meet jezelf aan je eigen waarden, niet aan de scoreborden van anderen.",
+      "voorbeelden": [
+        "Je vraagt je af wat succes voor jou betekent.",
+        "Je stopt met promotiejacht als je liever tijd met familie hebt.",
+        "Je beslist wanneer iets genoeg is.",
+        "Je ziet je collega's succes en vergelijkt je niet."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een eigen scorebord?",
+          "opties": [
+            "Een lijst van concurrenten.",
+            "Een prijs.",
+            "Een maatstaf gebaseerd op jouw eigen waarden."
+          ],
+          "juist": 2,
+          "feedback": "Je bepaalt wat succes is."
+        }
+      ]
+    },
+    {
+      "id": "ego-is-the-enemy-13",
+      "kop": "Gewone moed",
+      "uitleg": "Echt vakmanschap bestaat vooral uit rustig volhouden. Holiday waardeert mensen die stil en consequent werken. Dat is minder opvallend dan een groot gebaar. Toch bouwt het iets duurzaams. Dagelijks doen wat nodig is, wint op lange termijn. Dat vraagt zelfdiscipline en een beetje bescheidenheid. Zo bouw je zonder ego iets dat standhoudt.",
+      "kernzin": "Stil en consequent werken wint op lange termijn.",
+      "voorbeelden": [
+        "Je bouwt elke dag een klein stukje.",
+        "Je bent al vijf jaar elke week dezelfde training aan het doen.",
+        "Je levert degelijk werk zonder aandacht te zoeken.",
+        "Je blijft vriendelijk en professioneel, ook onder druk."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -223,6 +338,6 @@
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

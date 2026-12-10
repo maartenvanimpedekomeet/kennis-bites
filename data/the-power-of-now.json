@@ -15,10 +15,14 @@
     {
       "id": "the-power-of-now-01",
       "kop": "Het nu is het enige echte moment",
-      "kernzin": "Je leeft altijd nu; verleden en toekomst bestaan alleen in gedachten.",
-      "uitleg": "Tolle zegt dat veel lijden ontstaat doordat we in gedachten elders zijn. Door aandacht naar het nu te brengen, vermindert dat.",
-      "voorbeeld": "Je voelt je voeten tijdens het wandelen.",
-      "onthoud": "Kom terug naar nu.",
+      "uitleg": "Tolle zegt dat je enkel in het nu kan leven. Het verleden is een herinnering en de toekomst een verwachting, beide in je gedachten. Veel lijden komt volgens hem doordat je hoofd elders is. Je piekert over wat geweest is of wat komt. Door aandacht naar het nu te brengen, wordt dat rustiger. Hij noemt dat aanwezigheid. Het is een eenvoudige maar niet gemakkelijke oefening.",
+      "kernzin": "Aandacht in het nu verlicht veel piekeren.",
+      "voorbeelden": [
+        "Je voelt je voeten tijdens het wandelen.",
+        "Je proeft je koffie in plaats van te scrollen.",
+        "Je luistert echt naar een vriend.",
+        "Je merkt je ademhaling terwijl je wacht."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -36,10 +40,14 @@
     {
       "id": "the-power-of-now-02",
       "kop": "Je bent niet je gedachten",
-      "kernzin": "Je kan naar je gedachten kijken in plaats van er in op te gaan.",
-      "uitleg": "Tolle noemt dat 'de waarnemer'. Als je merkt dat je denkt, ben je er niet meer volledig door gevangen.",
-      "voorbeeld": "Je merkt: ik pieker alweer.",
-      "onthoud": "Observeer je gedachten.",
+      "uitleg": "Tolle zegt dat je kan kijken naar je gedachten in plaats van erin op te gaan. Zodra je merkt dat je denkt, ben je er niet volledig door gevangen. Hij noemt dat de waarnemer. Je gedachten komen en gaan, zoals wolken. Je hoeft er niet tegen te vechten. Gewoon opmerken is voldoende. Dat geeft ruimte en rust.",
+      "kernzin": "Je kan naar je gedachten kijken zonder erin te verdwijnen.",
+      "voorbeelden": [
+        "Je merkt: ik pieker alweer.",
+        "Je zegt tegen jezelf: dit is een gedachte, geen feit.",
+        "Je laat een bezorgde gedachte voorbijgaan.",
+        "Je wandelt en merkt hoe je gedachten komen en gaan."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,173 +64,255 @@
     },
     {
       "id": "the-power-of-now-03",
-      "kop": "Het pijnlichaam",
-      "kernzin": "Oude, emotionele pijn kan zichzelf voeden.",
-      "uitleg": "Tolle spreekt van een 'pijnlichaam': opgebouwde pijn die opkomt in bepaalde situaties. Herken je het, dan verliest het kracht.",
-      "voorbeeld": "Je merkt dat een oud verdriet opkomt en je ademt rustig.",
-      "onthoud": "Herken oude pijn.",
+      "kop": "Gedachten maken tijd",
+      "uitleg": "Volgens Tolle bestaat psychologische tijd enkel in je hoofd. Je blijft hangen in spijt of in angst voor de toekomst. Klok-tijd is gewoon praktisch: afspraken, planning. Het probleem is psychologische tijd die je stress geeft. Je mag plannen, maar zonder je erin te verliezen. Maak je plan, doe de volgende stap, en keer terug naar het nu. Zo gebruik je tijd zonder erdoor beheerst te worden.",
+      "kernzin": "Plannen is nuttig; je vastbijten in spijt of angst niet.",
+      "voorbeelden": [
+        "Je maakt een planning en laat die los zodra je werkt.",
+        "Je legt een zorg voor morgen even neer.",
+        "Je plant je reis en geniet ondertussen van vandaag.",
+        "Je bedenkt wat je kan doen en laat de rest."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doe je bij opkomende oude pijn?",
+          "vraag": "Wat is het verschil tussen klok-tijd en psychologische tijd?",
           "opties": [
-            "Je voedt het.",
-            "Je gaat ruziën.",
-            "Je merkt het op zonder je erin te verliezen."
+            "Er is geen verschil.",
+            "Klok-tijd is schadelijk.",
+            "Klok-tijd is praktisch; psychologische tijd houdt je vast in spijt of angst."
           ],
           "juist": 2,
-          "feedback": "Erkennen zwakt het af."
+          "feedback": "Zo kan je plannen zonder stress."
         }
       ]
     },
     {
       "id": "the-power-of-now-04",
-      "kop": "Aanvaard wat is",
-      "kernzin": "Verzet tegen het huidige moment geeft lijden.",
-      "uitleg": "Je hoeft niet alles goed te vinden, maar je kan eerst aanvaarden wat is. Van daaruit kan je handelen.",
-      "voorbeeld": "Je staat in de file en je ademt rustig in plaats van te vloeken.",
-      "onthoud": "Accepteer, dan handel.",
+      "kop": "Het pijnlichaam",
+      "uitleg": "Tolle spreekt van een pijnlichaam. Dat is opgestapelde emotionele pijn die zich in je lichaam en geest nestelt. Het wordt actief in bepaalde situaties, bijvoorbeeld bij ruzie. Dan lijkt het alsof een oud gevoel de leiding neemt. Als je het herkent, verliest het kracht. Kijk ernaar zonder het te voeden. Adem rustig en voel wat er is. Zo kan het langzaam verdwijnen.",
+      "kernzin": "Herken oude, opkomende pijn; zo verliest ze kracht.",
+      "voorbeelden": [
+        "Je merkt dat een oud verdriet opkomt en je ademt rustig.",
+        "Je zegt: dit gevoel is oud, niet nieuw.",
+        "Je loopt weg uit een ruzie om niet mee te gaan in de woede.",
+        "Je schrijft op wat je voelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is zijn advies bij een moeilijke situatie?",
+          "vraag": "Wat doe je bij opkomende oude pijn?",
           "opties": [
-            "Eerst aanvaarden wat er is.",
-            "Er hard tegen vechten.",
-            "Het negeren."
+            "Je merkt het op zonder je erin te verliezen.",
+            "Je voedt het.",
+            "Je gaat ruziën."
           ],
           "juist": 0,
-          "feedback": "Aanvaarding geeft rust."
+          "feedback": "Erkennen zwakt het af."
         }
       ]
     },
     {
       "id": "the-power-of-now-05",
-      "kop": "Het ego en de identiteit",
-      "kernzin": "We identificeren ons met rollen en ideeën, en dat geeft spanning.",
-      "uitleg": "Tolle zegt dat het ego zich definieert door verhaal, bezit en vergelijking. Wie dat doorziet, wordt vrijer.",
-      "voorbeeld": "Je laat los dat je 'altijd gelijk moet hebben'.",
-      "onthoud": "Je bent meer dan je rol.",
+      "kop": "Aanvaard wat is",
+      "uitleg": "Tolle zegt dat verzet tegen wat er nu is, lijden geeft. Je hoeft niet alles goed te vinden. Maar je kan eerst erkennen dat het is zoals het is. Van daaruit kan je handelen. Hij noemt dit overgave, maar het is geen opgeven. Je gebruikt je energie voor wat je kan veranderen. Wie aanvaardt, ziet vaak sneller een oplossing.",
+      "kernzin": "Aanvaarding is het begin van effectief handelen.",
+      "voorbeelden": [
+        "Je staat in de file en ademt rustig in plaats van te vloeken.",
+        "Je aanvaardt dat je ziek bent en rust.",
+        "Je erkent dat je kwaad bent voor je iets doet.",
+        "Je laat een afspraak los die niet doorgaat."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is zijn advies bij een moeilijke situatie?",
+          "opties": [
+            "Er hard tegen vechten.",
+            "Eerst aanvaarden wat er is.",
+            "Het negeren."
+          ],
+          "juist": 1,
+          "feedback": "Aanvaarding geeft rust."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-06",
+      "kop": "Het ego en je identiteit",
+      "uitleg": "Het ego is volgens Tolle de stem in je hoofd die zich identificeert met rollen, verhalen en bezit. Het wil gelijk hebben, beter zijn en erbij horen. Dat geeft voortdurende spanning. Je bent meer dan je rol of je mening. Door dat te zien, wordt je vrijer. Je hoeft je niet meer te verdedigen. Je kan gewoon zijn.",
+      "kernzin": "Je bent meer dan je rollen, je verhaal en je mening.",
+      "voorbeelden": [
+        "Je laat los dat je altijd gelijk moet hebben.",
+        "Je voelt je niet aangevallen als iemand je tegenspreekt.",
+        "Je bent meer dan je functietitel.",
+        "Je merkt hoe je jezelf vergelijkt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat vormt volgens hem het ego?",
           "opties": [
             "Alleen je lichaam.",
-            "Rollen, verhalen en vergelijking.",
-            "Het weer."
+            "Het weer.",
+            "Rollen, verhalen en vergelijking."
           ],
-          "juist": 1,
+          "juist": 2,
           "feedback": "Identificatie schept spanning."
         }
       ]
     },
     {
-      "id": "the-power-of-now-06",
-      "kop": "Aandacht voor je ademhaling",
+      "id": "the-power-of-now-07",
+      "kop": "Je ademhaling als anker",
+      "uitleg": "Een eenvoudige manier om in het nu te komen is je ademhaling volgen. Tolle raadt aan enkele ademhalingen met volle aandacht te volgen. Je voelt de lucht in en uit gaan. Zo verlaat je even het gedachtenlawaai. De oefening kost weinig tijd en kan overal. Ze lijkt op mindfulness, dat wetenschappelijk onderzocht is. Probeer het vooral zelf uit.",
       "kernzin": "Je ademhaling brengt je terug in het nu.",
-      "uitleg": "Een eenvoudige oefening: volg enkele ademhalingen met je aandacht. Zo verlaat je het gedachtenlawaai.",
-      "voorbeeld": "Je neemt drie rustige ademhalingen voor een vergadering.",
-      "onthoud": "Adem en kom aan.",
+      "voorbeelden": [
+        "Je neemt drie rustige ademhalingen voor een vergadering.",
+        "Je volgt je adem terwijl je wacht op de bus.",
+        "Je ademt langzaam bij spanning.",
+        "Je begint de dag met een minuut ademhalen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is een eenvoudige oefening?",
           "opties": [
+            "Je ademhaling volgen.",
             "Harder denken.",
-            "Een boek lezen.",
-            "Je ademhaling volgen."
+            "Een boek lezen."
           ],
-          "juist": 2,
+          "juist": 0,
           "feedback": "Ademhaling is een anker."
         }
       ]
     },
     {
-      "id": "the-power-of-now-07",
-      "kop": "Stilte en ruimte",
-      "kernzin": "Tussen je gedachten zit rust.",
-      "uitleg": "Tolle moedigt aan regelmatig stil te zijn. In die stilte merk je dat je gedachten niet alles zijn.",
-      "voorbeeld": "Je zit tien minuten zonder telefoon.",
-      "onthoud": "Zoek stilte.",
-      "quiz": [
-        {
-          "type": "meerkeuze",
-          "vraag": "Waar vind je volgens Tolle rust?",
-          "opties": [
-            "In de stilte tussen gedachten.",
-            "In drukte.",
-            "In meer taken."
-          ],
-          "juist": 0,
-          "feedback": "Stilte biedt ruimte."
-        }
-      ]
-    },
-    {
       "id": "the-power-of-now-08",
-      "kop": "Relaties in het nu",
-      "kernzin": "Echt luisteren vraagt volledige aandacht.",
-      "uitleg": "Als je met iemand praat en met je gedachten elders bent, mis je hem. Aandacht is een geschenk.",
-      "voorbeeld": "Je legt je telefoon weg tijdens een gesprek.",
-      "onthoud": "Luister met aandacht.",
+      "kop": "Je lichaam aanvoelen",
+      "uitleg": "Naast je adem raadt Tolle aan je innerlijk lichaam te voelen. Richt je aandacht op je handen, voeten of de levendigheid in je lichaam. Dit trekt je weg van het denken. Je merkt spanning en kan ze laten zakken. Het is een manier om verbonden te blijven met jezelf. Je kan het doen terwijl je wandelt of afwast. Het hoeft niet lang te duren.",
+      "kernzin": "Voel je lichaam om uit je hoofd te komen.",
+      "voorbeelden": [
+        "Je voelt je handen tijdens het afwassen.",
+        "Je merkt spanning in je schouders en laat ze zakken.",
+        "Je let op je stappen tijdens een wandeling.",
+        "Je voelt de grond onder je voeten tijdens het wachten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat verbetert relaties?",
+          "vraag": "Wat helpt je uit je hoofd te komen?",
           "opties": [
-            "Meer praten.",
-            "Aanwezig zijn tijdens het gesprek.",
-            "Snel antwoorden."
+            "Meer nadenken.",
+            "Aandacht naar je lichaam brengen.",
+            "Meer praten."
           ],
           "juist": 1,
-          "feedback": "Aandacht bouwt verbinding."
+          "feedback": "Je lichaam is altijd in het nu."
         }
       ]
     },
     {
       "id": "the-power-of-now-09",
-      "kop": "Stop met je tijd te verspillen aan 'later'",
-      "kernzin": "Wie altijd naar later leeft, mist het heden.",
-      "uitleg": "Tolle zegt dat mensen vaak denken: ik zal gelukkig zijn als... Maar het leven gebeurt nu.",
-      "voorbeeld": "Je geniet vandaag van een kop koffie.",
-      "onthoud": "Leef nu.",
+      "kop": "Stilte en ruimte",
+      "uitleg": "Tolle moedigt aan regelmatig stil te zijn. In die stilte merk je dat er ruimte tussen je gedachten zit. Dat is niet leeg, maar rustgevend. Je hoeft niets te bereiken. Het kan door een korte pauze, een wandeling of rustig zitten. Wie regelmatig stilte zoekt, merkt dat hij minder reageert op prikkels. Het geeft helderheid.",
+      "kernzin": "Stilte geeft ruimte tussen je gedachten.",
+      "voorbeelden": [
+        "Je zit tien minuten zonder telefoon.",
+        "Je wandelt zonder muziek.",
+        "Je neemt een rustig moment na het werk.",
+        "Je schakelt geluid uit tijdens een pauze."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar vind je volgens Tolle rust?",
+          "opties": [
+            "In drukte.",
+            "In meer taken.",
+            "In de stilte tussen gedachten."
+          ],
+          "juist": 2,
+          "feedback": "Stilte biedt ruimte."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-10",
+      "kop": "Relaties vragen aandacht",
+      "uitleg": "Tolle zegt dat veel relatieproblemen ontstaan als we niet aanwezig zijn. We reageren vanuit patronen en pijn. Aandacht is een geschenk. Als je met iemand praat en met je gedachten elders bent, mist hij je. Probeer te luisteren zonder meteen te oordelen. Merk op wanneer je wil winnen. Zo ontstaat meer verbinding.",
+      "kernzin": "Echte aandacht verbetert relaties.",
+      "voorbeelden": [
+        "Je legt je telefoon weg tijdens een gesprek.",
+        "Je luistert tot de ander klaar is.",
+        "Je merkt dat je wil gelijk krijgen en ademt even.",
+        "Je bent echt aanwezig bij je kinderen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat verbetert relaties?",
+          "opties": [
+            "Aanwezig zijn tijdens het gesprek.",
+            "Meer praten.",
+            "Snel antwoorden."
+          ],
+          "juist": 0,
+          "feedback": "Aandacht bouwt verbinding."
+        }
+      ]
+    },
+    {
+      "id": "the-power-of-now-11",
+      "kop": "Leef niet voor 'later'",
+      "uitleg": "Veel mensen denken: ik ben gelukkig als... Tolle noemt dat het zoeken naar een toekomstige redding. Zo ontsnap je aan het nu. Je wacht op een baan, een partner of vakantie. Het leven gebeurt echter nu. Dat betekent niet dat doelen verkeerd zijn. Het gaat erom dat je ook geniet van de weg. Een voldoening die enkel in de toekomst ligt, blijft altijd ver weg.",
+      "kernzin": "Geluk wacht niet op later; het kan nu ook al een beetje.",
+      "voorbeelden": [
+        "Je geniet vandaag van een kop koffie.",
+        "Je geniet van je werk zelf, niet enkel van de vrijdag.",
+        "Je waardeert je gezondheid terwijl je ze nog hebt.",
+        "Je speelt met je kind in plaats van te denken aan wat nog moet."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is het gevaar van 'later'?",
           "opties": [
             "Je werkt te veel.",
-            "Je plant te weinig.",
-            "Je mist het leven dat nu gebeurt."
+            "Je mist het leven dat nu gebeurt.",
+            "Je plant te weinig."
           ],
-          "juist": 2,
+          "juist": 1,
           "feedback": "Het heden is waar je leeft."
         }
       ]
     },
     {
-      "id": "the-power-of-now-10",
+      "id": "the-power-of-now-12",
       "kop": "Lees het met een open maar kritische geest",
-      "kernzin": "Het boek is spiritueel en bevat claims die niet getoetst zijn.",
-      "uitleg": "De oefeningen over aandacht komen overeen met mindfulness, dat onderzocht is. Andere ideeën zijn geloof of ervaring.",
-      "voorbeeld": "Je probeert de ademoefening en laat de rest.",
-      "onthoud": "Probeer wat helpt.",
+      "uitleg": "Het boek is spiritueel van toon en bevat claims zonder wetenschappelijk bewijs. Tolle spreekt over verlichting en het 'zijn'. Dat kan inspirerend zijn, maar ook vaag. De oefeningen over aandacht komen overeen met mindfulness, dat onderzocht is en vaak werkt. Ander materiaal is vooral geloof of persoonlijke ervaring. Neem wat je helpt en laat de rest. Bij ernstige klachten is professionele hulp belangrijk.",
+      "kernzin": "Probeer wat helpt, en blijf kritisch over de rest.",
+      "voorbeelden": [
+        "Je probeert de ademoefening en laat de spirituele uitleg liggen.",
+        "Je vergelijkt zijn ideeën met mindfulness-onderzoek.",
+        "Je zoekt professionele hulp bij aanhoudende angst.",
+        "Je bespreekt het boek met iemand."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Hoe benader je het boek?",
           "opties": [
-            "Met open maar kritische blik.",
             "Als wetenschappelijk bewijs.",
-            "Als medische behandeling."
+            "Als medische behandeling.",
+            "Met open maar kritische blik."
           ],
-          "juist": 0,
+          "juist": 2,
           "feedback": "Neem wat bruikbaar is."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

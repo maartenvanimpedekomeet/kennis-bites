@@ -15,16 +15,20 @@
     {
       "id": "the-art-of-thinking-clearly-01",
       "kop": "Overlevingsbias",
-      "kernzin": "We zien enkel de winnaars, niet de mislukkelingen.",
-      "uitleg": "Over succesvolle mensen horen we veel; over wie faalde hoor je weinig. Daardoor overschatten we onze kansen.",
-      "voorbeeld": "Je ziet alleen de bands die doorbraken, niet de duizenden die stopten.",
-      "onthoud": "Vergeet de mislukkingen niet.",
+      "uitleg": "We horen vooral verhalen van winnaars. De mislukkelingen verdwijnen uit beeld. Daardoor overschatten we onze kansen op succes. Dobelli geeft het voorbeeld van muzikanten, ondernemers en schrijvers. Je ziet de succesvollen op televisie, niet de duizenden die stopten. Het gevolg is dat risico's er kleiner uitzien dan ze zijn. Zoek daarom ook naar de verhalen van wie faalde.",
+      "kernzin": "Je ziet enkel de overlevenden en overschat daardoor je kans.",
+      "voorbeelden": [
+        "Je ziet beroemde bands en denkt dat muziek maken makkelijk succes geeft.",
+        "Je leest enkel verhalen van ondernemers die rijk werden.",
+        "Je vergeet hoeveel start-ups na een jaar verdwenen.",
+        "Je kijkt naar de statistieken, niet naar enkele succesverhalen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is overlevingsbias?",
           "opties": [
-            "Je ziet alleen wie succes had en overschat zo je kans.",
+            "Je ziet enkel wie succes had en overschat zo je kans.",
             "Je ziet enkel de fouten.",
             "Je vergeet je eigen succes."
           ],
@@ -35,53 +39,65 @@
     },
     {
       "id": "the-art-of-thinking-clearly-02",
-      "kop": "Bevestigingsdrift",
-      "kernzin": "We zoeken informatie die onze mening bevestigt.",
-      "uitleg": "Dat maakt dat we tegenargumenten negeren. Door actief te zoeken naar wat ons tegenspreekt, denk je beter.",
-      "voorbeeld": "Je leest alleen artikels die je gelijk geven.",
-      "onthoud": "Zoek ook tegenargumenten.",
+      "kop": "Zwemmerslichaam-illusie",
+      "uitleg": "Professionele zwemmers hebben vaak een mooi lichaam. Dat lijkt het gevolg van veel zwemmen. Dobelli zegt dat het omgekeerd werkt: mensen met zo'n lichaam worden zwemmer. Je verwart dan oorzaak en selectie. Hetzelfde geldt voor topscholen of dure producten. Ze lijken goed te maken, maar ze selecteren al goede kandidaten. Vraag je af wat echt het effect is en wat enkel selectie is.",
+      "kernzin": "Het resultaat kan komen door wie je selecteert, niet door wat je doet.",
+      "voorbeelden": [
+        "Een topschool heeft goede resultaten, maar kiest al sterke leerlingen.",
+        "Een cosmetisch product lijkt te werken omdat enkel mooie modellen het tonen.",
+        "Een bedrijf met goede cultuur trekt al gemotiveerde mensen aan.",
+        "Je vraagt wie er meedeed voor je een programma beoordeelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doen we bij bevestigingsdrift?",
+          "vraag": "Wat leert de zwemmerslichaam-illusie?",
           "opties": [
-            "We zoeken altijd het tegendeel.",
-            "We zoeken wat onze mening bevestigt.",
-            "We vergeten alles."
+            "Zwemmen maakt altijd mooie lichamen.",
+            "Verwar niet een effect van selectie met een effect van de activiteit.",
+            "Sporten is nutteloos."
           ],
           "juist": 1,
-          "feedback": "Test je ideeën tegen kritiek."
+          "feedback": "Kijk of resultaat uit selectie komt."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-03",
-      "kop": "Sunk-costfout",
-      "kernzin": "Wat je al hebt geïnvesteerd, is weg; laat het je beslissing niet bepalen.",
-      "uitleg": "We willen niet verliezen wat we al betaald hebben en gaan daarom door met iets slechts. Kijk enkel naar wat nog komt.",
-      "voorbeeld": "Je kijkt een slechte film uit omdat je betaald hebt.",
-      "onthoud": "Kijk vooruit, niet achterom.",
+      "kop": "Clusterillusie",
+      "uitleg": "Ons brein ziet patronen, ook in toeval. Als je willekeurige punten ziet, vind je er vormen in. Dobelli noemt dit de clusterillusie. Een reeks van vijf keer kop bij een muntworp lijkt geen toeval. Toch is dat statistisch normaal. In de praktijk zien we trends in beurskoersen of verbanden in nieuws. Wees voorzichtig met patronen die er snel uitspringen. Controleer ze met cijfers.",
+      "kernzin": "Je ziet patronen die er eigenlijk niet zijn.",
+      "voorbeelden": [
+        "Je ziet een gezicht in een wolk.",
+        "Je denkt dat een gokautomaat 'warm' is na drie winsten.",
+        "Je meent een trend te zien in twee opeenvolgende koersstijgingen.",
+        "Je merkt een toeval op in een reeks verkopen en trekt een grote conclusie."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is de sunk-costfout?",
+          "vraag": "Wat is de clusterillusie?",
           "opties": [
-            "Alles verkopen.",
-            "Te weinig investeren.",
-            "Doorgaan om wat je al investeerde."
+            "Het ordenen van gegevens.",
+            "Een statistische fout.",
+            "Patronen zien in toeval."
           ],
           "juist": 2,
-          "feedback": "Verloren kosten horen niet mee te beslissen."
+          "feedback": "Controleer patronen met cijfers."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-04",
       "kop": "Sociaal bewijs",
-      "kernzin": "We volgen wat de menigte doet.",
-      "uitleg": "Als veel mensen iets doen, denken we dat het wel goed zal zijn. Dat kan misgaan, bijvoorbeeld bij hypes.",
-      "voorbeeld": "Je kiest een restaurant omdat het vol zit.",
-      "onthoud": "De menigte is niet altijd wijs.",
+      "uitleg": "We kijken naar wat anderen doen om te weten wat goed is. Dobelli noemt dat sociaal bewijs. Het kan nuttig zijn, bijvoorbeeld bij het kiezen van een restaurant. Maar het kan ook misgaan, vooral bij hypes en bellen. Als iedereen iets doet, is dat geen bewijs dat het slim is. Beleggers kopen soms enkel omdat anderen kopen. Wees dus extra kritisch wanneer iedereen hetzelfde denkt.",
+      "kernzin": "Wat veel mensen doen, is niet automatisch slim.",
+      "voorbeelden": [
+        "Je kiest een restaurant omdat het vol zit.",
+        "Je koopt een aandeel omdat iedereen erover praat.",
+        "Je volgt een dieet omdat veel vrienden het volgen.",
+        "Je kijkt naar een serie omdat iedereen erover praat."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,95 +114,190 @@
     },
     {
       "id": "the-art-of-thinking-clearly-05",
-      "kop": "Beschikbaarheidsdrift",
-      "kernzin": "We schatten iets waarschijnlijker in als we er gemakkelijk aan denken.",
-      "uitleg": "Dramatische nieuwsberichten maken een risico groter dan het is. Wie cijfers raadpleegt, schat beter in.",
-      "voorbeeld": "Je denkt dat vliegen gevaarlijk is na een nieuwsbericht.",
-      "onthoud": "Check cijfers.",
+      "kop": "De sunk-costfout",
+      "uitleg": "Een sunk cost is een kost die je al gemaakt hebt en niet meer terugkrijgt. Dobelli zegt dat we die vaak meewegen in beslissingen. We willen niet 'verspillen' wat we al investeerden. Zo kijk je een slechte film uit omdat je betaald hebt. Rationeel is enkel de toekomst belangrijk. Vraag je af: zou ik dit nu nog starten? Zo niet, stop dan.",
+      "kernzin": "Verloren kosten horen niet mee te beslissen.",
+      "voorbeelden": [
+        "Je kijkt een slechte film uit omdat je betaald hebt.",
+        "Je blijft in een mislukt project omdat je er al veel tijd in stak.",
+        "Je eet je bord leeg terwijl je vol zit.",
+        "Je blijft in een relatie omdat je al zoveel jaren samen bent."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat doet beschikbaarheidsdrift?",
+          "vraag": "Wat is de sunk-costfout?",
           "opties": [
-            "Het verlaagt je angst.",
-            "Het maakt opvallende gebeurtenissen waarschijnlijker dan ze zijn.",
-            "Het maakt ons rationeel."
+            "Alles verkopen.",
+            "Doorgaan om wat je al investeerde.",
+            "Te weinig investeren."
           ],
           "juist": 1,
-          "feedback": "Cijfers corrigeren dit."
+          "feedback": "Kijk vooruit, niet achterom."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-06",
-      "kop": "Verliesaversie",
-      "kernzin": "Verlies voelt erger dan winst goed voelt.",
-      "uitleg": "Daardoor blijven we te lang vasthouden aan wat we hebben. Realiseer je dat en weeg zakelijk af.",
-      "voorbeeld": "Je houdt een aandeel vast om niet te moeten verliezen.",
-      "onthoud": "Weeg koel af.",
+      "kop": "Wederkerigheid",
+      "uitleg": "Als iemand iets voor je doet, voel je je verplicht iets terug te doen. Dobelli noemt dit wederkerigheid. Het is nuttig voor samenwerking. Maar het wordt gebruikt in verkoop: een gratis staaltje maakt je gevoelig om te kopen. Dat gaat zelfs op als je het niet gevraagd hebt. Herken dat gevoel en vraag je af of de gift echt belangeloos is. Je mag een gift aanvaarden zonder iets te hoeven kopen.",
+      "kernzin": "Een gratis gift kan je subtiel verplichten.",
+      "voorbeelden": [
+        "Een verkoper geeft een gratis proefmonster en je koopt toch.",
+        "Een collega helpt je en je voelt je schuldig tot je iets terugdoet.",
+        "Een liefdadigheidsorganisatie stuurt kaartjes en vraagt dan een gift.",
+        "Je zegt vriendelijk nee ondanks een geschenk."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat zegt verliesaversie?",
+          "vraag": "Wat is wederkerigheid?",
           "opties": [
-            "Winst en verlies voelen gelijk.",
-            "We houden van risico.",
-            "Een verlies weegt zwaarder dan een gelijke winst."
+            "Een wetgeving.",
+            "Een belasting.",
+            "Het gevoel iets terug te moeten doen na een gunst."
           ],
           "juist": 2,
-          "feedback": "Besef dat je oordeel scheef staat."
+          "feedback": "Het wordt vaak gebruikt in marketing."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-07",
-      "kop": "Ankereffect",
-      "kernzin": "Een eerste getal beïnvloedt je oordeel, ook als het willekeurig is.",
-      "uitleg": "Onderhandelaars gebruiken dit: de eerste prijs bepaalt het verloop. Bedenk zelf je waarde voor je het getal hoort.",
-      "voorbeeld": "Je noemt eerst je gewenste loon.",
-      "onthoud": "Pas op voor het eerste getal.",
+      "kop": "Bevestigingsdrift",
+      "uitleg": "We zoeken en onthouden vooral informatie die onze mening bevestigt. Dobelli noemt dit de moeder van alle denkfouten. Wie een idee heeft, vindt er altijd bewijs voor. Tegenargumenten vallen weg of worden afgewezen. Dat maakt je overtuigd, maar niet noodzakelijk gelijk. Zoek bewust naar bewijs dat je mening tegenspreekt. Schrijf je overtuigingen op en test ze.",
+      "kernzin": "Zoek actief naar bewijs tegen je eigen mening.",
+      "voorbeelden": [
+        "Je leest enkel artikels die je gelijk geven.",
+        "Je volgt alleen mensen die denken zoals jij.",
+        "Je gelooft een gerucht omdat het past bij je beeld.",
+        "Je vraagt een collega om je plan kritisch te bekijken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is het ankereffect?",
+          "vraag": "Wat doen we bij bevestigingsdrift?",
           "opties": [
-            "Een eerste getal stuurt je oordeel.",
-            "Je negeert getallen.",
-            "Je rekent altijd zorgvuldig."
+            "We zoeken wat onze mening bevestigt.",
+            "We zoeken altijd het tegendeel.",
+            "We vergeten alles."
           ],
           "juist": 0,
-          "feedback": "Bepaal je eigen waarde vooraf."
+          "feedback": "Test je ideeën tegen kritiek."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-08",
-      "kop": "Overmoed",
-      "kernzin": "We overschatten onze kennis en kunnen.",
-      "uitleg": "Mensen denken vaak dat ze beter zijn dan gemiddeld. Plan daarom met marge en vraag feedback.",
-      "voorbeeld": "Je plant meer tijd in dan je denkt nodig te hebben.",
-      "onthoud": "Maak ruimte voor fouten.",
+      "kop": "Autoriteitsbias",
+      "uitleg": "We hebben de neiging experts en leiders te geloven. Dobelli waarschuwt dat autoriteit geen bewijs is. Ook deskundigen vergissen zich, vooral buiten hun terrein. Titels en pakken maken indruk. Vraag je af waarop iemand zijn uitspraak baseert. Kijk of er bewijs is, niet enkel een status. Respect voor autoriteit mag, blind vertrouwen niet.",
+      "kernzin": "Een titel is geen bewijs.",
+      "voorbeelden": [
+        "Een arts adviseert iets buiten zijn specialiteit en je neemt het aan.",
+        "Een bekende CEO voorspelt de economie en je gelooft het.",
+        "Je volgt een bevel zonder na te denken.",
+        "Je vraagt naar de bronnen achter een advies."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat is een gevolg van overmoed?",
+          "vraag": "Wat is autoriteitsbias?",
           "opties": [
-            "Je werkt trager.",
-            "Je plant te krap.",
-            "Je durft niets."
+            "Te weinig vertrouwen in iedereen.",
+            "Te veel vertrouwen in iemand met een titel of status.",
+            "Alles aan autoriteit overlaten."
           ],
           "juist": 1,
-          "feedback": "Overschatting kost tijd en geld."
+          "feedback": "Vraag naar bewijs."
         }
       ]
     },
     {
       "id": "the-art-of-thinking-clearly-09",
-      "kop": "Toeval verklaren we als verhaal",
-      "kernzin": "We zoeken oorzaken, ook als het toeval is.",
-      "uitleg": "Ons brein houdt van verhalen. Daardoor leggen we verbanden die er niet zijn. Wees voorzichtig met uitleg achteraf.",
-      "voorbeeld": "Je denkt dat een rode sok geluk bracht.",
-      "onthoud": "Niet alles heeft een reden.",
+      "kop": "Contrastfout",
+      "uitleg": "We beoordelen dingen in vergelijking met iets anders. Dobelli noemt dat de contrastfout. Een jas van 200 euro lijkt goedkoop naast een van 800 euro. Verkopers gebruiken dit door eerst iets duurs te tonen. Ook een kleine toeslag lijkt klein bij een grote aankoop. Kijk naar de absolute waarde, niet enkel naar het verschil. Zo koop je bewuster.",
+      "kernzin": "Beoordeel prijzen en keuzes los van het contrast.",
+      "voorbeelden": [
+        "Een tweede autouitrusting van 1.000 euro lijkt weinig bij een auto van 30.000.",
+        "Een middelmatig huis ziet er goed uit na twee slechte.",
+        "Je vindt een aanbieding goed omdat de 'oude prijs' hoger was.",
+        "Je vraagt je af of je het product ook zou kopen zonder vergelijking."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de contrastfout?",
+          "opties": [
+            "Een kleuroordeel.",
+            "Een rekenfout.",
+            "Iets beoordelen enkel in vergelijking met iets anders."
+          ],
+          "juist": 2,
+          "feedback": "Kijk naar absolute waarde."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-10",
+      "kop": "Beschikbaarheidsbias",
+      "uitleg": "We schatten kansen op basis van wat we gemakkelijk voor ons zien. Dramatische gebeurtenissen blijven beter in het geheugen hangen. Daarom lijkt een vliegtuigongeluk waarschijnlijker dan een auto-ongeval. Media versterken dit effect. Wie veel nieuws over aanslagen ziet, schat het risico hoger in. Cijfers geven een beter beeld. Let op wat je zelf vaak ziet en vraag je af of het representatief is.",
+      "kernzin": "Wat je zich makkelijk herinnert, lijkt waarschijnlijker.",
+      "voorbeelden": [
+        "Je denkt dat vliegen gevaarlijk is na een nieuwsbericht.",
+        "Je overschat het risico op een aanslag.",
+        "Je onderschat het risico op hartziekten.",
+        "Je zoekt cijfers op voor je beslist."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet beschikbaarheidsbias?",
+          "opties": [
+            "Het maakt opvallende gebeurtenissen waarschijnlijker dan ze zijn.",
+            "Het verlaagt je angst.",
+            "Het maakt ons rationeel."
+          ],
+          "juist": 0,
+          "feedback": "Cijfers corrigeren dit."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-11",
+      "kop": "Achteraf-bias",
+      "uitleg": "Als iets gebeurd is, lijkt het alsof het te voorspellen was. Dobelli noemt dit de hindsight bias. Je denkt: ik wist het. Dat gevoel is een vertekening van je geheugen. Zo leer je minder van fouten, omdat alles logisch lijkt. Schrijf voorspellingen op voor je de uitkomst kent. Dan zie je hoe vaak je het mis had.",
+      "kernzin": "Achteraf lijkt alles voorspelbaar, maar dat is een vertekening.",
+      "voorbeelden": [
+        "Na een beurskrach zeg je: dat zag ik aankomen.",
+        "Na een verkiezing zeg je: dat was duidelijk.",
+        "Je denkt na een ongeval dat het te vermijden was.",
+        "Je schrijft je verwachting op en vergelijkt later."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is achteraf-bias?",
+          "opties": [
+            "Alles vergeten.",
+            "Denken dat je het wist nadat het gebeurd is.",
+            "Een rekenfout."
+          ],
+          "juist": 1,
+          "feedback": "Noteer voorspellingen vooraf."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-12",
+      "kop": "Verhaalbias",
+      "uitleg": "We houden van verhalen. Een samenhangend verhaal voelt waar. Dobelli zegt dat we daardoor gebeurtenissen te netjes verklaren. De werkelijkheid is vaak rommeliger en toevalliger. Een bedrijf slaagde 'omdat de oprichter zo visionair was', maar ook geluk speelde mee. Wees voorzichtig met eenvoudige oorzaken. Vraag wat er ontbreekt in het verhaal.",
+      "kernzin": "Een mooi verhaal is niet per se de volledige waarheid.",
+      "voorbeelden": [
+        "Je leest een succesverhaal en vergeet het toeval.",
+        "Je legt een ruzie uit met één duidelijke schuldige.",
+        "Je hoort een nieuwsfeit met een simpele oorzaak.",
+        "Je vraagt wat het verhaal niet vertelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -202,27 +313,381 @@
       ]
     },
     {
-      "id": "the-art-of-thinking-clearly-10",
-      "kop": "Minder is vaak meer",
-      "kernzin": "Een keuzeoverload verlamt; beperk je opties.",
-      "uitleg": "Veel opties maken beslissen moeilijker en je tevredenheid lager. Bepaal vooraf wat je wil en kies dan.",
-      "voorbeeld": "Je kiest uit drie opties in plaats van dertig.",
-      "onthoud": "Beperk je keuzes.",
+      "id": "the-art-of-thinking-clearly-13",
+      "kop": "Overmoed",
+      "uitleg": "We overschatten onze kennis en onze capaciteiten. Dobelli verwijst naar studies waarin de meeste mensen zichzelf boven gemiddeld inschatten. Dat kan niet voor iedereen. Overmoed leidt tot te krappe planningen en te grote risico's. Experts zijn er niet immuun voor. Plan met marge en vraag feedback. Een beetje twijfel beschermt je.",
+      "kernzin": "We overschatten wat we weten en kunnen.",
+      "voorbeelden": [
+        "Je plant een project veel te kort.",
+        "Je denkt dat je een examen zonder voorbereiding haalt.",
+        "Je investeert te veel in één idee.",
+        "Je rekent extra tijd in voor onvoorziene dingen."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een gevolg van overmoed?",
+          "opties": [
+            "Je plant te krap.",
+            "Je werkt trager.",
+            "Je durft niets."
+          ],
+          "juist": 0,
+          "feedback": "Overschatting kost tijd en geld."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-14",
+      "kop": "Illusie van controle",
+      "uitleg": "We denken vaak meer invloed te hebben dan we hebben. Mensen gooien dobbelstenen harder als ze hogere getallen willen. Dobelli noemt dat de illusie van controle. Het geeft een geruststellend gevoel, maar kan tot slechte keuzes leiden. Beleg bijvoorbeeld niet te veel op basis van 'ik heb het door'. Maak onderscheid tussen wat je kan beïnvloeden en wat niet. Dat is ook een stoïcijns principe.",
+      "kernzin": "Onderscheid wat je kan sturen van wat toeval is.",
+      "voorbeelden": [
+        "Je denkt dat je een loterij kan beïnvloeden door je nummers zelf te kiezen.",
+        "Je gelooft dat je het weer kan sturen met een ritueel.",
+        "Je voelt je veiliger achter het stuur dan als passagier.",
+        "Je maakt een lijst van wat jij beïnvloedt en wat niet."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de illusie van controle?",
+          "opties": [
+            "Echte controle.",
+            "Denken dat je meer invloed hebt dan je echt hebt.",
+            "Controle verliezen."
+          ],
+          "juist": 1,
+          "feedback": "Je bepaalt wat je kan sturen."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-15",
+      "kop": "Prikkels sturen gedrag",
+      "uitleg": "Mensen reageren sterk op beloningen. Dobelli noemt dit de incentive-super-response. Als een beloning verkeerd is ingesteld, krijg je ongewenst gedrag. Een bonus voor het aantal verkochte producten kan oneerlijke verkoop uitlokken. Wie het systeem begrijpt, kan gedrag beter verklaren. Bij elke regel moet je vragen welk gedrag hij beloont. Zo vermijd je averechtse effecten.",
+      "kernzin": "Mensen doen wat beloond wordt, ook als dat niet de bedoeling is.",
+      "voorbeelden": [
+        "Een bonus per verkoop zorgt voor agressieve verkoop.",
+        "Een premie op rattenstaarten leidt tot het kweken van ratten.",
+        "Een leerkracht geeft 'makkelijke' punten omdat resultaten tellen.",
+        "Je ontwerpt beloning die past bij het gewenste gedrag."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevaar van verkeerde prikkels?",
+          "opties": [
+            "Mensen doen niets.",
+            "Mensen werken harder.",
+            "Mensen vertonen ongewenst gedrag dat wel beloond wordt."
+          ],
+          "juist": 2,
+          "feedback": "Denk na over wat je beloont."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-16",
+      "kop": "Regressie naar het gemiddelde",
+      "uitleg": "Extreme resultaten worden meestal gevolgd door minder extreme. Dobelli noemt dat regressie naar het gemiddelde. Een slechte dag wordt meestal vanzelf beter. Wie dan iets doet, denkt dat dat hielp. Dat kan een verkeerde verklaring zijn. Ook een recordjaar wordt zelden herhaald. Houd er rekening mee voor je een oorzaak aanwijst.",
+      "kernzin": "Na een uitschieter komt meestal iets gewoners.",
+      "voorbeelden": [
+        "Pijn na een extreme piek gaat vanzelf wat weg, ook zonder behandeling.",
+        "Een toprestatie wordt gevolgd door een gewone.",
+        "Je denkt dat een straf hielp, maar het resultaat verbeterde vanzelf.",
+        "Je wacht af voor je conclusies trekt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is regressie naar het gemiddelde?",
+          "opties": [
+            "Extreme waarden worden meestal gevolgd door normalere.",
+            "Alles wordt slechter.",
+            "Alles blijft gelijk."
+          ],
+          "juist": 0,
+          "feedback": "Je ziet oorzaak waar toeval speelt."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-17",
+      "kop": "Keuzestress",
+      "uitleg": "Meer keuze lijkt beter, maar Dobelli wijst op de keerzijde. Bij veel opties wordt beslissen moeilijker. Je twijfelt langer en bent achteraf minder tevreden. Je denkt aan wat je gemist hebt. Beperk daarom je opties. Bepaal vooraf wat je belangrijk vindt. Kies dan het eerste dat goed genoeg is.",
+      "kernzin": "Minder opties maken beslissen vaak makkelijker en tevredener.",
+      "voorbeelden": [
+        "Je kiest uit drie opties in plaats van dertig.",
+        "Je bepaalt vooraf je criteria voor een nieuwe laptop.",
+        "Je kiest het eerste huis dat aan alles voldoet.",
+        "Je beperkt het aantal reviews dat je leest."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat helpt bij keuzestress?",
           "opties": [
-            "Het aantal opties beperken.",
             "Meer opties zoeken.",
+            "Het aantal opties beperken.",
             "Niet kiezen."
           ],
-          "juist": 0,
+          "juist": 1,
           "feedback": "Een vooraf bepaald criterium helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-18",
+      "kop": "Bezitseffect",
+      "uitleg": "We waarderen dingen meer zodra we ze bezitten. Dobelli noemt dit het bezitseffect. Je vraagt meer voor je tweedehandsauto dan je er zelf voor zou betalen. Dat maakt verkopen en opruimen moeilijk. Vraag je af of je het ding zou kopen als je het nu niet had. Zo krijg je een zakelijker beeld.",
+      "kernzin": "We overwaarderen wat van ons is.",
+      "voorbeelden": [
+        "Je vraagt te veel voor je gebruikte fiets.",
+        "Je kan je kleren niet wegdoen.",
+        "Je vindt je eigen idee beter dan dat van anderen.",
+        "Je vraagt: zou ik dit nu kopen?"
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het bezitseffect?",
+          "opties": [
+            "Je geeft minder waarde aan bezit.",
+            "Je koopt altijd meer.",
+            "Je geeft meer waarde aan wat je bezit."
+          ],
+          "juist": 2,
+          "feedback": "Een zakelijke vraag helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-19",
+      "kop": "Groepsdenken",
+      "uitleg": "In een groep wil iedereen erbij horen. Zo ontstaat groepsdenken: niemand durft het tegen te spreken. Dobelli geeft historische voorbeelden van groepen die slechte beslissingen namen. Een leider die enkel instemming wil, versterkt dit. Een goede tegenmaatregel is een aangewezen criticus. Laat iedereen eerst individueel een mening opschrijven. Zo komen verschillende ideeën boven.",
+      "kernzin": "Een groep zonder tegenspraak maakt vaak slechte beslissingen.",
+      "voorbeelden": [
+        "Niemand durft het plan van de baas te bekritiseren.",
+        "Je vraagt iedereen eerst schriftelijk zijn mening.",
+        "Je wijst iemand aan om de rol van criticus te spelen.",
+        "Je laat ook een buitenstaander meekijken."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is groepsdenken?",
+          "opties": [
+            "Een groep die uit harmonie niet meer kritisch denkt.",
+            "Een goed teamgevoel.",
+            "Een brainstormmethode."
+          ],
+          "juist": 0,
+          "feedback": "Tegenspraak helpt."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-20",
+      "kop": "Schaarste",
+      "uitleg": "Wat zeldzaam of bijna uitverkocht is, lijkt waardevoller. Dobelli noemt dit de schaarstefout. Marketeers gebruiken 'laatste kans' en 'nog twee beschikbaar'. Dat zet je onder druk om snel te kopen. Je hoeft niet mee te gaan. Vraag je af of je het ook zou willen als er genoeg van was. Neem tijd voor de beslissing.",
+      "kernzin": "Schaarste maakt iets aantrekkelijker dan het is.",
+      "voorbeelden": [
+        "Een webshop meldt 'nog 2 beschikbaar'.",
+        "Een aanbieding is maar vandaag geldig.",
+        "Je wil een product vooral omdat het bijna uitverkocht is.",
+        "Je slaapt er een nacht over voor je koopt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe reageren we op schaarste?",
+          "opties": [
+            "We kopen minder.",
+            "We vinden iets waardevoller en willen sneller kopen.",
+            "We negeren het."
+          ],
+          "juist": 1,
+          "feedback": "Neem tijd om te beslissen."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-21",
+      "kop": "Negeren van de basisfrequentie",
+      "uitleg": "We vergeten hoe vaak iets in het algemeen voorkomt. Dobelli geeft het voorbeeld van een zeldzame ziekte en een testje dat 90% juist is. Een positieve test is dan nog steeds meestal een vals alarm. Dat is moeilijk te voelen, maar het volgt uit cijfers. Kijk daarom altijd eerst hoe vaak iets voorkomt. Pas dan beoordeel je het nieuwe bewijs.",
+      "kernzin": "Kijk eerst hoe vaak iets in het algemeen voorkomt.",
+      "voorbeelden": [
+        "Een positieve test voor een zeldzame ziekte is vaak een vals alarm.",
+        "Je denkt dat iemand met een bril een bibliothecaris is, terwijl er veel meer verkopers zijn.",
+        "Je schrikt van een nieuwsbericht over een zeldzaam risico.",
+        "Je zoekt de basiskans op."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het gevaar van de basisfrequentie negeren?",
+          "opties": [
+            "Je rekent altijd goed.",
+            "Je onderschat alles.",
+            "Je overschat zeldzame gebeurtenissen na nieuw bewijs."
+          ],
+          "juist": 2,
+          "feedback": "Begin met de algemene kans."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-22",
+      "kop": "Gokkersfout",
+      "uitleg": "Na vijf keer rood denken mensen dat zwart 'aan de beurt' is. Dobelli noemt dit de gokkersfout. Bij een eerlijke roulette is elke draai onafhankelijk. Het verleden heeft geen invloed op de volgende uitkomst. Toch voelt het anders. Dit speelt ook bij beleggen en sport. Wees alert wanneer je 'het moet nu eens keren' denkt.",
+      "kernzin": "Bij toeval heeft het verleden geen invloed op de volgende kans.",
+      "voorbeelden": [
+        "Je denkt dat na vijf keer munt kop nu volgt.",
+        "Je gelooft dat een slechte reeks wel moet keren.",
+        "Je doet mee aan een loterij omdat je 'al zo lang verliest'.",
+        "Je weet dat elke worp onafhankelijk is."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de gokkersfout?",
+          "opties": [
+            "Denken dat een uitkomst 'aan de beurt' is na een reeks.",
+            "Altijd verliezen.",
+            "Slim gokken."
+          ],
+          "juist": 0,
+          "feedback": "Onafhankelijke gebeurtenissen blijven onafhankelijk."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-23",
+      "kop": "Ankereffect",
+      "uitleg": "Een getal dat je net hoort, beïnvloedt je schatting. Dobelli noemt dat het ankereffect. Een eerste prijs bepaalt de verwachting voor de rest. Dat gebeurt ook als het getal willekeurig is. Bij onderhandelingen heeft wie eerst een getal noemt vaak voordeel. Bedenk daarom eerst zelf wat iets waard is. Zoek daarna pas vergelijkingen.",
+      "kernzin": "Een eerste getal stuurt je oordeel.",
+      "voorbeelden": [
+        "De eerste prijs op een markt bepaalt de rest van de onderhandeling.",
+        "Een duur product maakt een ander lijken goedkoop.",
+        "Je noemt eerst je wensloon.",
+        "Je bepaalt je eigen waarde voor je prijzen bekijkt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het ankereffect?",
+          "opties": [
+            "Je negeert getallen.",
+            "Een eerste getal stuurt je oordeel.",
+            "Je rekent altijd zorgvuldig."
+          ],
+          "juist": 1,
+          "feedback": "Bepaal je eigen waarde vooraf."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-24",
+      "kop": "Verliesaversie",
+      "uitleg": "Verlies voelt erger dan winst goed voelt. Dobelli noemt dat verliesaversie. Mensen houden daarom vast aan wat ze hebben, ook als dat niet verstandig is. Bij beleggen verkoop je verliezers te laat en winnaars te snel. Realiseer je dat je oordeel scheef staat. Bekijk een beslissing alsof je neutraal bent.",
+      "kernzin": "Een verlies weegt zwaarder dan een gelijke winst.",
+      "voorbeelden": [
+        "Je houdt een aandeel vast om niet te moeten verliezen.",
+        "Je neemt geen kans op iets beters uit angst iets te verliezen.",
+        "Je weigert een eerlijke ruil omdat je iets inlevert.",
+        "Je beslist alsof je het ding niet bezat."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt verliesaversie?",
+          "opties": [
+            "Winst en verlies voelen gelijk.",
+            "We houden van risico.",
+            "Een verlies weegt zwaarder dan een gelijke winst."
+          ],
+          "juist": 2,
+          "feedback": "Besef dat je oordeel scheef staat."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-25",
+      "kop": "Fundamentele attributiefout",
+      "uitleg": "Als iemand anders iets fout doet, zien we vooral zijn karakter. Als wij het doen, zien we de omstandigheden. Dobelli noemt dit de fundamentele attributiefout. Een collega is te laat omdat hij 'lui is'. Jij bent te laat door 'het verkeer'. Dat maakt ons te streng voor anderen. Vraag eerst welke omstandigheden meespelen.",
+      "kernzin": "Wij verklaren eigen fouten met omstandigheden, die van anderen met karakter.",
+      "voorbeelden": [
+        "Je collega komt te laat en je denkt: slordig.",
+        "Jij komt te laat en je zegt: verkeer.",
+        "Je beoordeelt een kassier als onvriendelijk na één slechte dag.",
+        "Je vraagt wat er bij de ander speelt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de fundamentele attributiefout?",
+          "opties": [
+            "Fouten van anderen aan hun karakter toeschrijven.",
+            "Fouten van jezelf aan je karakter toeschrijven.",
+            "Nooit fouten zien."
+          ],
+          "juist": 0,
+          "feedback": "Kijk eerst naar omstandigheden."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-26",
+      "kop": "Cognitieve dissonantie: zure druiven",
+      "uitleg": "Als we iets niet kunnen bereiken, verlagen we de waarde ervan. Dat is het verhaal van de vos en de zure druiven. Dobelli noemt dat cognitieve dissonantie. Zo beschermen we ons gevoel. We rechtvaardigen een keuze achteraf, ook als ze slecht was. Het is begrijpelijk, maar je leert er niets van. Bekijk keuzes eerlijk en geef toe wanneer je er naast zat.",
+      "kernzin": "We verkleinen een afgewezen doel om ons beter te voelen.",
+      "voorbeelden": [
+        "Je zegt dat je die job toch niet wou nadat je afgewezen werd.",
+        "Je verdedigt een dure aankoop ook al is ze slecht.",
+        "Je zegt: roken is niet zo schadelijk.",
+        "Je erkent dat je een slechte keuze maakte."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is cognitieve dissonantie?",
+          "opties": [
+            "Een medische ziekte.",
+            "Je past je mening aan om een spanning te verkleinen.",
+            "Een vorm van geheugenverlies."
+          ],
+          "juist": 1,
+          "feedback": "Eerlijkheid helpt leren."
+        }
+      ]
+    },
+    {
+      "id": "the-art-of-thinking-clearly-27",
+      "kop": "Besluitmoeheid",
+      "uitleg": "Beslissen kost energie. Dobelli zegt dat je na veel beslissingen slechter kiest. Rechters, artsen en managers maken tegen het einde van de dag vaker de makkelijkste keuze. Plan belangrijke beslissingen daarom vroeg op de dag. Beperk onbelangrijke keuzes, bijvoorbeeld door routines. Zo houd je energie over. Een korte pauze en iets eten helpen ook.",
+      "kernzin": "Belangrijke beslissingen neem je best als je uitgerust bent.",
+      "voorbeelden": [
+        "Je kiest 's ochtends wat je gaat doen, niet na een lange dag.",
+        "Je eet elke dag hetzelfde ontbijt om een keuze te sparen.",
+        "Je legt je kleren de avond voordien klaar.",
+        "Je neemt een pauze voor een grote beslissing."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer beslis je best over belangrijke dingen?",
+          "opties": [
+            "Als je moe bent.",
+            "Zo laat mogelijk.",
+            "Als je uitgerust bent."
+          ],
+          "juist": 2,
+          "feedback": "Beslissen kost energie."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

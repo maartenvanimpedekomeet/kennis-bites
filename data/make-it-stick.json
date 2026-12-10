@@ -14,11 +14,15 @@
   "ideeen": [
     {
       "id": "make-it-stick-01",
-      "kop": "Herhalen door lezen werkt slecht",
-      "kernzin": "Een tekst opnieuw lezen geeft een valse indruk van kennis.",
-      "uitleg": "Door vertrouwdheid denk je dat je het kent. Maar als je het moet oproepen, blijkt het niet te zitten.",
-      "voorbeeld": "Je leest je samenvatting drie keer en toch weet je het niet.",
-      "onthoud": "Lezen is geen leren.",
+      "kop": "Herlezen werkt slecht",
+      "uitleg": "Veel studenten leren door een tekst te herlezen en te markeren. De auteurs tonen dat dit een misleidende strategie is. Door vertrouwdheid denk je dat je het kent. Zodra je het zonder boek moet oproepen, blijkt dat niet zo te zijn. Het voelt productief, maar het resultaat is zwak. Het geeft een illusie van kennis. Betere strategieën vragen meer moeite.",
+      "kernzin": "Herlezen geeft het gevoel dat je het kent, zonder dat het blijft hangen.",
+      "voorbeelden": [
+        "Je leest je samenvatting drie keer en toch weet je het niet.",
+        "Je markeert een hele pagina geel en onthoudt weinig.",
+        "Je herkent de uitleg maar kan ze niet zelf geven.",
+        "Je denkt dat je klaar bent omdat alles bekend klinkt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -35,11 +39,15 @@
     },
     {
       "id": "make-it-stick-02",
-      "kop": "Testen is leren",
-      "kernzin": "Jezelf overhoren versterkt je geheugen meer dan nog eens lezen.",
-      "uitleg": "Terugroepen uit je geheugen kost moeite, en precies die moeite maakt dat de kennis blijft hangen.",
-      "voorbeeld": "Je sluit het boek en schrijft op wat je weet.",
-      "onthoud": "Haal het op uit je hoofd.",
+      "kop": "Jezelf testen versterkt het geheugen",
+      "uitleg": "Het sterkste leereffect komt van het ophalen van informatie uit je geheugen. Dat heet retrieval practice. Je legt je boek weg en probeert uit je hoofd te zeggen wat je geleerd hebt. Dat kost moeite, maar net daardoor blijft de kennis beter hangen. Een kleine proef na een les werkt beter dan opnieuw lezen. Ook als je het fout hebt, leer je ervan. Het toont wat je nog niet weet.",
+      "kernzin": "Ophalen uit je geheugen werkt beter dan herlezen.",
+      "voorbeelden": [
+        "Je sluit het boek en schrijft op wat je weet.",
+        "Je maakt flashcards en overhoort jezelf.",
+        "Je legt een vriend uit wat je net geleerd hebt.",
+        "Je doet een proefexamen voor het echte."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -57,10 +65,14 @@
     {
       "id": "make-it-stick-03",
       "kop": "Spreid je oefening",
-      "kernzin": "Verdeel leren over meerdere dagen in plaats van alles in één keer.",
-      "uitleg": "Als je tussendoor wat vergeet en dan weer ophaalt, blijft de kennis langer zitten. Blokstudie geeft snelle maar vluchtige resultaten.",
-      "voorbeeld": "Je studeert elke dag een half uur in plaats van een nacht ervoor.",
-      "onthoud": "Spreid, niet blokken.",
+      "uitleg": "Leren in één keer, vlak voor een toets, geeft snel resultaat maar het verdwijnt ook snel. De auteurs raden aan te spreiden. Studeer korte sessies over meerdere dagen. Tussendoor vergeet je een stuk, en het opnieuw ophalen versterkt het geheugen. Het voelt lastiger dan blokstudie, maar het werkt beter. Gebruik een planning met vaste momenten.",
+      "kernzin": "Spreid leren over dagen in plaats van alles in één keer.",
+      "voorbeelden": [
+        "Je studeert elke dag een half uur in plaats van één nacht.",
+        "Je herhaalt oude stof elke week kort.",
+        "Je plant herhaling een dag, een week en een maand later.",
+        "Je oefent een instrument vijf keer per week korter."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -77,11 +89,15 @@
     },
     {
       "id": "make-it-stick-04",
-      "kop": "Wissel af",
-      "kernzin": "Meng soorten oefeningen in plaats van steeds hetzelfde te herhalen.",
-      "uitleg": "Afwisselen voelt moeilijker, maar je leert beter kiezen welke aanpak past. Dat blijkt uit studies bij bijvoorbeeld sport en wiskunde.",
-      "voorbeeld": "Je mengt breuken, procenten en meetkunde in één oefenreeks.",
-      "onthoud": "Meng het door elkaar.",
+      "kop": "Wissel af: mix je oefeningen",
+      "uitleg": "Bij gemengd oefenen wissel je verschillende soorten opgaven af in plaats van één type te herhalen. Dat voelt moeilijker en traag. Toch leer je beter kiezen welke aanpak bij een probleem past. De auteurs verwijzen naar studies bij wiskunde en sport. Een basketbalspeler die verschillende afstanden mixt, leert beter dan iemand die één afstand herhaalt. Dit noemt men interleaving.",
+      "kernzin": "Meng soorten oefeningen om beter te leren kiezen en toepassen.",
+      "voorbeelden": [
+        "Je mengt breuken, procenten en meetkunde in één oefenreeks.",
+        "Je oefent verschillende worpen in je trainingen.",
+        "Je wisselt grammatica en woordenschat af.",
+        "Je mixt opgaven van verschillende hoofdstukken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -99,10 +115,14 @@
     {
       "id": "make-it-stick-05",
       "kop": "Wenselijke moeilijkheden",
-      "kernzin": "Leren mag wat inspanning kosten; dat maakt het duurzamer.",
-      "uitleg": "Bjork noemt dit 'desirable difficulties'. Als leren te makkelijk lijkt, is het vaak oppervlakkig.",
-      "voorbeeld": "Je legt zelf uit wat je geleerd hebt in plaats van het enkel te lezen.",
-      "onthoud": "Wat moeite kost, blijft hangen.",
+      "uitleg": "Psycholoog Robert Bjork noemt het 'desirable difficulties'. Dat zijn moeilijkheden bij het leren die resultaat geven. Als iets te makkelijk gaat, wordt het vaak oppervlakkig geleerd. Een beetje moeite maakt het duurzamer. Niet elke moeilijkheid is nuttig: het moet haalbaar zijn. De uitdaging is dat leerlingen vaak de makkelijkste route verkiezen. Zorg voor een balans.",
+      "kernzin": "Een beetje inspanning bij het leren maakt het duurzamer.",
+      "voorbeelden": [
+        "Je legt zelf uit wat je geleerd hebt in plaats van het enkel te lezen.",
+        "Je probeert eerst een oefening alleen voor je de uitleg leest.",
+        "Je test jezelf zonder je notities.",
+        "Je spreidt je leren in plaats van het te blokken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -119,11 +139,15 @@
     },
     {
       "id": "make-it-stick-06",
-      "kop": "Foutjes zijn leerkansen",
-      "kernzin": "Fouten maken en corrigeren helpt je beter te leren dan alles meteen goed doen.",
-      "uitleg": "Wie eerst probeert een antwoord te geven, leert daarna beter de juiste uitleg. Zorg wel voor snelle feedback.",
-      "voorbeeld": "Je probeert een vraag eerst zonder het antwoord op te zoeken.",
-      "onthoud": "Probeer eerst zelf.",
+      "kop": "Fouten zijn leerkansen",
+      "uitleg": "Fouten maken is niet erg zolang je er daarna feedback op krijgt. De auteurs tonen dat leerlingen die eerst een antwoord proberen te geven, daarna de uitleg beter onthouden. Ook een fout antwoord bereidt je voor op het juiste. Daarom werkt een quiz vóór de les goed. Zorg wel dat de juiste uitleg snel volgt. Zo blijft de fout niet hangen.",
+      "kernzin": "Eerst proberen, dan feedback, versterkt het leren.",
+      "voorbeelden": [
+        "Je probeert een vraag eerst zonder het antwoord op te zoeken.",
+        "Je doet een quiz voor een nieuw hoofdstuk.",
+        "Je bekijkt na een toets elke fout.",
+        "Je vraagt feedback na een oefening."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -141,10 +165,14 @@
     {
       "id": "make-it-stick-07",
       "kop": "Verbind nieuwe kennis met oude",
-      "kernzin": "Koppel wat je leert aan wat je al weet.",
-      "uitleg": "Door verbanden te leggen, vormt je brein een netwerk. Dat maakt terugvinden makkelijker.",
-      "voorbeeld": "Je legt een nieuw begrip uit aan de hand van een voorbeeld uit je werk.",
-      "onthoud": "Maak verbindingen.",
+      "uitleg": "Elaboratie betekent dat je nieuwe stof in je eigen woorden uitlegt en verbindt met wat je al weet. Door verbanden te leggen vormt je brein een netwerk. Dat maakt terugvinden gemakkelijker. Gebruik voorbeelden uit je eigen leven. Leg uit waarom iets zo is en hoe het past bij andere dingen. Dat diepere verwerken blijft langer hangen dan lezen.",
+      "kernzin": "Betekenis en verbanden maken onthouden makkelijker.",
+      "voorbeelden": [
+        "Je legt een nieuw begrip uit aan de hand van een voorbeeld uit je werk.",
+        "Je vraagt je af hoe een idee past bij iets wat je al kent.",
+        "Je maakt een mindmap met verbanden.",
+        "Je legt iets uit aan een kind."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -162,10 +190,14 @@
     {
       "id": "make-it-stick-08",
       "kop": "Leerstijlen zijn een mythe",
-      "kernzin": "Het is niet bewezen dat leren beter werkt in je 'eigen stijl'.",
-      "uitleg": "De auteurs zeggen dat het bewijs voor leerstijlen zwak is. Wel is het nuttig om informatie op meerdere manieren aan te bieden.",
-      "voorbeeld": "Je gebruikt tekst, beeld en voorbeeld samen.",
-      "onthoud": "Combineer werkvormen.",
+      "uitleg": "Het idee dat iedereen een eigen leerstijl heeft, bijvoorbeeld visueel of auditief, is populair. De auteurs zeggen dat het bewijs voor het nut van leerstijlen zwak is. Meestal leer je het best volgens de aard van de inhoud, niet volgens je voorkeur. Een tekening helpt bij meetkunde voor iedereen. Wel is variatie in aanpak zinvol. Bied informatie op meerdere manieren aan.",
+      "kernzin": "Het bewijs voor leerstijlen is zwak; variatie helpt wel iedereen.",
+      "voorbeelden": [
+        "Je gebruikt tekst, beeld en voorbeeld samen.",
+        "Je kiest de aanpak die bij de stof past.",
+        "Je laat leerlingen zelf uitleggen wat ze zagen.",
+        "Je gebruikt schema's bij ingewikkelde processen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -182,11 +214,15 @@
     },
     {
       "id": "make-it-stick-09",
-      "kop": "Wees voorzichtig met je gevoel van kennis",
-      "kernzin": "We overschatten wat we kunnen, vooral na korte oefening.",
-      "uitleg": "Illusies van kennis ontstaan snel. Een zelftest toont wat je écht weet.",
-      "voorbeeld": "Je doet een proeftoets en ontdekt gaten.",
-      "onthoud": "Test je kennis.",
+      "kop": "Het gevoel van kennis bedriegt",
+      "uitleg": "We schatten onze kennis vaak te hoog in. De auteurs spreken van illusies van kennis. Kort na het leren voelt alles bekend, maar later is het weg. Een zelftest toont de werkelijke stand. Vraag jezelf: kan ik dit zonder boek uitleggen? Wie zichzelf eerlijk test, kan zijn tijd beter gebruiken. Zo studeer je gerichter.",
+      "kernzin": "Een zelftest toont wat je écht weet.",
+      "voorbeelden": [
+        "Je doet een proeftoets en ontdekt gaten.",
+        "Je merkt dat je een formule niet kan toepassen.",
+        "Je legt een hoofdstuk uit zonder notities.",
+        "Je stelt je studieplan bij na een zelftest."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -203,11 +239,15 @@
     },
     {
       "id": "make-it-stick-10",
-      "kop": "Maak je kennis bruikbaar",
-      "kernzin": "Gebruik wat je leert in nieuwe situaties.",
-      "uitleg": "Door te oefenen met varianten en in andere contexten, kan je het later toepassen. Dat noemen de auteurs transfer.",
-      "voorbeeld": "Je gebruikt een leerstrategie ook voor je nieuwe hobby.",
-      "onthoud": "Oefen met variatie.",
+      "kop": "Maak je kennis bruikbaar in nieuwe situaties",
+      "uitleg": "Echt leren betekent dat je kennis kan toepassen in situaties die je niet eerder zag. Dat heet transfer. De auteurs raden aan te oefenen met variaties en in verschillende contexten. Leer ook de onderliggende regels, niet enkel voorbeelden. Zo herken je een patroon in een nieuwe vorm. Maak je kennis dus flexibel.",
+      "kernzin": "Oefen met variatie, zodat je kennis ook buiten het voorbeeld werkt.",
+      "voorbeelden": [
+        "Je gebruikt een leerstrategie ook voor je nieuwe hobby.",
+        "Je lost dezelfde soort probleem op met andere getallen.",
+        "Je past een regel toe in een nieuwe context.",
+        "Je oefent met verschillende voorbeelden."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -221,8 +261,58 @@
           "feedback": "Variatie helpt bij toepassen."
         }
       ]
+    },
+    {
+      "id": "make-it-stick-11",
+      "kop": "Ezelsbruggetjes en geheugenpaleizen",
+      "uitleg": "Een geheugentechniek is een middel om informatie te bewaren. De auteurs bespreken onder andere het geheugenpaleis. Daarbij koppel je dingen aan plekken in een bekende route. Zo kan je lijsten onthouden. Dergelijke trucs werken vooral bij losse feiten. Voor begrip en toepassing heb je nog steeds oefenen en verbanden nodig. Gebruik ze als aanvulling.",
+      "kernzin": "Geheugentechnieken helpen bij losse feiten, naast begrip.",
+      "voorbeelden": [
+        "Je koppelt elk onderdeel van een lijst aan een kamer in je huis.",
+        "Je maakt een zin met de eerste letters van woorden.",
+        "Je verzint een rijm om een datum te onthouden.",
+        "Je tekent een kaart van het onderwerp."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor zijn geheugentechnieken vooral nuttig?",
+          "opties": [
+            "Voor diep begrip alleen.",
+            "Voor het onthouden van losse feiten.",
+            "Ze vervangen oefenen."
+          ],
+          "juist": 1,
+          "feedback": "Aanvulling, geen vervanging."
+        }
+      ]
+    },
+    {
+      "id": "make-it-stick-12",
+      "kop": "Leer te leren met een groeimindset",
+      "uitleg": "Wie gelooft dat vaardigheden kunnen groeien, blijft langer proberen. De auteurs verwijzen naar het werk van Carol Dweck over groeimindset. Fouten worden dan informatie en geen oordeel over jou. Prijs inspanning en strategie, niet enkel talent. Zo durven leerlingen moeilijke taken aan. Het is een houding die je kan oefenen.",
+      "kernzin": "Wie gelooft dat hij kan groeien, blijft langer oefenen.",
+      "voorbeelden": [
+        "Je zegt: ik kan dit nog niet, in plaats van: ik kan dit niet.",
+        "Je prijst inspanning bij een kind.",
+        "Je ziet een slecht resultaat als startpunt.",
+        "Je zoekt een nieuwe strategie als iets niet lukt."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een groeimindset?",
+          "opties": [
+            "Geloven dat talent vaststaat.",
+            "Nooit fouten maken.",
+            "Geloven dat je kan verbeteren door oefenen."
+          ],
+          "juist": 2,
+          "feedback": "Dit moedigt doorzetten aan."
+        }
+      ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }

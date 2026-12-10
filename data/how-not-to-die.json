@@ -14,32 +14,40 @@
   "ideeen": [
     {
       "id": "how-not-to-die-01",
-      "kop": "Voeding beïnvloedt veel ziekten",
-      "kernzin": "Veel vaak voorkomende doodsoorzaken hangen samen met wat we eten.",
-      "uitleg": "Greger bespreekt onder meer hartziekten, kanker, diabetes en hoge bloeddruk. Volgens hem kan voeding veel risico's verlagen.",
-      "voorbeeld": "Je eet bewust meer groenten bij elke maaltijd.",
-      "onthoud": "Voeding telt mee.",
+      "kop": "Voeding is een krachtig middel",
+      "uitleg": "Greger, arts en voedingsexpert, bekijkt de vijftien meest voorkomende doodsoorzaken in de Verenigde Staten. Hij stelt dat voeding bij veel daarvan een grote rol speelt. Hij baseert zich op duizenden wetenschappelijke studies. Zijn boodschap is dat je ziektes niet enkel met medicijnen kan aanpakken, maar ook met wat je eet. Dat is een standpunt dat niet iedereen volledig deelt. Toch erkennen artsen dat voeding veel invloed heeft. Het boek wil je daar bewust van maken.",
+      "kernzin": "Wat je eet kan het risico op veel ziektes beïnvloeden.",
+      "voorbeelden": [
+        "Je kiest meer groenten in plaats van een extra portie vlees.",
+        "Je leest een etiket voor je koopt.",
+        "Je vervangt frisdrank door water.",
+        "Je vraagt je af hoe je maaltijden je hart beïnvloeden."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
           "vraag": "Wat is een kernidee van het boek?",
           "opties": [
-            "Voeding kan het risico op veel ziekten verlagen.",
+            "Voeding kan het risico op veel ziektes verlagen.",
             "Genen bepalen alles.",
             "Voeding heeft geen invloed."
           ],
           "juist": 0,
-          "feedback": "Wat je eet kan je gezondheid sturen."
+          "feedback": "Voeding is één van de belangrijkste hefbomen."
         }
       ]
     },
     {
       "id": "how-not-to-die-02",
       "kop": "Plantaardig eten staat centraal",
+      "uitleg": "Greger raadt een voeding aan met veel onbewerkte planten. Dat zijn groenten, fruit, peulvruchten, volle granen, noten en zaden. Hij vindt dat dit de beste kans geeft op een lang en gezond leven. Hij beveelt aan dierlijke producten te beperken of te vermijden. Veel voedingsorganisaties erkennen dat een goed samengestelde plantaardige voeding gezond kan zijn. Anderen vinden zijn aanbevelingen strenger dan nodig. Wie ziek is, bespreekt aanpassingen eerst met een arts.",
       "kernzin": "Greger raadt vooral onbewerkte plantaardige voeding aan.",
-      "uitleg": "Hij stelt dat een voeding rijk aan groenten, fruit, peulvruchten en volle granen het gezondst is. Dat is een standpunt dat niet iedereen deelt.",
-      "voorbeeld": "Je maakt een bonensoep met veel groenten.",
-      "onthoud": "Meer planten, minder bewerkt.",
+      "voorbeelden": [
+        "Je maakt een bonensoep met veel groenten.",
+        "Je eet havermout met fruit en noten.",
+        "Je kookt een curry met linzen.",
+        "Je neemt een salade met bonen als lunch."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -56,11 +64,15 @@
     },
     {
       "id": "how-not-to-die-03",
-      "kop": "Dagelijkse dozijn",
-      "kernzin": "Greger noemt twaalf voedingsgroepen die je dagelijks wil eten.",
-      "uitleg": "Dat zijn onder meer bonen, bessen, ander fruit, kruisbloemige groenten, groene bladgroenten, noten en zaden, kruiden en specerijen, volle granen en water.",
-      "voorbeeld": "Je eet elke dag een handvol noten.",
-      "onthoud": "Eet een breed assortiment.",
+      "kop": "Het dagelijks dozijn",
+      "uitleg": "Greger heeft een lijstje met twaalf voedselgroepen die je elke dag best eet. Het zijn bonen, bessen, ander fruit, kruisbloemige groenten, groene bladgroenten, andere groenten, lijnzaad, noten en zaden, kruiden en specerijen, volle granen, drank en beweging. Per groep geeft hij een aantal porties. Het is bedoeld als praktische checklist. Je hoeft niet alles perfect te doen. Het geeft een beeld van wat een gevarieerde, plantaardige dag kan zijn.",
+      "kernzin": "De Daily Dozen is een praktische dagelijkse checklist van twaalf groepen.",
+      "voorbeelden": [
+        "Je strooit lijnzaad over je ontbijt.",
+        "Je eet elke dag een handvol noten.",
+        "Je voegt kurkuma toe aan je soep.",
+        "Je drinkt water in plaats van suikerrijke dranken."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -78,10 +90,14 @@
     {
       "id": "how-not-to-die-04",
       "kop": "Hart en bloedvaten",
-      "kernzin": "Hartziekten zijn de nummer één doodsoorzaak, en voeding speelt een rol.",
-      "uitleg": "Greger noemt vezelrijke voeding en minder verzadigd vet als belangrijk. Hij verwijst naar studies die cholesterol en bloeddruk verlagen.",
-      "voorbeeld": "Je kiest havermout in plaats van spek.",
-      "onthoud": "Beschermend eten voor je hart.",
+      "uitleg": "Hartziekten zijn de nummer één doodsoorzaak. Greger wijst op onderzoek dat een plantaardige voeding hartziekten kan vertragen of zelfs verbeteren. Hij verwijst naar artsen zoals Caldwell Esselstyn en Dean Ornish. Hun studies tonen dat strenge plantaardige voeding verstopte vaten kan verbeteren. Het gaat om een kleine groep patiënten en een streng programma. Toch bevestigen veel studies dat vezelrijke voeding goed is voor je hart. Medicatie stop je nooit zonder je arts.",
+      "kernzin": "Vezelrijke plantaardige voeding is goed voor hart en vaten.",
+      "voorbeelden": [
+        "Je kiest havermout in plaats van spek.",
+        "Je eet bonen in plaats van gehakt.",
+        "Je beperkt chips en bewerkte vleeswaren.",
+        "Je laat je cholesterol controleren."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -98,95 +114,190 @@
     },
     {
       "id": "how-not-to-die-05",
-      "kop": "Bessen en kruisbloemigen",
-      "kernzin": "Greger benadrukt specifieke groenten en fruit voor je gezondheid.",
-      "uitleg": "Bessen en groenten zoals broccoli en bloemkool bevatten stoffen die volgens hem beschermen. Hij pleit voor variatie.",
-      "voorbeeld": "Je voegt bessen toe aan je ontbijt.",
-      "onthoud": "Kies kleurrijk.",
+      "kop": "Kanker en voeding",
+      "uitleg": "Greger bespreekt ook kanker. Hij stelt dat bepaalde voeding het risico kan verlagen. Hij noemt onder andere kruisbloemige groenten zoals broccoli en bloemkool. Het gaat om stoffen die mogelijk beschermen. Daarnaast raadt hij aan bewerkte vleeswaren te beperken. Het bewijs is soms gemengd en niemand kan garanderen dat je geen kanker krijgt. Voeding is één van meerdere factoren. Samen met niet roken en bewegen doet het wel een verschil.",
+      "kernzin": "Voeding is één factor die het risico op kanker kan beïnvloeden.",
+      "voorbeelden": [
+        "Je eet vaker broccoli of bloemkool.",
+        "Je beperkt bewerkte vleeswaren zoals worst.",
+        "Je stopt met roken.",
+        "Je gaat naar de screening die je huisarts voorstelt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Welke groente past in zijn advies?",
+          "vraag": "Wat is een realistische boodschap over kanker en voeding?",
           "opties": [
-            "Frieten.",
-            "Broccoli.",
-            "Witbrood."
+            "Voeding voorkomt kanker volledig.",
+            "Voeding kan het risico beïnvloeden, maar garandeert niets.",
+            "Voeding heeft nooit effect."
           ],
           "juist": 1,
-          "feedback": "Kruisbloemigen staan in het boek centraal."
+          "feedback": "Meerdere factoren spelen een rol."
         }
       ]
     },
     {
       "id": "how-not-to-die-06",
-      "kop": "Zout, suiker en bewerkte voeding",
-      "kernzin": "Bewerkte voeding bevat vaak veel zout en suiker.",
-      "uitleg": "Greger raadt aan zulke producten te beperken. Kies liever volle producten waar je zelf de ingrediënten ziet.",
-      "voorbeeld": "Je leest etiketten voor je iets koopt.",
-      "onthoud": "Lees het etiket.",
+      "kop": "Diabetes en insulineresistentie",
+      "uitleg": "Greger legt uit dat vet in je spiercellen kan meespelen bij insulineresistentie. Dat is een voorstadium van diabetes type 2. Volgens hem helpt een vezelrijke, plantaardige voeding om de gevoeligheid voor insuline te verbeteren. Hij verwijst naar studies waarin mensen hun suikerspiegel verbeterden. Dat is interessant, maar elke persoon is anders. Wie diabetes heeft, overlegt met zijn arts voor je voeding of medicatie aanpast. Dit is geen vervanging van medische zorg.",
+      "kernzin": "Vezelrijke voeding kan helpen bij insulinegevoeligheid.",
+      "voorbeelden": [
+        "Je kiest volle granen in plaats van wit brood.",
+        "Je drinkt geen suikerrijke frisdrank meer.",
+        "Je eet peulvruchten bij je warme maaltijd.",
+        "Je laat je bloedsuiker controleren bij risico."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat raadt Greger aan bij bewerkte voeding?",
+          "vraag": "Wat zegt Greger over diabetes?",
           "opties": [
-            "Eet er veel van.",
-            "Alleen light-producten.",
-            "Beperk ze en eet liever volle producten."
+            "Voeding speelt geen rol.",
+            "Alleen medicijnen werken.",
+            "Een plantaardige, vezelrijke voeding kan helpen."
           ],
           "juist": 2,
-          "feedback": "Minder bewerkt is zijn motto."
+          "feedback": "Overleg met je arts is nodig."
         }
       ]
     },
     {
       "id": "how-not-to-die-07",
-      "kop": "Wetenschap lees je kritisch",
-      "kernzin": "Studies verschillen in kwaliteit; het boek verwijst naar veel onderzoek.",
-      "uitleg": "Greger citeert veel studies, maar niet alles is even sterk. Het is verstandig om bij gezondheidsadvies kritisch te blijven.",
-      "voorbeeld": "Je bespreekt een nieuw dieet eerst met je huisarts.",
-      "onthoud": "Wees kritisch.",
+      "kop": "Hoge bloeddruk: zout en kalium",
+      "uitleg": "Hoge bloeddruk is een belangrijke risicofactor voor hart en hersenen. Greger raadt aan minder zout te eten. Dat betekent vooral minder bewerkte producten, want daar zit veel zout in. Hij pleit ook voor meer kaliumrijke voeding, zoals groenten en peulvruchten. Dat kan helpen om de bloeddruk te verlagen. Meet je bloeddruk en bespreek hoge waarden met je arts. Verander niet zomaar je medicatie.",
+      "kernzin": "Minder zout en meer groenten kunnen je bloeddruk helpen verlagen.",
+      "voorbeelden": [
+        "Je kookt zonder extra zout en gebruikt kruiden.",
+        "Je beperkt chips en kant-en-klaarmaaltijden.",
+        "Je eet meer groenten en peulvruchten.",
+        "Je laat je bloeddruk meten."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Waarom lees je het boek met een kritische blik?",
+          "vraag": "Wat helpt bij hoge bloeddruk?",
           "opties": [
-            "Omdat sommige conclusies omstreden zijn.",
-            "Omdat alles bewezen is.",
-            "Omdat het fictie is."
+            "Minder zout en meer groenten en peulvruchten.",
+            "Meer zout.",
+            "Minder water drinken."
           ],
           "juist": 0,
-          "feedback": "Raadpleeg een arts voor persoonlijk advies."
+          "feedback": "Bewerkte producten bevatten veel zout."
         }
       ]
     },
     {
       "id": "how-not-to-die-08",
-      "kop": "Kleine stappen werken",
-      "kernzin": "Je hoeft niet alles in één keer te veranderen.",
-      "uitleg": "Greger moedigt aan met kleine veranderingen te beginnen. Elke extra portie groente telt.",
-      "voorbeeld": "Je voegt deze week één extra groente toe.",
-      "onthoud": "Begin klein.",
+      "kop": "Bonen en peulvruchten",
+      "uitleg": "Greger staat vooral achter peulvruchten. Dat zijn bonen, linzen, kikkererwten en erwten. Ze bevatten veel vezels, eiwitten en mineralen. Hij noemt ze één van de beste voedingsmiddelen voor gezondheid en een lang leven. Het is een eenvoudig, goedkoop en veelzijdig product. Je kan ze in soep, salade, curry of puree gebruiken. Begin rustig als je er weinig eet, zodat je darmen kunnen wennen.",
+      "kernzin": "Peulvruchten zijn een eenvoudig en gezond basisproduct.",
+      "voorbeelden": [
+        "Je maakt hummus van kikkererwten.",
+        "Je eet linzensoep als lunch.",
+        "Je strooit bonen over je salade.",
+        "Je kookt chili met kidneybonen."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Hoe begin je best?",
+          "vraag": "Waarom benadrukt Greger peulvruchten?",
           "opties": [
-            "Met alles tegelijk.",
-            "Met een kleine, haalbare verandering.",
-            "Met een streng dieet."
+            "Ze zijn vooral lekker.",
+            "Ze zijn rijk aan vezels en eiwitten.",
+            "Ze bevatten veel vet."
           ],
           "juist": 1,
-          "feedback": "Kleine stappen zijn makkelijker vol te houden."
+          "feedback": "Het zijn gezonde basisproducten."
         }
       ]
     },
     {
       "id": "how-not-to-die-09",
-      "kop": "Beweging en slaap horen erbij",
-      "kernzin": "Eten is niet alles; een gezond leven heeft meerdere pijlers.",
-      "uitleg": "Hoewel het boek op voeding focust, noemt Greger ook beweging en niet roken als belangrijke factoren.",
-      "voorbeeld": "Je gaat na het eten kort wandelen.",
-      "onthoud": "Eten is één pijler.",
+      "kop": "Bessen en kleurrijk fruit",
+      "uitleg": "Bessen en andere kleurrijke vruchten bevatten veel antioxidanten. Dat zijn stoffen die cellen kunnen beschermen. Greger raadt aan elke dag bessen te eten. Hij wijst vooral op bosbessen, frambozen en aardbeien. Studies tonen een mogelijk voordeel voor hart en hersenen. Verse of diepgevroren bessen volstaan. Variatie in kleur geeft variatie in voedingsstoffen.",
+      "kernzin": "Eet dagelijks bessen en kleurrijk fruit.",
+      "voorbeelden": [
+        "Je doet bosbessen in je yoghurt of havermout.",
+        "Je neemt diepgevroren bessen in een smoothie.",
+        "Je kiest fruit als tussendoortje.",
+        "Je eet een kleurrijke fruitsalade."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom raadt Greger bessen aan?",
+          "opties": [
+            "Ze bevatten veel suiker.",
+            "Ze zijn goedkoop.",
+            "Ze bevatten veel beschermende stoffen."
+          ],
+          "juist": 2,
+          "feedback": "Ze worden dagelijks aangeraden."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-10",
+      "kop": "Groene bladgroenten en kruisbloemigen",
+      "uitleg": "Spinazie, boerenkool en sla zijn groene bladgroenten. Broccoli, bloemkool en spruitjes zijn kruisbloemigen. Greger vindt dat beide groepen elke dag op je bord horen. Ze leveren vezels en veel vitaminen. Kruisbloemigen bevatten stoffen waarvan men denkt dat ze beschermen tegen kanker. Een tip is om gehakte broccoli even te laten staan voor je kookt. Zo blijven er meer nuttige stoffen over.",
+      "kernzin": "Groene bladgroenten en kruisbloemigen horen dagelijks op je bord.",
+      "voorbeelden": [
+        "Je eet spinazie in je pastasaus.",
+        "Je bakt spruitjes in de oven.",
+        "Je voegt boerenkool toe aan een smoothie.",
+        "Je maakt een groene salade bij elke maaltijd."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke groenten horen bij de kruisbloemigen?",
+          "opties": [
+            "Broccoli en bloemkool.",
+            "Aardappelen.",
+            "Wortelen."
+          ],
+          "juist": 0,
+          "feedback": "Dit zijn de gezondheidsgroenten uit het boek."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-11",
+      "kop": "Noten, zaden en kruiden",
+      "uitleg": "Noten en zaden bevatten gezonde vetten en vezels. Een handvol per dag volstaat volgens Greger. Lijnzaad geeft vezels en plantaardige omega-3. Specerijen zoals kurkuma en gember kunnen ontstekingen remmen. Hij raadt aan kruiden rijkelijk te gebruiken in plaats van zout. Voor sommige claims is het bewijs nog beperkt. Als smaakmaker zijn ze in elk geval een goed idee.",
+      "kernzin": "Een handvol noten en veel kruiden past in een gezonde dag.",
+      "voorbeelden": [
+        "Je eet een handvol walnoten als tussendoortje.",
+        "Je strooit gemalen lijnzaad over je ontbijt.",
+        "Je gebruikt kurkuma in je curry.",
+        "Je kruidt je soep met gember."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom raadt Greger noten en zaden aan?",
+          "opties": [
+            "Ze zijn vooral zout.",
+            "Ze leveren gezonde vetten en vezels.",
+            "Ze zijn goed tegen elke ziekte."
+          ],
+          "juist": 1,
+          "feedback": "Een kleine portie per dag volstaat."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-12",
+      "kop": "Water en beweging",
+      "uitleg": "Greger noemt water de beste drank. Hij raadt aan suikerrijke dranken te vervangen. Thee en koffie zonder suiker passen volgens hem ook, met mate. Daarnaast hoort beweging bij zijn dagelijkse lijst. Een wandeling of fietstocht helpt hart, humeur en gewicht. Eten is niet alles: een gezond leven heeft meerdere pijlers. Niet roken blijft een van de belangrijkste daarvan.",
+      "kernzin": "Water, beweging en niet roken horen bij een gezond leven.",
+      "voorbeelden": [
+        "Je drinkt water in plaats van frisdrank.",
+        "Je gaat dagelijks een half uur wandelen.",
+        "Je neemt de fiets naar het werk.",
+        "Je blijft rookvrij."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
@@ -202,27 +313,56 @@
       ]
     },
     {
-      "id": "how-not-to-die-10",
-      "kop": "Neem het niet als medisch advies",
-      "kernzin": "Het boek is informatief, maar vervangt geen arts.",
-      "uitleg": "Wie ziek is of medicijnen neemt, past zijn voeding best niet zomaar aan. Overleg met een arts of diëtist.",
-      "voorbeeld": "Je bespreekt je plannen eerst met je huisarts.",
-      "onthoud": "Overleg met je arts.",
+      "id": "how-not-to-die-13",
+      "kop": "Begin met kleine stappen",
+      "uitleg": "Alle adviezen tegelijk volgen is moeilijk. Greger moedigt aan klein te beginnen. Voeg elke week één extra groente of peulvrucht toe. Vervang geleidelijk een product dat minder gezond is. Zo word je niet overweldigd. Een kleine aanpassing die je volhoudt, werkt beter dan een streng dieet dat je na twee weken opgeeft. Elke portie plantaardig voedsel telt.",
+      "kernzin": "Kleine, haalbare veranderingen houd je langer vol.",
+      "voorbeelden": [
+        "Je voegt deze week één extra groente toe.",
+        "Je kookt één vegetarische dag per week.",
+        "Je vervangt wit brood door volkoren.",
+        "Je start met één stuk fruit bij het ontbijt."
+      ],
       "quiz": [
         {
           "type": "meerkeuze",
-          "vraag": "Wat moet je doen bij een ziekte?",
+          "vraag": "Hoe begin je best?",
           "opties": [
-            "Eerst overleggen met je arts.",
-            "Het boek volgen zonder overleg.",
-            "Medicatie stoppen."
+            "Met een kleine, haalbare verandering.",
+            "Met alles tegelijk.",
+            "Met een streng dieet."
           ],
           "juist": 0,
+          "feedback": "Kleine stappen zijn makkelijker vol te houden."
+        }
+      ]
+    },
+    {
+      "id": "how-not-to-die-14",
+      "kop": "Lees kritisch en vraag raad",
+      "uitleg": "Greger citeert veel studies, maar niet elk onderzoek is even sterk. Hij kiest ook voor een duidelijke visie. Critici vinden dat hij sommige resultaten te positief voorstelt. Gebruik het boek daarom als inspiratie, niet als medisch advies. Bespreek grote veranderingen, zeker als je ziek bent of medicijnen neemt, met je huisarts of diëtist. Zo combineer je het beste van beide. Gezond blijven is persoonlijk werk.",
+      "kernzin": "Gebruik het boek als inspiratie en bespreek gezondheid met je arts.",
+      "voorbeelden": [
+        "Je bespreekt je nieuwe eetpatroon met je huisarts.",
+        "Je zoekt een tweede bron over een claim.",
+        "Je vraagt een diëtist om een menu.",
+        "Je past medicatie nooit zelf aan."
+      ],
+      "quiz": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je doen bij een ziekte of medicatie?",
+          "opties": [
+            "Het boek volgen zonder overleg.",
+            "Eerst overleggen met je arts.",
+            "Medicatie stoppen."
+          ],
+          "juist": 1,
           "feedback": "Persoonlijk advies is nodig."
         }
       ]
     }
   ],
-  "gemaakt": "2026-12-08",
+  "gemaakt": "2026-12-10",
   "gecontroleerd": true
 }
